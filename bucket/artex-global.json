@@ -1,0 +1,10 @@
+{
+  "version": "0.3.15-global.1",
+  "description": "Global edition of ARTEX \u2014 an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only.",
+  "homepage": "https://github.com/jiwoochris/artex-global",
+  "license": "unknown",
+  "url": "https://github.com/jiwoochris/artex-global/releases/download/v0.3.15-global.1/artex-0.3.15-global.1-windows-amd64.zip",
+  "hash": "sha256:fe5673a600b063d0024221b21fe2c1ca0b332b030becc4785ed635272bfdbde3",
+  "bin": "artex-0.3.15-global.1-windows-amd64.exe",
+  "extract_dir": ""
+}
