@@ -1,0 +1,14 @@
+{
+  "version": "0.3.1",
+  "description": "",
+  "homepage": "https://github.com/andrewyng/openworker",
+  "license": "unknown",
+  "url": "https://github.com/andrewyng/openworker/releases/download/v0.3.1/OpenWorker-windows-setup.exe",
+  "hash": "sha256:fab613ed5565708140ff93514a85a49077f46b9d067bbcddec484f32fc9f896b",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  },
+  "bin": "OpenWorker-windows-setup.exe"
+}
