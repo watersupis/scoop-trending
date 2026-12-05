@@ -1,0 +1,28 @@
+{
+  "version": "2.2.2",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "homepage": "https://github.com/BitterSecurity/Decepticon",
+  "license": "unknown",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/BitterSecurity/Decepticon/releases/download/v2.2.2/decepticon-windows-amd64.exe",
+      "hash": "sha256:f44997fc32e52f4a678ffb45eaed21f9ed2362e03d47d2111c038671e3edb2ab",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      },
+      "bin": "decepticon-windows-amd64.exe"
+    },
+    "arm64": {
+      "url": "https://github.com/BitterSecurity/Decepticon/releases/download/v2.2.2/decepticon-windows-arm64.exe",
+      "hash": "sha256:dfed45a747e91194b6c7505952ece5cac9fc67e1f8bb6df8f8cefff825126da0",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      },
+      "bin": "decepticon-windows-arm64.exe"
+    }
+  }
+}
