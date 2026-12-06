@@ -1,0 +1,24 @@
+{
+  "version": "0.2.28",
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "homepage": "https://github.com/Niko1221/Strata",
+  "license": "unknown",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.28/Strata-0.2.28-windows-x64-setup.exe",
+      "hash": "sha256:826fa7ee7ecf63f3fcde7a8555f033670ab85bc429a9f28d20b2f3e6e6ccf4b1",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      },
+      "bin": "Strata-0.2.28-windows-x64-setup.exe"
+    },
+    "32bit": {
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.28/strata-control-0.1.75.0-windows-x86_64.zip",
+      "hash": "sha256:5cb7fcb867f56db78270b020a4fb3d8930136a409e28a42063ba752b0f38fa52",
+      "bin": "strata-control-0.1.75.0-windows-x86_64.exe",
+      "extract_dir": ""
+    }
+  }
+}
