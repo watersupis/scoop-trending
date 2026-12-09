@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0-beta.1",
+  "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+  "homepage": "https://github.com/flectar/mail",
+  "license": "unknown",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-arm64-setup.exe",
+      "hash": "sha256:d57be1bca5c4ef4307a8a51bc297a562eb451286864f1e1d30d777ec62b6a066",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      },
+      "bin": "flectar-mail-0.1.0-beta.1-windows-arm64-setup.exe"
+    },
+    "64bit": {
+      "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64-setup.exe",
+      "hash": "sha256:c6abee4e8fc219257b9abb76a98268d8381dd97e73f1eb49ea607c422637f324",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      },
+      "bin": "flectar-mail-0.1.0-beta.1-windows-x64-setup.exe"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": "2.0.3",
+  "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+  "homepage": "https://github.com/jackwener/OpenCLI",
+  "license": "unknown",
+  "url": "https://github.com/jackwener/OpenCLI/releases/download/v2.0.3/opencli-extension-v1.0.27.zip",
+  "hash": "sha256:8636d42a0fe44d7ba3b0603dbcd9581e8269ccbca950136d0dfc0ffc39a8a213",
+  "bin": "opencli-extension-v1.0.27.exe",
+  "extract_dir": ""
+}
