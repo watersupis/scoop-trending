@@ -1,0 +1,10 @@
+{
+  "version": "0.8.5",
+  "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "homepage": "https://github.com/MiniMax-AI/minimax-code",
+  "license": "unknown",
+  "url": "https://github.com/MiniMax-AI/minimax-code/releases/download/v0.8.5/minimax-code-0.8.5.tar.gz",
+  "hash": "sha256:d3704f09973bfb3504c6272a6f9370cf61bf22d1086e9500f2b20fcba8594e4f",
+  "bin": "minimax-code-0.8.5.tar.exe",
+  "extract_dir": ""
+}

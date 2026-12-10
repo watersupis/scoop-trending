@@ -1,0 +1,24 @@
+{
+  "version": "3.1.6",
+  "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "homepage": "https://github.com/PurpleDoubleD/locally-uncensored",
+  "license": "unknown",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/download/v3.1.6/Locally.Uncensored_3.1.6_x64-setup.exe",
+      "hash": "sha256:2560c6394cff484b868f80575ef8d3c1e1f42a0ec83e2155a6613b8fe4a404a2",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      },
+      "bin": "Locally.Uncensored_3.1.6_x64-setup.exe"
+    },
+    "arm64": {
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/download/v3.1.6/LU_aarch64.app.tar.gz",
+      "hash": "sha256:fdbb7daf5123019668cb5a6737b2312985eb01965478e2abe39bb2238be0388d",
+      "bin": "LU_aarch64.app.tar.exe",
+      "extract_dir": ""
+    }
+  }
+}
