@@ -1,0 +1,10 @@
+{
+  "version": "3.7.11",
+  "description": "Like Prometheus, but for logs.",
+  "homepage": "https://github.com/grafana/loki",
+  "license": "unknown",
+  "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-windows-amd64.exe.zip",
+  "hash": "sha256:d413fffb9f7bf9103dc96b18bfb7899fdbb34ba4f7d8d761c7208bde00871a4b",
+  "bin": "logcli-windows-amd64.exe.exe",
+  "extract_dir": ""
+}

@@ -1,0 +1,26 @@
+{
+  "version": "2.10.1",
+  "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+  "homepage": "https://github.com/fluxcd/flux2",
+  "license": "unknown",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/crd-schemas.tar.gz",
+      "hash": "sha256:20db90059f94d434169de279e3ad1cd3a4378c688ee2c2260f2ec3d7cab1cbe5",
+      "bin": "crd-schemas.tar.exe",
+      "extract_dir": ""
+    },
+    "32bit": {
+      "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_386.zip",
+      "hash": "sha256:26eb9d8804d132b67c81c6d856bfb14158a8a7af124610d7b62cca99aeeab45b",
+      "bin": "flux_2.10.1_windows_386.exe",
+      "extract_dir": ""
+    },
+    "arm64": {
+      "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_arm64.zip",
+      "hash": "sha256:95bfc91322caa740cac418880252d2d889e527cd6a506d3de7d065f3be73ba4f",
+      "bin": "flux_2.10.1_windows_arm64.exe",
+      "extract_dir": ""
+    }
+  }
+}
