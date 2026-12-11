@@ -1,0 +1,10 @@
+{
+  "version": "0.7.1",
+  "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+  "homepage": "https://github.com/BaaRai/ARTEX",
+  "license": "unknown",
+  "url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-windows-amd64.zip",
+  "hash": "sha256:e096c0cfe19b788f72d00d429ac242819f70283f95048bf3b892c6b85dc0e601",
+  "bin": "artex-0.7.1-windows-amd64.exe",
+  "extract_dir": ""
+}
