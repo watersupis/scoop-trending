@@ -1,0 +1,14 @@
+{
+  "version": "0.25.0",
+  "description": "",
+  "homepage": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "license": "unknown",
+  "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v0.25.0/PathOfBuildingCommunity-PoE2-Setup.exe",
+  "hash": "sha256:e8702eb429c79e9325e1fcff83ed3fcda3d018e836a1d148a560fc82f356ac26",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  },
+  "bin": "PathOfBuildingCommunity-PoE2-Setup.exe"
+}
