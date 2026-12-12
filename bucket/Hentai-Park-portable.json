@@ -1,0 +1,20 @@
+{
+  "version": "0.15.6",
+  "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+  "homepage": "https://github.com/twobirdsfly/Hentai-Park",
+  "license": "unknown",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-windows-arm64-portable-unsigned.zip",
+      "hash": "sha256:fc70ae61596c3eeb7d230687075b976428ced3f022c85fd1f6604f875910c2f5",
+      "bin": "HentaiPark-0.15.6-87-windows-arm64-portable-unsigned.exe",
+      "extract_dir": ""
+    },
+    "64bit": {
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-windows-x64-portable-unsigned.zip",
+      "hash": "sha256:58666834a63b7dd838595b3bf9b7e99b66bed071aa7f8c5c3973fdd29e72455e",
+      "bin": "HentaiPark-0.15.6-87-windows-x64-portable-unsigned.exe",
+      "extract_dir": ""
+    }
+  }
+}
