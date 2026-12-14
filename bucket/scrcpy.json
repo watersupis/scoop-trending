@@ -1,0 +1,26 @@
+{
+  "version": "5.1",
+  "description": "Display and control your Android device",
+  "homepage": "https://github.com/Genymobile/scrcpy",
+  "license": "unknown",
+  "architecture": {
+    "32bit": {
+      "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win32-v5.1.zip",
+      "hash": "sha256:cc2a110e7caa93f32aa2c9a0cc2d5e8158fabfb07e30e38a276f04839986b641",
+      "bin": "scrcpy-win32-v5.1.exe",
+      "extract_dir": ""
+    },
+    "64bit": {
+      "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win64-v5.1.zip",
+      "hash": "sha256:c605b06a5875f54dcceecc499dcee0eca0e3102ecfacf738660c12dbcbdc78d4",
+      "bin": "scrcpy-win64-v5.1.exe",
+      "extract_dir": ""
+    },
+    "arm64": {
+      "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-winarm64-v5.1.zip",
+      "hash": "sha256:d8ef91552640f896fd79a8d09e0ed7b8dac7fc43263e26e4203b680c7a287ddc",
+      "bin": "scrcpy-winarm64-v5.1.exe",
+      "extract_dir": ""
+    }
+  }
+}
