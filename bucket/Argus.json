@@ -1,0 +1,28 @@
+{
+  "version": "0.9.1",
+  "description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.",
+  "homepage": "https://github.com/Ray-lea/Argus",
+  "license": "unknown",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_arm64-setup.exe",
+      "hash": "sha256:484ab42f009af91e832ea0d91dd8c7fed69af8c88fb832115d1f0fcbe7350423",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      },
+      "bin": "Argus_0.9.1_arm64-setup.exe"
+    },
+    "64bit": {
+      "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_x64-setup.exe",
+      "hash": "sha256:8c77e69b1467583408d2921f0a025a4cd51c494456d05f90190c26233b3af918",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      },
+      "bin": "Argus_0.9.1_x64-setup.exe"
+    }
+  }
+}
