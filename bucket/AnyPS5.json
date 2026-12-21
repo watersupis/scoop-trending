@@ -1,15 +1,15 @@
 {
-  "version": "0.1.1",
-  "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-  "homepage": "https://github.com/boykopovar/AnyPS5",
-  "license": "GPL-2.0-only",
-  "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.1/relinker-v0.1.1.exe#/AnyPS5.exe",
-  "hash": "sha256:1553f254a74f10b9c6bdd97934647709a1171dec9de15248455f827f0c174521",
-  "bin": "AnyPS5.exe",
-  "checkver": {
-    "github": "https://github.com/boykopovar/AnyPS5"
-  },
-  "autoupdate": {
-    "url": "https://github.com/boykopovar/AnyPS5/releases/download/v$version/relinker-v$version.exe#/AnyPS5.exe"
-  }
+    "version": "0.1.6",
+    "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+    "homepage": "https://github.com/boykopovar/AnyPS5",
+    "license": "GPL-2.0-only",
+    "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/relinker-v0.1.6.exe#/AnyPS5.exe",
+    "hash": "fd727920a0e83a80481154e928be202ce1f9a16531400c0d51a2f5ad661322a9",
+    "bin": "AnyPS5.exe",
+    "checkver": {
+        "github": "https://github.com/boykopovar/AnyPS5"
+    },
+    "autoupdate": {
+        "url": "https://github.com/boykopovar/AnyPS5/releases/download/v$version/relinker-v$version.exe#/AnyPS5.exe"
+    }
 }
