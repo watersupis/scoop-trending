@@ -1,30 +1,30 @@
 {
-  "version": "0.0.28",
-  "description": "",
-  "homepage": "https://github.com/pingdotgg/t3code",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.0.28/T3-Code-0.0.28-arm64.zip",
-      "hash": "sha256:0f23e4233a57e82edb7b0844d1afd150b9ae7f5b6e9d02ac5f797307d8da4b3f"
-    },
-    "64bit": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.0.28/T3-Code-0.0.28-x64.exe#/t3code.exe",
-      "hash": "sha256:de5d7a9a22d3a9e46aa0ed49180cfbb6c5b1cefffe1c7575548b1c3508cbb9dc",
-      "bin": "t3code.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/pingdotgg/t3code"
-  },
-  "autoupdate": {
+    "version": "0.1.17",
+    "description": "",
+    "homepage": "https://github.com/pingdotgg/t3code",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-arm64.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-x64.exe#/t3code.exe"
-      }
+        "arm64": {
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-arm64.zip",
+            "hash": "2cf1599e22c948f8c1a75cb3776fbb6b9f08c648ab62803cba1afc6e503e80b1"
+        },
+        "64bit": {
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-x64.exe#/t3code.exe",
+            "hash": "f880fbfe8fad8b880a751d4e658ba4e6ca5a4a3129a3f3b3748a1181790263e1",
+            "bin": "t3code.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/pingdotgg/t3code"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-arm64.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-x64.exe#/t3code.exe"
+            }
+        }
     }
-  }
 }
