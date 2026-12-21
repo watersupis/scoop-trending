@@ -1,31 +1,31 @@
 {
-  "version": "nod-v0.9.7",
-  "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
-  "homepage": "https://github.com/n8n-io/nod",
-  "license": "Apache-2.0",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.9.7/nod-arm64.zip",
-      "hash": "sha256:84bca3b0f497ff4839a55eebad0e5f326d8fbf71e73750e37ffa3d1380576072"
-    },
-    "32bit": {
-      "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.9.7/nod-Runtime-win32-x64.tar.gz",
-      "hash": "sha256:ae57683dab01aec443cb038ef94332c0e67fc725f4f08091e7ff21504142ca64"
-    }
-  },
-  "checkver": {
-    "github": "https://api.github.com/repos/n8n-io/nod/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"nod-v([\\d.]+)\""
-  },
-  "autoupdate": {
+    "version": "0.11.1",
+    "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
+    "homepage": "https://github.com/n8n-io/nod",
+    "license": "Apache-2.0",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/n8n-io/nod/releases/download/nod-v$version/nod-arm64.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/n8n-io/nod/releases/download/nod-v$version/nod-Runtime-win32-x64.tar.gz"
-      }
+        "arm64": {
+            "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.11.1/nod-arm64.zip",
+            "hash": "813d800af321251d4e1a436032878fab4e521497b0e30d53f45fd79fdba4d92e"
+        },
+        "32bit": {
+            "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.11.1/nod-Runtime-win32-x64.tar.gz",
+            "hash": "7f72fac57c12eeaf7a53b0abb2d1c12c73b1ffdd7840b91b6221cb3ebc429a1c"
+        }
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/n8n-io/nod/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"nod-v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/n8n-io/nod/releases/download/nod-v$version/nod-arm64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/n8n-io/nod/releases/download/nod-v$version/nod-Runtime-win32-x64.tar.gz"
+            }
+        }
     }
-  }
 }
