@@ -1,29 +1,29 @@
 {
-  "version": "1.27.0",
-  "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-  "homepage": "https://github.com/zed-industries/zed",
-  "license": "Apache-2.0",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/zed-industries/zed/releases/download/v1.27.0/zed-remote-server-windows-aarch64.zip",
-      "hash": "sha256:1f8873c88d61bde8b5e33cb07b6935930d1b27cb40843b1892bcaccdc568d741"
-    },
-    "32bit": {
-      "url": "https://github.com/zed-industries/zed/releases/download/v1.27.0/zed-remote-server-windows-x86_64.zip",
-      "hash": "sha256:ecb939e3ad47a704d7a7f9141ff3fc6c0b1fb6d1c5baee72d1fcc43eb76bf496"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/zed-industries/zed"
-  },
-  "autoupdate": {
+    "version": "1.33.0",
+    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "homepage": "https://github.com/zed-industries/zed",
+    "license": "Apache-2.0",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/zed-industries/zed/releases/download/v$version/zed-remote-server-windows-aarch64.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/zed-industries/zed/releases/download/v$version/zed-remote-server-windows-x86_64.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-aarch64.zip",
+            "hash": "fd09b2fd7cb81435dde7c705ca50250a9d04288cf85a878df18482b2404264f4"
+        },
+        "32bit": {
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-x86_64.zip",
+            "hash": "c6d508518b2e066d90f7a866cdd771dff069683cff4a3a5cd3c8c1b31a69ac05"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/zed-industries/zed"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/zed-industries/zed/releases/download/v$version/zed-remote-server-windows-aarch64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/zed-industries/zed/releases/download/v$version/zed-remote-server-windows-x86_64.zip"
+            }
+        }
     }
-  }
 }
