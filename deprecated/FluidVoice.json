@@ -1,0 +1,9 @@
+{
+  "version": "1.6.15",
+  "description": "FluidVoice - Fastest macOS Offline Dictation app - Voice to Text fully Local. One \u2b50 takes us a long way :)) ",
+  "homepage": "https://github.com/altic-dev/FluidVoice",
+  "license": "GPL-3.0-only",
+  "url": "https://github.com/altic-dev/FluidVoice/releases/download/v1.6.15/Fluid-oss-1.6.15.zip",
+  "hash": "17735107a7f95cb435161b01d061331f2fad135e986dcc7fe26ed962f4d79cf8",
+  "extract_dir": "FluidVoice.app"
+}

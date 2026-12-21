@@ -1,0 +1,7 @@
+{
+  "version": "1.1.1",
+  "description": "A modern video editor built with Tauri, React, and TypeScript. Focus on building free capabilities of premium capcut functionalities",
+  "homepage": "https://github.com/AIEraDev/Clypra",
+  "license": "MIT",
+  "architecture": {}
+}

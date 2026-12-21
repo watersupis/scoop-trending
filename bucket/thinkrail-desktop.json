@@ -1,14 +1,15 @@
 {
-    "version": "0.5.0",
-    "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need",
-    "homepage": "https://github.com/JetBrains/thinkrail",
-    "license": "Apache-2.0",
-    "url": "https://github.com/JetBrains/thinkrail/releases/download/v0.5.0/thinkrail-desktop-windows-x64.zip",
-    "hash": "b6eeb857dbb7337a87a7fe99913eca5ce8ba97b3a4097377e16b7ad4125144c6",
-    "checkver": {
-        "github": "https://github.com/JetBrains/thinkrail"
-    },
-    "autoupdate": {
-        "url": "https://github.com/JetBrains/thinkrail/releases/download/v$version/thinkrail-desktop-windows-x64.zip"
-    }
+  "version": "0.5.0",
+  "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work \u2014 The Vibe You Need",
+  "homepage": "https://github.com/JetBrains/thinkrail",
+  "license": "Apache-2.0",
+  "url": "https://github.com/JetBrains/thinkrail/releases/download/v0.5.0/thinkrail-desktop-windows-x64.zip",
+  "hash": "b6eeb857dbb7337a87a7fe99913eca5ce8ba97b3a4097377e16b7ad4125144c6",
+  "checkver": {
+    "github": "https://github.com/JetBrains/thinkrail"
+  },
+  "autoupdate": {
+    "url": "https://github.com/JetBrains/thinkrail/releases/download/v$version/thinkrail-desktop-windows-x64.zip"
+  },
+  "bin": "ThinkRail-Setup.exe"
 }

@@ -1,36 +1,40 @@
 {
-    "version": "0.14.0",
-    "description": "An extremely fast Python package and project manager, written in Rust.",
-    "homepage": "https://github.com/astral-sh/uv",
-    "license": "MIT OR Apache-2.0",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/source.tar.gz",
-            "hash": "19b0137ea0cd936d640eb62ea5c1666515bba457eb234f5777e6f5c86b05ca5a"
-        },
-        "arm64": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-pc-windows-msvc.zip",
-            "hash": "8499027486706f43a068b484e8ff22cc2eafe84d9207da46de848832544ff404"
-        },
-        "32bit": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-pc-windows-msvc.zip",
-            "hash": "47fc25bc672b9c1616e00fb3503ea22187c0d7503d1aab2d9b8d5c8db835844a"
-        }
+  "version": "0.14.0",
+  "description": "An extremely fast Python package and project manager, written in Rust.",
+  "homepage": "https://github.com/astral-sh/uv",
+  "license": "MIT OR Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/source.tar.gz",
+      "hash": "19b0137ea0cd936d640eb62ea5c1666515bba457eb234f5777e6f5c86b05ca5a",
+      "extract_dir": "uv-0.13.9",
+      "bin": "test/packages/fake-uv/scripts/uv.exe"
     },
-    "checkver": {
-        "github": "https://github.com/astral-sh/uv"
+    "arm64": {
+      "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-pc-windows-msvc.zip",
+      "hash": "8499027486706f43a068b484e8ff22cc2eafe84d9207da46de848832544ff404",
+      "bin": "uv.exe"
     },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/astral-sh/uv/releases/download/$version/source.tar.gz"
-            },
-            "arm64": {
-                "url": "https://github.com/astral-sh/uv/releases/download/$version/uv-aarch64-pc-windows-msvc.zip"
-            },
-            "32bit": {
-                "url": "https://github.com/astral-sh/uv/releases/download/$version/uv-i686-pc-windows-msvc.zip"
-            }
-        }
+    "32bit": {
+      "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-pc-windows-msvc.zip",
+      "hash": "47fc25bc672b9c1616e00fb3503ea22187c0d7503d1aab2d9b8d5c8db835844a",
+      "bin": "uv.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/astral-sh/uv"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/astral-sh/uv/releases/download/$version/source.tar.gz"
+      },
+      "arm64": {
+        "url": "https://github.com/astral-sh/uv/releases/download/$version/uv-aarch64-pc-windows-msvc.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/astral-sh/uv/releases/download/$version/uv-i686-pc-windows-msvc.zip"
+      }
+    }
+  }
 }

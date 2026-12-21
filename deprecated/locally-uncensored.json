@@ -1,0 +1,7 @@
+{
+  "version": "3.1.8",
+  "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "homepage": "https://github.com/PurpleDoubleD/locally-uncensored",
+  "license": "AGPL-3.0-only",
+  "architecture": {}
+}

@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/tile-ai/tilelang/releases/download/v$version/tilelang-$version.tar.gz"
-  }
+  },
+  "extract_dir": "tilelang-0.1.15",
+  "bin": "docs/make.bat"
 }

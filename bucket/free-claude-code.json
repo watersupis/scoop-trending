@@ -1,14 +1,16 @@
 {
-    "version": "6.19.85",
-    "description": "Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (mul",
-    "homepage": "https://github.com/Alishahryar1/free-claude-code",
-    "license": "AGPL-3.0-only",
-    "url": "https://github.com/Alishahryar1/free-claude-code/releases/download/v6.19.85/free_claude_code-6.19.85.tar.gz",
-    "hash": "d4530aef605e27c8f73d7a38e9e9c3b4b263c2135e2580d0b67853015cdf256b",
-    "checkver": {
-        "github": "https://github.com/Alishahryar1/free-claude-code"
-    },
-    "autoupdate": {
-        "url": "https://github.com/Alishahryar1/free-claude-code/releases/download/v$version/free_claude_code-$version.tar.gz"
-    }
+  "version": "6.19.85",
+  "description": "Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (mul",
+  "homepage": "https://github.com/Alishahryar1/free-claude-code",
+  "license": "AGPL-3.0-only",
+  "url": "https://github.com/Alishahryar1/free-claude-code/releases/download/v6.19.85/free_claude_code-6.19.85.tar.gz",
+  "hash": "d4530aef605e27c8f73d7a38e9e9c3b4b263c2135e2580d0b67853015cdf256b",
+  "checkver": {
+    "github": "https://github.com/Alishahryar1/free-claude-code"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Alishahryar1/free-claude-code/releases/download/v$version/free_claude_code-$version.tar.gz"
+  },
+  "extract_dir": "free_claude_code-6.16.2",
+  "bin": "scripts/ci.ps1"
 }

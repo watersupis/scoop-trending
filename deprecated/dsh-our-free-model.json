@@ -4,5 +4,10 @@
   "homepage": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
   "license": "AGPL-3.0-only",
   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/download/v2.9.0/Our.Free.Model_2.9.0_x64-setup.exe",
-  "hash": "sha256:8df09a333e986c6e27a105ef083b897c7032143476b6617a6a960a2a7d832e87"
+  "hash": "sha256:8df09a333e986c6e27a105ef083b897c7032143476b6617a6a960a2a7d832e87",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

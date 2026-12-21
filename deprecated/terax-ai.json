@@ -1,0 +1,7 @@
+{
+  "version": "0.8.2",
+  "description": "Lightweight (7MB) Terminal-first AI-native dev workspace",
+  "homepage": "https://github.com/crynta/terax-ai",
+  "license": "Apache-2.0",
+  "architecture": {}
+}

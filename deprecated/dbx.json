@@ -6,11 +6,21 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/t8y2/dbx/releases/download/v0.5.43/DBX_0.5.43_x64-setup.exe",
-      "hash": "sha256:8caa401ee3fadd9612b708b138eef10285d7e1eeacdfcde3e6b85bbc4e41551a"
+      "hash": "sha256:8caa401ee3fadd9612b708b138eef10285d7e1eeacdfcde3e6b85bbc4e41551a",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      }
     },
     "arm64": {
       "url": "https://github.com/t8y2/dbx/releases/download/v0.5.43/DBX_0.5.43_arm64-setup.exe",
-      "hash": "sha256:a6f5a99172f639f8ec6eea67aa2eb2f31b5b2f552d30642cce4c5390a7da9c03"
+      "hash": "sha256:a6f5a99172f639f8ec6eea67aa2eb2f31b5b2f552d30642cce4c5390a7da9c03",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      }
     }
   }
 }

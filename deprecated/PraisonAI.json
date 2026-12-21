@@ -4,5 +4,10 @@
   "homepage": "https://github.com/MervinPraison/PraisonAI",
   "license": "MIT",
   "url": "https://github.com/MervinPraison/PraisonAI/releases/download/v4.9.0/PraisonAI-v4.9.0-windows-x64-setup.exe",
-  "hash": "sha256:5f6e703e4a4116fa08065e4521c3c2835a8e05dc604ae0b4b17bf2dc1ad56e06"
+  "hash": "sha256:5f6e703e4a4116fa08065e4521c3c2835a8e05dc604ae0b4b17bf2dc1ad56e06",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

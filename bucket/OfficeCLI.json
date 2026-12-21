@@ -1,31 +1,31 @@
 {
-    "version": "1.0.165",
-    "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation requir",
-    "homepage": "https://github.com/iOfficeAI/OfficeCLI",
-    "license": "Apache-2.0",
-    "architecture": {
-        "arm64": {
-            "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-arm64.exe#/OfficeCLI.exe",
-            "hash": "2970f204d7b42a2358a061b532fa53aea740c866f2f62d79a75b235a6e8fc9a2",
-            "bin": "OfficeCLI.exe"
-        },
-        "64bit": {
-            "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-x64.exe#/OfficeCLI.exe",
-            "hash": "cd983991c456c820fc85121dabcf4694d58a86a627821cbdde3b4c5452688ed5",
-            "bin": "OfficeCLI.exe"
-        }
+  "version": "1.0.165",
+  "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation requir",
+  "homepage": "https://github.com/iOfficeAI/OfficeCLI",
+  "license": "Apache-2.0",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-arm64.exe#/OfficeCLI.exe",
+      "hash": "2970f204d7b42a2358a061b532fa53aea740c866f2f62d79a75b235a6e8fc9a2",
+      "bin": "OfficeCLI.exe"
     },
-    "checkver": {
-        "github": "https://github.com/iOfficeAI/OfficeCLI"
-    },
-    "autoupdate": {
-        "architecture": {
-            "arm64": {
-                "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v$version/officecli-win-arm64.exe#/OfficeCLI.exe"
-            },
-            "64bit": {
-                "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v$version/officecli-win-x64.exe#/OfficeCLI.exe"
-            }
-        }
+    "64bit": {
+      "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-x64.exe#/OfficeCLI.exe",
+      "hash": "cd983991c456c820fc85121dabcf4694d58a86a627821cbdde3b4c5452688ed5",
+      "bin": "OfficeCLI.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/iOfficeAI/OfficeCLI"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v$version/officecli-win-arm64.exe#/OfficeCLI.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v$version/officecli-win-x64.exe#/OfficeCLI.exe"
+      }
+    }
+  }
 }

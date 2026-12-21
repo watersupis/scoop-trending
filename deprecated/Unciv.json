@@ -4,5 +4,11 @@
   "homepage": "https://github.com/yairm210/Unciv",
   "license": "MPL-2.0",
   "url": "https://github.com/yairm210/Unciv/releases/download/4.20.14/Unciv.msi",
-  "hash": "sha256:b253a0431b4bcacd5c2e2b81ef4f3f74d7acb3970c87a80e4a3f67df221cdc2c"
+  "hash": "sha256:b253a0431b4bcacd5c2e2b81ef4f3f74d7acb3970c87a80e4a3f67df221cdc2c",
+  "installer": {
+    "args": [
+      "/qn",
+      "/norestart"
+    ]
+  }
 }

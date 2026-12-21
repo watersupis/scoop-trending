@@ -4,5 +4,10 @@
   "homepage": "https://github.com/Orkas-AI/Orkas",
   "license": "MIT",
   "url": "https://github.com/Orkas-AI/Orkas/releases/download/v2026.10.27/Orkas.Setup.1.9.5.exe",
-  "hash": "sha256:3e6c7ecb08396fd0c0a349c1bd31466542901b2bd094f2a311c21064aeaac74a"
+  "hash": "sha256:3e6c7ecb08396fd0c0a349c1bd31466542901b2bd094f2a311c21064aeaac74a",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

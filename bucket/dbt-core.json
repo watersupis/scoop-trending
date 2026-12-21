@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/dbt-labs/dbt-core/releases/download/v$version/dbt_core-$version.tar.gz"
-  }
+  },
+  "extract_dir": "dbt_core-1.11.11",
+  "bin": "dbt/docs/make.bat"
 }

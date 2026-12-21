@@ -1,0 +1,9 @@
+{
+  "version": "0.8.13",
+  "description": "\ud83d\udcd1 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+  "homepage": "https://github.com/VectifyAI/PageIndex",
+  "license": "MIT",
+  "url": "https://github.com/VectifyAI/PageIndex/releases/download/v0.8.13/pageindex-0.8.13.tar.gz",
+  "hash": "2ef63b01029d4fa31498fa2a1cb5d7a9ccd3d9d6e55745b4c9d2024928a07102",
+  "extract_dir": "pageindex-0.2.20"
+}

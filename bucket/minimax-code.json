@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/MiniMax-AI/minimax-code/releases/download/v$version/minimax-code-$version.tar.gz"
-  }
+  },
+  "extract_dir": "package",
+  "bin": "vendor/srt-win/arm64/srt-win.exe"
 }

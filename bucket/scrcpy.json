@@ -6,15 +6,21 @@
   "architecture": {
     "32bit": {
       "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win32-v5.1.zip",
-      "hash": "sha256:cc2a110e7caa93f32aa2c9a0cc2d5e8158fabfb07e30e38a276f04839986b641"
+      "hash": "sha256:cc2a110e7caa93f32aa2c9a0cc2d5e8158fabfb07e30e38a276f04839986b641",
+      "extract_dir": "scrcpy-win32-v5.1",
+      "bin": "scrcpy.exe"
     },
     "64bit": {
       "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win64-v5.1.zip",
-      "hash": "sha256:c605b06a5875f54dcceecc499dcee0eca0e3102ecfacf738660c12dbcbdc78d4"
+      "hash": "sha256:c605b06a5875f54dcceecc499dcee0eca0e3102ecfacf738660c12dbcbdc78d4",
+      "extract_dir": "scrcpy-win64-v5.1",
+      "bin": "scrcpy.exe"
     },
     "arm64": {
       "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-winarm64-v5.1.zip",
-      "hash": "sha256:d8ef91552640f896fd79a8d09e0ed7b8dac7fc43263e26e4203b680c7a287ddc"
+      "hash": "sha256:d8ef91552640f896fd79a8d09e0ed7b8dac7fc43263e26e4203b680c7a287ddc",
+      "extract_dir": "scrcpy-winarm64-v5.1",
+      "bin": "scrcpy.exe"
     }
   },
   "checkver": {

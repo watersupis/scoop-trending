@@ -1,14 +1,15 @@
 {
-    "version": "2.4.0",
-    "description": "Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦",
-    "homepage": "https://github.com/JustVugg/colibri",
-    "license": "Apache-2.0",
-    "url": "https://github.com/JustVugg/colibri/releases/download/v2.4.0/colibri-v2.4.0-windows-x86_64.zip",
-    "hash": "7ca472458bb8770c10f3cc6aebda528a9af97e92fc5dcce2c547a831612a5bd0",
-    "checkver": {
-        "github": "https://github.com/JustVugg/colibri"
-    },
-    "autoupdate": {
-        "url": "https://github.com/JustVugg/colibri/releases/download/v$version/colibri-v$version-windows-x86_64.zip"
-    }
+  "version": "2.4.0",
+  "description": "Run frontier MoE models on hardware you already own \u2014 pure C, zero deps, experts streamed from disk. Tiny engine, immense model. \ud83d\udc26",
+  "homepage": "https://github.com/JustVugg/colibri",
+  "license": "Apache-2.0",
+  "url": "https://github.com/JustVugg/colibri/releases/download/v2.4.0/colibri-v2.4.0-windows-x86_64.zip",
+  "hash": "7ca472458bb8770c10f3cc6aebda528a9af97e92fc5dcce2c547a831612a5bd0",
+  "checkver": {
+    "github": "https://github.com/JustVugg/colibri"
+  },
+  "autoupdate": {
+    "url": "https://github.com/JustVugg/colibri/releases/download/v$version/colibri-v$version-windows-x86_64.zip"
+  },
+  "bin": "colibri.exe"
 }

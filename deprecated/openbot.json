@@ -1,0 +1,7 @@
+{
+  "version": "0.92.0",
+  "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+  "homepage": "https://github.com/nightly-labs/openbot",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "architecture": {}
+}

@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/horizon-rust/horizon/releases/download/v$version/horizon-windows-x64.zip"
-  }
+  },
+  "extract_dir": "horizon-windows-x64",
+  "bin": "horizon-client.exe"
 }

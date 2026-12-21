@@ -1,22 +1,23 @@
 {
-    "version": "2.39.7",
-    "description": "Secure environments for developers and their agents",
-    "homepage": "https://github.com/coder/coder",
-    "license": "AGPL-3.0-only",
-    "architecture": {
-        "arm64": {
-            "url": "https://github.com/coder/coder/releases/download/v2.39.7/coder_2.39.7_windows_arm64.zip",
-            "hash": "c8b2731b464b31b065a381371eed6e5ced6e095862f67b8cc20a97865c00ef4a"
-        }
-    },
-    "checkver": {
-        "github": "https://github.com/coder/coder"
-    },
-    "autoupdate": {
-        "architecture": {
-            "arm64": {
-                "url": "https://github.com/coder/coder/releases/download/v$version/coder_$version_windows_arm64.zip"
-            }
-        }
+  "version": "2.39.7",
+  "description": "Secure environments for developers and their agents",
+  "homepage": "https://github.com/coder/coder",
+  "license": "AGPL-3.0-only",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/coder/coder/releases/download/v2.39.7/coder_2.39.7_windows_arm64.zip",
+      "hash": "c8b2731b464b31b065a381371eed6e5ced6e095862f67b8cc20a97865c00ef4a",
+      "bin": "coder.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/coder/coder"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/coder/coder/releases/download/v$version/coder_$version_windows_arm64.zip"
+      }
+    }
+  }
 }

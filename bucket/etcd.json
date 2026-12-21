@@ -1,14 +1,16 @@
 {
-    "version": "3.7.5",
-    "description": "Distributed reliable key-value store for the most critical data of a distributed system",
-    "homepage": "https://github.com/etcd-io/etcd",
-    "license": "Apache-2.0",
-    "url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-windows-amd64.zip",
-    "hash": "48c4cf4a13823cef7715c13de14e1709c555476c3eb5d47944fcb942ee926b4b",
-    "checkver": {
-        "github": "https://github.com/etcd-io/etcd"
-    },
-    "autoupdate": {
-        "url": "https://github.com/etcd-io/etcd/releases/download/v$version/etcd-v$version-windows-amd64.zip"
-    }
+  "version": "3.7.5",
+  "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+  "homepage": "https://github.com/etcd-io/etcd",
+  "license": "Apache-2.0",
+  "url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-windows-amd64.zip",
+  "hash": "48c4cf4a13823cef7715c13de14e1709c555476c3eb5d47944fcb942ee926b4b",
+  "checkver": {
+    "github": "https://github.com/etcd-io/etcd"
+  },
+  "autoupdate": {
+    "url": "https://github.com/etcd-io/etcd/releases/download/v$version/etcd-v$version-windows-amd64.zip"
+  },
+  "extract_dir": "etcd-v3.7.3-windows-amd64",
+  "bin": "etcd.exe"
 }

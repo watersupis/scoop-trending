@@ -1,0 +1,8 @@
+{
+  "version": "2026.12.15",
+  "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
+  "homepage": "https://github.com/harry7557558/spirula-studio",
+  "license": "GPL-3.0-only",
+  "url": "https://github.com/harry7557558/spirula-studio/releases/download/v2026.12.15/spirula-2026.12.15-ubuntu-vulkan-x86_64.zip",
+  "hash": "92e8f7a8f4cc8d4a143a9e2f3e7a8f3b8910dc24c0f41dbccb84c926a820f9b5"
+}

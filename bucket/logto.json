@@ -1,14 +1,16 @@
 {
-    "version": "1.47.0",
-    "description": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
-    "homepage": "https://github.com/logto-io/logto",
-    "license": "MPL-2.0",
-    "url": "https://github.com/logto-io/logto/releases/download/v1.47.0/logto.tar.gz",
-    "hash": "d9fe120152898da9ec7982997b5665b1c5f17fc36d5e98ea6a7bc3a17506b1cb",
-    "checkver": {
-        "github": "https://github.com/logto-io/logto"
-    },
-    "autoupdate": {
-        "url": "https://github.com/logto-io/logto/releases/download/v$version/logto.tar.gz"
-    }
+  "version": "1.47.0",
+  "description": "\ud83e\uddd1\u200d\ud83d\ude80 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
+  "homepage": "https://github.com/logto-io/logto",
+  "license": "MPL-2.0",
+  "url": "https://github.com/logto-io/logto/releases/download/v1.47.0/logto.tar.gz",
+  "hash": "d9fe120152898da9ec7982997b5665b1c5f17fc36d5e98ea6a7bc3a17506b1cb",
+  "checkver": {
+    "github": "https://github.com/logto-io/logto"
+  },
+  "autoupdate": {
+    "url": "https://github.com/logto-io/logto/releases/download/v$version/logto.tar.gz"
+  },
+  "extract_dir": "logto",
+  "bin": "node_modules/.pnpm/nodemon@3.1.7/node_modules/nodemon/bin/windows-kill.exe"
 }

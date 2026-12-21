@@ -6,11 +6,13 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-windows-arm64-portable-unsigned.zip",
-      "hash": "sha256:fc70ae61596c3eeb7d230687075b976428ced3f022c85fd1f6604f875910c2f5"
+      "hash": "sha256:fc70ae61596c3eeb7d230687075b976428ced3f022c85fd1f6604f875910c2f5",
+      "bin": "HentaiPark.exe"
     },
     "64bit": {
       "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-windows-x64-portable-unsigned.zip",
-      "hash": "sha256:58666834a63b7dd838595b3bf9b7e99b66bed071aa7f8c5c3973fdd29e72455e"
+      "hash": "sha256:58666834a63b7dd838595b3bf9b7e99b66bed071aa7f8c5c3973fdd29e72455e",
+      "bin": "HentaiPark.exe"
     }
   },
   "checkver": {

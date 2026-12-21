@@ -1,14 +1,16 @@
 {
-    "version": "1.7.7",
-    "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-    "homepage": "https://github.com/HKUDS/DeepTutor",
-    "license": "Apache-2.0",
-    "url": "https://github.com/HKUDS/DeepTutor/releases/download/v1.7.7/Open-DeepTutor-Windows-v1.7.7-Portable.zip",
-    "hash": "cb4248cc166f7343df235ec7dfb8512c98e6c91adf05b9a929e295fa01d02cb0",
-    "checkver": {
-        "github": "https://github.com/HKUDS/DeepTutor"
-    },
-    "autoupdate": {
-        "url": "https://github.com/HKUDS/DeepTutor/releases/download/v$version/Open-DeepTutor-Windows-v$version-Portable.zip"
-    }
+  "version": "1.7.7",
+  "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+  "homepage": "https://github.com/HKUDS/DeepTutor",
+  "license": "Apache-2.0",
+  "url": "https://github.com/HKUDS/DeepTutor/releases/download/v1.7.7/Open-DeepTutor-Windows-v1.7.7-Portable.zip",
+  "hash": "cb4248cc166f7343df235ec7dfb8512c98e6c91adf05b9a929e295fa01d02cb0",
+  "checkver": {
+    "github": "https://github.com/HKUDS/DeepTutor"
+  },
+  "autoupdate": {
+    "url": "https://github.com/HKUDS/DeepTutor/releases/download/v$version/Open-DeepTutor-Windows-v$version-Portable.zip"
+  },
+  "extract_dir": "Open DeepTutor-win32-x64",
+  "bin": "Open DeepTutor.exe"
 }

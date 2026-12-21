@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/manaflow-ai/cmux/releases/download/v$version/gettext-0.24.tar.gz"
-  }
+  },
+  "extract_dir": "gettext-0.24",
+  "bin": "gettext-tools/m4/csharpexec-test.exe"
 }

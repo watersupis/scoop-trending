@@ -1,29 +1,23 @@
 {
-    "version": "3.4.0",
-    "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
-    "homepage": "https://github.com/Automattic/harper",
-    "license": "Apache-2.0",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/Automattic/harper/releases/download/v3.4.0/harper-chrome-plugin.zip",
-            "hash": "5501f778d2a78e3c8114989fb5119c1d4912f2719e04e919a73343c3f5392ac8"
-        },
-        "32bit": {
-            "url": "https://github.com/Automattic/harper/releases/download/v3.4.0/harper-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "116503f6ceef1cb7d562dfe46da9313109e9d66c0227f36330c3482cde11e1e3"
-        }
-    },
-    "checkver": {
-        "github": "https://github.com/Automattic/harper"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/Automattic/harper/releases/download/v$version/harper-chrome-plugin.zip"
-            },
-            "32bit": {
-                "url": "https://github.com/Automattic/harper/releases/download/v$version/harper-cli-x86_64-pc-windows-msvc.zip"
-            }
-        }
+  "version": "3.4.0",
+  "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
+  "homepage": "https://github.com/Automattic/harper",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Automattic/harper/releases/download/v3.4.0/harper-cli-x86_64-pc-windows-msvc.zip",
+      "hash": "116503f6ceef1cb7d562dfe46da9313109e9d66c0227f36330c3482cde11e1e3",
+      "bin": "harper-cli.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/Automattic/harper"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Automattic/harper/releases/download/v$version/harper-cli-x86_64-pc-windows-msvc.zip"
+      }
+    }
+  }
 }

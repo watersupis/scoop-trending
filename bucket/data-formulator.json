@@ -12,5 +12,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/microsoft/data-formulator/releases/download/$version/Data-Formulator-Windows-x64.zip"
-  }
+  },
+  "extract_dir": "Data Formulator",
+  "bin": "Data Formulator.exe"
 }

@@ -6,11 +6,15 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/xerj-org/xerj/releases/download/v1.0.0-rc.95/xerj-1.0.0-rc.95-aarch64-pc-windows-msvc.zip",
-      "hash": "sha256:9055c061c6c835a0000d651f31c7eda056fdbb223b6c87fe6d30aeefd2cbad79"
+      "hash": "sha256:9055c061c6c835a0000d651f31c7eda056fdbb223b6c87fe6d30aeefd2cbad79",
+      "extract_dir": "xerj-1.0.0-rc.95-aarch64-pc-windows-msvc",
+      "bin": "xerj.exe"
     },
-    "32bit": {
+    "64bit": {
       "url": "https://github.com/xerj-org/xerj/releases/download/v1.0.0-rc.95/xerj-1.0.0-rc.95-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:23648a3b2e3965b60c4939876a1f3d43f1b9a609b61b3d406e752b8336220385"
+      "hash": "sha256:23648a3b2e3965b60c4939876a1f3d43f1b9a609b61b3d406e752b8336220385",
+      "extract_dir": "xerj-1.0.0-rc.95-x86_64-pc-windows-msvc",
+      "bin": "xerj.exe"
     }
   },
   "checkver": {
@@ -21,7 +25,7 @@
       "arm64": {
         "url": "https://github.com/xerj-org/xerj/releases/download/v$version/xerj-$version-aarch64-pc-windows-msvc.zip"
       },
-      "32bit": {
+      "64bit": {
         "url": "https://github.com/xerj-org/xerj/releases/download/v$version/xerj-$version-x86_64-pc-windows-msvc.zip"
       }
     }

@@ -4,5 +4,11 @@
   "homepage": "https://github.com/tw93/Pake",
   "license": "GPL-3.0-only",
   "url": "https://github.com/tw93/Pake/releases/download/V3.11.10/ChatGPT_x64.msi",
-  "hash": "sha256:0c9cc4ebdcce13cc564d34a15bea626304285b5af6a01d8244530009b09679f0"
+  "hash": "sha256:0c9cc4ebdcce13cc564d34a15bea626304285b5af6a01d8244530009b09679f0",
+  "installer": {
+    "args": [
+      "/qn",
+      "/norestart"
+    ]
+  }
 }

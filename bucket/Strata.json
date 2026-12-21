@@ -4,9 +4,10 @@
   "homepage": "https://github.com/Niko1221/Strata",
   "license": "MIT",
   "architecture": {
-    "32bit": {
+    "64bit": {
       "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.28/strata-control-0.1.75.0-windows-x86_64.zip",
-      "hash": "sha256:5cb7fcb867f56db78270b020a4fb3d8930136a409e28a42063ba752b0f38fa52"
+      "hash": "sha256:5cb7fcb867f56db78270b020a4fb3d8930136a409e28a42063ba752b0f38fa52",
+      "bin": "python/python.exe"
     }
   },
   "checkver": {
@@ -14,7 +15,7 @@
   },
   "autoupdate": {
     "architecture": {
-      "32bit": {
+      "64bit": {
         "url": "https://github.com/Niko1221/Strata/releases/download/v$version/strata-control-0.1.75.0-windows-x86_64.zip"
       }
     }

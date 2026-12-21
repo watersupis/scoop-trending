@@ -4,5 +4,11 @@
   "homepage": "https://github.com/OtterMind/Chat2DB",
   "license": "Apache-2.0",
   "url": "https://github.com/OtterMind/Chat2DB/releases/download/v5.3.0/Chat2DB-Community-5.3.0.msi",
-  "hash": "sha256:260e6fadcf2d9592fe0b1817b767606179e33e39dc0b083d945432688dd0b45d"
+  "hash": "sha256:260e6fadcf2d9592fe0b1817b767606179e33e39dc0b083d945432688dd0b45d",
+  "installer": {
+    "args": [
+      "/qn",
+      "/norestart"
+    ]
+  }
 }

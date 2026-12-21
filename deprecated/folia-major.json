@@ -4,5 +4,10 @@
   "homepage": "https://github.com/chthollyphile/folia-major",
   "license": "AGPL-3.0-only",
   "url": "https://github.com/chthollyphile/folia-major/releases/download/v0.5.21/Folia-Setup-0.5.21.exe",
-  "hash": "sha256:15c88cc74f089ae128a6fc08a3ec386d6855844bb21c0b031a18ea04ffb9aa1a"
+  "hash": "sha256:15c88cc74f089ae128a6fc08a3ec386d6855844bb21c0b031a18ea04ffb9aa1a",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

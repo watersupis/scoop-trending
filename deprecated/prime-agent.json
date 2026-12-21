@@ -1,0 +1,9 @@
+{
+  "version": "0.10.10",
+  "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
+  "homepage": "https://github.com/PrimeIntellect-ai/prime-agent",
+  "license": "MIT",
+  "url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10.tgz",
+  "hash": "aba2918bd4ceb7184d4423ecb7d6b6411a318b350dd47c36ccc479ff8d260cbf",
+  "extract_dir": "package"
+}

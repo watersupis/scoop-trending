@@ -4,5 +4,10 @@
   "homepage": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
   "license": "MIT",
   "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/download/v1.2.1/open-llm-vtuber-1.2.1-setup.exe",
-  "hash": "sha256:2d9df10fe113f38d0f07ab226c8fd5f96e8d0472f0f75c625d641a8621385c9c"
+  "hash": "sha256:2d9df10fe113f38d0f07ab226c8fd5f96e8d0472f0f75c625d641a8621385c9c",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

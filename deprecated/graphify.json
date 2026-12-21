@@ -1,0 +1,8 @@
+{
+  "version": "0.9.132",
+  "description": "AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable",
+  "homepage": "https://github.com/safishamsi/graphify",
+  "license": "Apache-2.0",
+  "url": "https://github.com/safishamsi/graphify/releases/download/v0.9.132/graphify-self-graph.tar.gz",
+  "hash": "d5dbb5c9c23ecd66b9105f02a1ed90991926ebd8c18e0bdf192150fa637b62c7"
+}

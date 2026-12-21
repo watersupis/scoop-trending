@@ -4,5 +4,10 @@
   "homepage": "https://github.com/stablyai/orca",
   "license": "MIT",
   "url": "https://github.com/stablyai/orca/releases/download/v1.4.94/orca-windows-setup.exe",
-  "hash": "sha256:dee208f11bb37fb801a0880239032a33ca07365075292847cff6b69f5d183974"
+  "hash": "sha256:dee208f11bb37fb801a0880239032a33ca07365075292847cff6b69f5d183974",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

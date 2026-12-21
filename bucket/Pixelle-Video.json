@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/AIDC-AI/Pixelle-Video/releases/download/v$version/Pixelle-Video-v$version-win64.zip"
-  }
+  },
+  "extract_dir": "Pixelle-Video-v0.1.15-win64",
+  "bin": "python/python311/Scripts/pixelle-video.exe"
 }

@@ -1,0 +1,7 @@
+{
+  "version": "0.0.69",
+  "description": "Very low latency speech to text, intent recognition, and text to speech, for building voice agents and interfaces",
+  "homepage": "https://github.com/moonshine-ai/moonshine",
+  "license": "MIT",
+  "architecture": {}
+}

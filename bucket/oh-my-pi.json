@@ -1,15 +1,15 @@
 {
-    "version": "19.8.6",
-    "description": "⌥  AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more",
-    "homepage": "https://github.com/can1357/oh-my-pi",
-    "license": "MIT",
-    "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-windows-x64.exe#/oh-my-pi.exe",
-    "hash": "df3327b436108b90d11378649e090e998211ba2cedc081797779fefa92060d97",
-    "bin": "oh-my-pi.exe",
-    "checkver": {
-        "github": "https://github.com/can1357/oh-my-pi"
-    },
-    "autoupdate": {
-        "url": "https://github.com/can1357/oh-my-pi/releases/download/v$version/omp-windows-x64.exe#/oh-my-pi.exe"
-    }
+  "version": "19.8.6",
+  "description": "\u2325  AI Coding agent for the terminal \u2014 hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more",
+  "homepage": "https://github.com/can1357/oh-my-pi",
+  "license": "MIT",
+  "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-windows-x64.exe#/oh-my-pi.exe",
+  "hash": "df3327b436108b90d11378649e090e998211ba2cedc081797779fefa92060d97",
+  "bin": "oh-my-pi.exe",
+  "checkver": {
+    "github": "https://github.com/can1357/oh-my-pi"
+  },
+  "autoupdate": {
+    "url": "https://github.com/can1357/oh-my-pi/releases/download/v$version/omp-windows-x64.exe#/oh-my-pi.exe"
+  }
 }

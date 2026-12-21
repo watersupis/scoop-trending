@@ -1,14 +1,16 @@
 {
-    "version": "24.5.0",
-    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT ",
-    "homepage": "https://github.com/beenuar/AiSOC",
-    "license": "AGPL-3.0-only",
-    "url": "https://github.com/beenuar/AiSOC/releases/download/v24.5.0/aisoc-v24.5.0-source.tar.gz",
-    "hash": "f6528036dc177380964c31fccf9a6123788b94aba83c2e8a8683a994ad10bee1",
-    "checkver": {
-        "github": "https://github.com/beenuar/AiSOC"
-    },
-    "autoupdate": {
-        "url": "https://github.com/beenuar/AiSOC/releases/download/v$version/aisoc-v$version-source.tar.gz"
-    }
+  "version": "24.5.0",
+  "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT ",
+  "homepage": "https://github.com/beenuar/AiSOC",
+  "license": "AGPL-3.0-only",
+  "url": "https://github.com/beenuar/AiSOC/releases/download/v24.5.0/aisoc-v24.5.0-source.tar.gz",
+  "hash": "f6528036dc177380964c31fccf9a6123788b94aba83c2e8a8683a994ad10bee1",
+  "checkver": {
+    "github": "https://github.com/beenuar/AiSOC"
+  },
+  "autoupdate": {
+    "url": "https://github.com/beenuar/AiSOC/releases/download/v$version/aisoc-v$version-source.tar.gz"
+  },
+  "extract_dir": "aisoc-21.0.0",
+  "bin": "scripts/install/preflight.ps1"
 }

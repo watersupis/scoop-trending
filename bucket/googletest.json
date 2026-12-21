@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/google/googletest/releases/download/v$version/googletest-$version.tar.gz"
-  }
+  },
+  "extract_dir": "googletest-1.18.0",
+  "bin": "ci/windows-presubmit.bat"
 }
