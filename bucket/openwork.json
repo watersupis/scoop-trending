@@ -1,31 +1,31 @@
 {
-  "version": "0.18.10",
-  "description": "The open-source alternative to Claude Cowork (powered by opencode)",
-  "homepage": "https://github.com/different-ai/openwork",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/different-ai/openwork/releases/download/v0.18.10/openwork-cloud-win-arm64-0.18.10.exe#/openwork.exe",
-      "hash": "sha256:9381c3ad3932c9491163cbff377a8eedb1d882f7cd9ed3dd736d2d5e8fc9b38c",
-      "bin": "openwork.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/different-ai/openwork/releases/download/v0.18.10/openwork-cloud-win-x64-0.18.10.exe#/openwork.exe",
-      "hash": "sha256:481df1b4d0196c1bf19e41abf044818726ed4126235e6686cc07854c1a56e34c",
-      "bin": "openwork.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/different-ai/openwork"
-  },
-  "autoupdate": {
+    "version": "0.18.81",
+    "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+    "homepage": "https://github.com/different-ai/openwork",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/different-ai/openwork/releases/download/v$version/openwork-cloud-win-arm64-$version.exe#/openwork.exe"
-      },
-      "64bit": {
-        "url": "https://github.com/different-ai/openwork/releases/download/v$version/openwork-cloud-win-x64-$version.exe#/openwork.exe"
-      }
+        "arm64": {
+            "url": "https://github.com/different-ai/openwork/releases/download/v0.18.81/openwork-cloud-win-arm64-0.18.81.exe#/openwork.exe",
+            "hash": "d87c15d9155f342062f708a7bd60eefc51b9fc132d0d271878bba3262dc46edc",
+            "bin": "openwork.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/different-ai/openwork/releases/download/v0.18.81/openwork-cloud-win-x64-0.18.81.exe#/openwork.exe",
+            "hash": "1c10d4c405e7143173c3743310a12722c01ad0caf0cf1b05e536442677858f13",
+            "bin": "openwork.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/different-ai/openwork"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/different-ai/openwork/releases/download/v$version/openwork-cloud-win-arm64-$version.exe#/openwork.exe"
+            },
+            "64bit": {
+                "url": "https://github.com/different-ai/openwork/releases/download/v$version/openwork-cloud-win-x64-$version.exe#/openwork.exe"
+            }
+        }
     }
-  }
 }
