@@ -1,14 +1,14 @@
 {
-  "version": "0.7.12",
-  "description": "Give your agent CAD superpowers.",
-  "homepage": "https://github.com/earthtojake/text-to-cad",
-  "license": "MIT",
-  "url": "https://github.com/earthtojake/text-to-cad/releases/download/v0.7.12/cad-openai-plugin-0.7.12.zip",
-  "hash": "sha256:8c67241dc6e5ae6e23ecb3192d918cfa09ca88f539974c61a3870c84dadb1ffe",
-  "checkver": {
-    "github": "https://github.com/earthtojake/text-to-cad"
-  },
-  "autoupdate": {
-    "url": "https://github.com/earthtojake/text-to-cad/releases/download/v$version/cad-openai-plugin-$version.zip"
-  }
+    "version": "0.11.30",
+    "description": "Give your agent CAD superpowers.",
+    "homepage": "https://github.com/earthtojake/text-to-cad",
+    "license": "MIT",
+    "url": "https://github.com/earthtojake/text-to-cad/releases/download/v0.11.30/cad-openai-plugin-0.11.30.zip",
+    "hash": "1d1795632babfd05e7066e4b871fa9b659545bae4230b94868b43f187afec669",
+    "checkver": {
+        "github": "https://github.com/earthtojake/text-to-cad"
+    },
+    "autoupdate": {
+        "url": "https://github.com/earthtojake/text-to-cad/releases/download/v$version/cad-openai-plugin-$version.zip"
+    }
 }
