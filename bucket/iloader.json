@@ -1,15 +1,15 @@
 {
-  "version": "2.3.3",
-  "description": "User friendly sideloader",
-  "homepage": "https://github.com/nab138/iloader",
-  "license": "MIT",
-  "url": "https://github.com/nab138/iloader/releases/download/v2.3.3/iloader-windows-x64.exe#/iloader.exe",
-  "hash": "sha256:049c68b17a81f2312516cea4c5852e9fc58fe2a9b295bb2308ff5894eaa9b96c",
-  "bin": "iloader.exe",
-  "checkver": {
-    "github": "https://github.com/nab138/iloader"
-  },
-  "autoupdate": {
-    "url": "https://github.com/nab138/iloader/releases/download/v$version/iloader-windows-x64.exe#/iloader.exe"
-  }
+    "version": "2.4.5",
+    "description": "User friendly sideloader",
+    "homepage": "https://github.com/nab138/iloader",
+    "license": "MIT",
+    "url": "https://github.com/nab138/iloader/releases/download/v2.4.5/iloader-windows-x64.exe#/iloader.exe",
+    "hash": "5aa357186a9dee86d3e52e876f38e1d33fd1f17add33aa4780129abdc221e833",
+    "bin": "iloader.exe",
+    "checkver": {
+        "github": "https://github.com/nab138/iloader"
+    },
+    "autoupdate": {
+        "url": "https://github.com/nab138/iloader/releases/download/v$version/iloader-windows-x64.exe#/iloader.exe"
+    }
 }
