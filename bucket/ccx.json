@@ -1,31 +1,31 @@
 {
-  "version": "2.8.17",
-  "description": "Claude / Codex / Gemini API Proxy - CCX",
-  "homepage": "https://github.com/BenedictKing/ccx",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/ccx-windows-amd64.exe#/ccx.exe",
-      "hash": "sha256:295e9d7c771aca2d0de048def7a38d9526fcf29431ec57cbe57d5411dcdf3131",
-      "bin": "ccx.exe"
-    },
-    "arm64": {
-      "url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/ccx-windows-arm64.exe#/ccx.exe",
-      "hash": "sha256:cf50e9ae6c29141bc7a2a26b47f07e113978d0299c636f6cdce398591ad44354",
-      "bin": "ccx.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/BenedictKing/ccx"
-  },
-  "autoupdate": {
+    "version": "2.9.37",
+    "description": "Claude / Codex / Gemini API Proxy - CCX",
+    "homepage": "https://github.com/BenedictKing/ccx",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/BenedictKing/ccx/releases/download/v$version/ccx-windows-amd64.exe#/ccx.exe"
-      },
-      "arm64": {
-        "url": "https://github.com/BenedictKing/ccx/releases/download/v$version/ccx-windows-arm64.exe#/ccx.exe"
-      }
+        "64bit": {
+            "url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/ccx-windows-amd64.exe#/ccx.exe",
+            "hash": "e28c017dfb779307214e8ffc8682f0b86473a0886b00cb1b97d2151ed4b658e8",
+            "bin": "ccx.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/ccx-windows-arm64.exe#/ccx.exe",
+            "hash": "7c0e9bda2628c752c231465e8ef5b3a4427383ecfcb44ec5fe3c7971cc29428d",
+            "bin": "ccx.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/BenedictKing/ccx"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/BenedictKing/ccx/releases/download/v$version/ccx-windows-amd64.exe#/ccx.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/BenedictKing/ccx/releases/download/v$version/ccx-windows-arm64.exe#/ccx.exe"
+            }
+        }
     }
-  }
 }
