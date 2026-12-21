@@ -1,38 +1,38 @@
 {
-  "version": "0.5.7",
-  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia a",
-  "homepage": "https://github.com/Zaneris/passenger",
-  "license": "MIT",
-  "architecture": {
-    "32bit": {
-      "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-debugger-win-x86.zip",
-      "hash": "sha256:61a979732245097d29091eae5842f10cc61358c00d08a4bcde95aa08c97d4e07"
-    },
-    "arm64": {
-      "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-arm64.exe#/passenger.exe",
-      "hash": "sha256:5e92238b2704f007d9de9767e64f764669bc56f729122e8b8b316824860b37a7",
-      "bin": "passenger.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-x64.exe#/passenger.exe",
-      "hash": "sha256:9583d8246aa7302031516045ea960cb8c19eb21e5b42a83f66555c03eb8c4d68",
-      "bin": "passenger.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/Zaneris/passenger"
-  },
-  "autoupdate": {
+    "version": "0.5.8",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia a",
+    "homepage": "https://github.com/Zaneris/passenger",
+    "license": "MIT",
     "architecture": {
-      "32bit": {
-        "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-debugger-win-x86.zip"
-      },
-      "arm64": {
-        "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-arm64.exe#/passenger.exe"
-      },
-      "64bit": {
-        "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-x64.exe#/passenger.exe"
-      }
+        "32bit": {
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.8/Passenger-debugger-win-x86.zip",
+            "hash": "d4d9f59ba90fc0d48fb4687acfdd08a05711c8ebc57937393a39bbda92254dfb"
+        },
+        "arm64": {
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.8/Passenger-windows-arm64.exe#/passenger.exe",
+            "hash": "f3a28dc855a43f6d23a74c40ae5d97111097e592fc32ea55ffcee3a60affe6a6",
+            "bin": "passenger.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.8/Passenger-windows-x64.exe#/passenger.exe",
+            "hash": "b9339b64c2b6f82c13bcff1ea378dac7592879ff042def31186ee22a1b3c6607",
+            "bin": "passenger.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Zaneris/passenger"
+    },
+    "autoupdate": {
+        "architecture": {
+            "32bit": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-debugger-win-x86.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-arm64.exe#/passenger.exe"
+            },
+            "64bit": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-x64.exe#/passenger.exe"
+            }
+        }
     }
-  }
 }
