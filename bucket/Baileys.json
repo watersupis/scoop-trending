@@ -1,14 +1,14 @@
 {
-  "version": "7.0.0-rc14",
-  "description": "Socket-based TS/JavaScript API for WhatsApp Web",
-  "homepage": "https://github.com/WhiskeySockets/Baileys",
-  "license": "unknown",
-  "url": "https://github.com/WhiskeySockets/Baileys/releases/download/v7.0.0-rc14/baileys.tgz",
-  "hash": "sha256:3fbcc1a85e1302755520c2baf51d3d342d42914aaf39ed2bce80c0dbd2d3483b",
-  "checkver": {
-    "github": "https://github.com/WhiskeySockets/Baileys"
-  },
-  "autoupdate": {
-    "url": "https://github.com/WhiskeySockets/Baileys/releases/download/v$version/baileys.tgz"
-  }
+    "version": "7.2.4",
+    "description": "Socket-based TS/JavaScript API for WhatsApp Web",
+    "homepage": "https://github.com/WhiskeySockets/Baileys",
+    "license": "unknown",
+    "url": "https://github.com/WhiskeySockets/Baileys/releases/download/v7.2.4/baileys.tgz",
+    "hash": "c7ea7f32147b4a75394817ab4c71e6eb81a92a64a1553ea56dd9621052031ea4",
+    "checkver": {
+        "github": "https://github.com/WhiskeySockets/Baileys"
+    },
+    "autoupdate": {
+        "url": "https://github.com/WhiskeySockets/Baileys/releases/download/v$version/baileys.tgz"
+    }
 }
