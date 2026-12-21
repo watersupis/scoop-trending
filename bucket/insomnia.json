@@ -1,17 +1,17 @@
 {
-  "version": "core@13.0.1",
-  "description": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
-  "homepage": "https://github.com/Kong/insomnia",
-  "license": "Apache-2.0",
-  "url": "https://github.com/Kong/insomnia/releases/download/core%4013.0.1/Insomnia.Core-13.0.1.exe#/insomnia.exe",
-  "hash": "sha256:78c8fbd4cbe6d7d1d4f43bfe23bfa477ce01291c83d9316d6b55c62200368a48",
-  "bin": "insomnia.exe",
-  "checkver": {
-    "github": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"core@([\\d.]+)\""
-  },
-  "autoupdate": {
-    "url": "https://github.com/Kong/insomnia/releases/download/core%40$version/Insomnia.Core-$version.exe#/insomnia.exe"
-  }
+    "version": "13.5.0",
+    "description": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
+    "homepage": "https://github.com/Kong/insomnia",
+    "license": "Apache-2.0",
+    "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.exe#/insomnia.exe",
+    "hash": "492ea782ead45767fdfa33dba02f23ba5dd9f57ccf241eeafa019a49adcd2388",
+    "bin": "insomnia.exe",
+    "checkver": {
+        "github": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"core@([\\d.]+)\""
+    },
+    "autoupdate": {
+        "url": "https://github.com/Kong/insomnia/releases/download/core%40$version/Insomnia.Core-$version.exe#/insomnia.exe"
+    }
 }
