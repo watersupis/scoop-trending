@@ -1,29 +1,29 @@
 {
-  "version": "2.6.0",
-  "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
-  "homepage": "https://github.com/Automattic/harper",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/Automattic/harper/releases/download/v2.6.0/harper-chrome-plugin.zip",
-      "hash": "sha256:1185e6c870747aa11de7fafaea69d4504d52195f62408abe62a745518a5f3562"
-    },
-    "32bit": {
-      "url": "https://github.com/Automattic/harper/releases/download/v2.6.0/harper-cli-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:1669fe72aef1ac31af8097e85b26f3d5f056c401316bdf43deea9923423227c7"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/Automattic/harper"
-  },
-  "autoupdate": {
+    "version": "3.4.0",
+    "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
+    "homepage": "https://github.com/Automattic/harper",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/Automattic/harper/releases/download/v$version/harper-chrome-plugin.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/Automattic/harper/releases/download/v$version/harper-cli-x86_64-pc-windows-msvc.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/Automattic/harper/releases/download/v3.4.0/harper-chrome-plugin.zip",
+            "hash": "5501f778d2a78e3c8114989fb5119c1d4912f2719e04e919a73343c3f5392ac8"
+        },
+        "32bit": {
+            "url": "https://github.com/Automattic/harper/releases/download/v3.4.0/harper-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "116503f6ceef1cb7d562dfe46da9313109e9d66c0227f36330c3482cde11e1e3"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Automattic/harper"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Automattic/harper/releases/download/v$version/harper-chrome-plugin.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/Automattic/harper/releases/download/v$version/harper-cli-x86_64-pc-windows-msvc.zip"
+            }
+        }
     }
-  }
 }
