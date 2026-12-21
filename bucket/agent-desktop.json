@@ -1,29 +1,29 @@
 {
-  "version": "1.1.0",
-  "description": "Computer use CLI for AI agents",
-  "homepage": "https://github.com/vercel-labs/agent-desktop",
-  "license": "Apache-2.0",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v1.1.0/agent-desktop-ffi-v1.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": "sha256:ad2162eb2da0f4b7a92ac6e7a6139777b53f413244c0cb72cf188f607c2cc634"
-    },
-    "32bit": {
-      "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v1.1.0/agent-desktop-ffi-v1.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:b6eb41a84d3dc53547c66592ba5cc22d5cd806bb3f3fc5e37c73b6b032e3c6c4"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/vercel-labs/agent-desktop"
-  },
-  "autoupdate": {
+    "version": "1.4.1",
+    "description": "Computer use CLI for AI agents",
+    "homepage": "https://github.com/vercel-labs/agent-desktop",
+    "license": "Apache-2.0",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v$version/agent-desktop-ffi-v$version-aarch64-pc-windows-msvc.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v$version/agent-desktop-ffi-v$version-x86_64-pc-windows-msvc.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v1.4.1/agent-desktop-ffi-v1.4.1-aarch64-pc-windows-msvc.zip",
+            "hash": "b1a25882ce29aa8a6683f1cc2d3f81661f734c4d992809f68084ed423b9c3960"
+        },
+        "32bit": {
+            "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v1.4.1/agent-desktop-ffi-v1.4.1-x86_64-pc-windows-msvc.zip",
+            "hash": "50482de964c1dc1365d19ab3123a7ad04d008eb3b450042409cd0e94470e746b"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/vercel-labs/agent-desktop"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v$version/agent-desktop-ffi-v$version-aarch64-pc-windows-msvc.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v$version/agent-desktop-ffi-v$version-x86_64-pc-windows-msvc.zip"
+            }
+        }
     }
-  }
 }
