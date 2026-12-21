@@ -1,29 +1,29 @@
 {
-  "version": "0.1.11",
-  "description": "Self-hosted deployment platform",
-  "homepage": "https://github.com/oblien/openship",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/oblien/openship/releases/download/v0.1.11/openship-dashboard-v0.1.11.tar.gz",
-      "hash": "sha256:cd87327bcaa44cd73ae33b4e30b60e77d7d1e1584d8f4e0ef776f09c4fb26587"
-    },
-    "32bit": {
-      "url": "https://github.com/oblien/openship/releases/download/v0.1.11/Openship-win32-x64.zip",
-      "hash": "sha256:66db680fcc64e08da349ece53f4bbf7e42087175307f75f78cec46b5f9b2a067"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/oblien/openship"
-  },
-  "autoupdate": {
+    "version": "2.1.2",
+    "description": "Self-hosted deployment platform",
+    "homepage": "https://github.com/oblien/openship",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/oblien/openship/releases/download/v$version/openship-dashboard-v$version.tar.gz"
-      },
-      "32bit": {
-        "url": "https://github.com/oblien/openship/releases/download/v$version/Openship-win32-x64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/oblien/openship/releases/download/v2.1.2/openship-dashboard-v2.1.2.tar.gz",
+            "hash": "71bb538d447b5992f285c4ec78dd2bc157dda1b387b398391bfd234b44792435"
+        },
+        "32bit": {
+            "url": "https://github.com/oblien/openship/releases/download/v2.1.2/Openship-win32-x64.zip",
+            "hash": "5f2559f45ec734b0424c65857115ee9b8dd2b5e43732f8613b46d2ad69da9b37"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/oblien/openship"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/oblien/openship/releases/download/v$version/openship-dashboard-v$version.tar.gz"
+            },
+            "32bit": {
+                "url": "https://github.com/oblien/openship/releases/download/v$version/Openship-win32-x64.zip"
+            }
+        }
     }
-  }
 }
