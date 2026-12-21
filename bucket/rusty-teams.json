@@ -1,31 +1,31 @@
 {
-  "version": "0.9.0",
-  "description": "A fast, native Microsoft Teams chat client.",
-  "homepage": "https://github.com/danieldaeschle/rusty-teams",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.9.0/rusty-teams-0.9.0-windows-amd64.exe#/rusty-teams.exe",
-      "hash": "sha256:456f626a8e57845ae6715940730cbbedc0124922c47e8eaa60c10b7d86079e40",
-      "bin": "rusty-teams.exe"
-    },
-    "arm64": {
-      "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.9.0/rusty-teams-0.9.0-windows-arm64.exe#/rusty-teams.exe",
-      "hash": "sha256:681396c9ac0ee1086552f3f847580a37792c43eea19e59df92d80895db039217",
-      "bin": "rusty-teams.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/danieldaeschle/rusty-teams"
-  },
-  "autoupdate": {
+    "version": "0.11.0",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "homepage": "https://github.com/danieldaeschle/rusty-teams",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v$version/rusty-teams-$version-windows-amd64.exe#/rusty-teams.exe"
-      },
-      "arm64": {
-        "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v$version/rusty-teams-$version-windows-arm64.exe#/rusty-teams.exe"
-      }
+        "64bit": {
+            "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.11.0/rusty-teams-0.11.0-windows-amd64.exe#/rusty-teams.exe",
+            "hash": "c511268d8c9d3dd498ca3697aef825c77caab1270109cd34012508d506a9f8e5",
+            "bin": "rusty-teams.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.11.0/rusty-teams-0.11.0-windows-arm64.exe#/rusty-teams.exe",
+            "hash": "23e03e16f8a36bd6da02cb4b53785af4a23fc86283622521bb4c6cbedf3c269a",
+            "bin": "rusty-teams.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v$version/rusty-teams-$version-windows-amd64.exe#/rusty-teams.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v$version/rusty-teams-$version-windows-arm64.exe#/rusty-teams.exe"
+            }
+        }
     }
-  }
 }
