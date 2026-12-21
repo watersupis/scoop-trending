@@ -1,14 +1,14 @@
 {
-  "version": "1.4.0",
-  "description": "Fully automatic censorship removal for language models",
-  "homepage": "https://github.com/p-e-w/heretic",
-  "license": "AGPL-3.0-only",
-  "url": "https://github.com/p-e-w/heretic/releases/download/v1.4.0/heretic-1.4.0.zip",
-  "hash": "sha256:02dcaec06c513aa353d4323ca4140650291bb0f6661439fbb283f8bf3f5b9057",
-  "checkver": {
-    "github": "https://github.com/p-e-w/heretic"
-  },
-  "autoupdate": {
-    "url": "https://github.com/p-e-w/heretic/releases/download/v$version/heretic-$version.zip"
-  }
+    "version": "2.1.0",
+    "description": "Fully automatic censorship removal for language models",
+    "homepage": "https://github.com/p-e-w/heretic",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/p-e-w/heretic/releases/download/v2.1.0/heretic-2.1.0.zip",
+    "hash": "419def399af74e88f5c1e3e6eb15972bf02fb5d715fdaa6a2af9c7bc21989be3",
+    "checkver": {
+        "github": "https://github.com/p-e-w/heretic"
+    },
+    "autoupdate": {
+        "url": "https://github.com/p-e-w/heretic/releases/download/v$version/heretic-$version.zip"
+    }
 }
