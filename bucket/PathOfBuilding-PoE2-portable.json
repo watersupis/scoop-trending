@@ -1,14 +1,14 @@
 {
-  "version": "0.25.0",
-  "description": "",
-  "homepage": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-  "license": "MIT",
-  "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v0.25.0/PathOfBuildingCommunity-PoE2-Portable.zip",
-  "hash": "sha256:53a1c864a462170c34c732f84781f5bdb0a98be0a346f02beab4cceeca3f4fe8",
-  "checkver": {
-    "github": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
-  },
-  "autoupdate": {
-    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v$version/PathOfBuildingCommunity-PoE2-Portable.zip"
-  }
+    "version": "0.27.0",
+    "description": "",
+    "homepage": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "license": "MIT",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v0.27.0/PathOfBuildingCommunity-PoE2-Portable.zip",
+    "hash": "20501609561a46fe8b5077e1722a1a727e82b9bdf3b4b92497a7804c8b3454d0",
+    "checkver": {
+        "github": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    "autoupdate": {
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v$version/PathOfBuildingCommunity-PoE2-Portable.zip"
+    }
 }
