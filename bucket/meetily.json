@@ -1,22 +1,22 @@
 {
-  "version": "0.4.0",
-  "description": "Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (",
-  "homepage": "https://github.com/Zackriya-Solutions/meetily",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.4.0/meetily_aarch64.app.tar.gz",
-      "hash": "sha256:facfc0338ea8b5666982ca56df97ef3e49fb9f246b78d797284b6735330c66ab"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/Zackriya-Solutions/meetily"
-  },
-  "autoupdate": {
+    "version": "0.5.1",
+    "description": "Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (",
+    "homepage": "https://github.com/Zackriya-Solutions/meetily",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v$version/meetily_aarch64.app.tar.gz"
-      }
+        "arm64": {
+            "url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_aarch64.app.tar.gz",
+            "hash": "138d7bdbe20844799f45f4b5b15049e8a6664c08893575d55dd7ac4e1fe18876"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Zackriya-Solutions/meetily"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v$version/meetily_aarch64.app.tar.gz"
+            }
+        }
     }
-  }
 }
