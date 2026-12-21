@@ -1,14 +1,14 @@
 {
-  "version": "26.6.4",
-  "description": "Open Source Identity and Access Management For Modern Applications and Services",
-  "homepage": "https://github.com/keycloak/keycloak",
-  "license": "Apache-2.0",
-  "url": "https://github.com/keycloak/keycloak/releases/download/26.6.4/keycloak-26.6.4.tar.gz",
-  "hash": "sha256:386b566bbea05527226e275c43e5cf6f218896ad2441ac4be5c39f1226772e8f",
-  "checkver": {
-    "github": "https://github.com/keycloak/keycloak"
-  },
-  "autoupdate": {
-    "url": "https://github.com/keycloak/keycloak/releases/download/$version/keycloak-$version.tar.gz"
-  }
+    "version": "26.8.3",
+    "description": "Open Source Identity and Access Management For Modern Applications and Services",
+    "homepage": "https://github.com/keycloak/keycloak",
+    "license": "Apache-2.0",
+    "url": "https://github.com/keycloak/keycloak/releases/download/26.8.3/keycloak-26.8.3.tar.gz",
+    "hash": "93c1f35fe34d210332c54f16ce7feb6e01b4da456baa5d6700d18125b98e2641",
+    "checkver": {
+        "github": "https://github.com/keycloak/keycloak"
+    },
+    "autoupdate": {
+        "url": "https://github.com/keycloak/keycloak/releases/download/$version/keycloak-$version.tar.gz"
+    }
 }
