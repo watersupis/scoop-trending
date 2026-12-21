@@ -1,14 +1,14 @@
 {
-  "version": "0.10.23",
-  "description": "Tinycast \u2014 a tiny, fully native macOS launcher, hotkeys, and clipboard history.",
-  "homepage": "https://github.com/abue-ammar/tinycast",
-  "license": "AGPL-3.0-only",
-  "url": "https://github.com/abue-ammar/tinycast/releases/download/v0.10.23/Tinycast-0.10.23.zip",
-  "hash": "sha256:7ecd2e6349913da995d6c14021ab6bbe0063f1269eba994ad9c9c66bdbce3703",
-  "checkver": {
-    "github": "https://github.com/abue-ammar/tinycast"
-  },
-  "autoupdate": {
-    "url": "https://github.com/abue-ammar/tinycast/releases/download/v$version/Tinycast-$version.zip"
-  }
+    "version": "0.22.0",
+    "description": "Tinycast — a tiny, fully native macOS launcher, hotkeys, and clipboard history.",
+    "homepage": "https://github.com/abue-ammar/tinycast",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/abue-ammar/tinycast/releases/download/v0.22.0/Tinycast-0.22.0.zip",
+    "hash": "c123f1be1fbcb22948299bfb27f18f484046c8146acddce5ba70b60518ad1ec6",
+    "checkver": {
+        "github": "https://github.com/abue-ammar/tinycast"
+    },
+    "autoupdate": {
+        "url": "https://github.com/abue-ammar/tinycast/releases/download/v$version/Tinycast-$version.zip"
+    }
 }
