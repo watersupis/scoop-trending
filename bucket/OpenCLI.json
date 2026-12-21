@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/jackwener/OpenCLI/releases/download/v2.0.3/opencli-extension-v1.0.27.zip",
   "hash": "sha256:8636d42a0fe44d7ba3b0603dbcd9581e8269ccbca950136d0dfc0ffc39a8a213",
-  "bin": "opencli-extension-v1.0.27.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/jackwener/OpenCLI"
   },

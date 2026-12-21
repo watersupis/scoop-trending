@@ -5,24 +5,14 @@
   "license": "unknown",
   "architecture": {
     "arm64": {
-      "url": "https://github.com/jdx/mise/releases/download/v2026.8.3/mise-v2026.8.3-windows-arm64.exe",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.8.3/mise-v2026.8.3-windows-arm64.exe#/mise.exe",
       "hash": "sha256:c6a02022bf20d44f06b631683dc63eea7736ab6beabb4b5504075bdc0de55687",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "mise-v2026.8.3-windows-arm64.exe"
+      "bin": "mise.exe"
     },
     "64bit": {
-      "url": "https://github.com/jdx/mise/releases/download/v2026.8.3/mise-v2026.8.3-windows-x64.exe",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.8.3/mise-v2026.8.3-windows-x64.exe#/mise.exe",
       "hash": "sha256:b09bfe160ffa33236f03547e6e0ef2bd937fcd7556b1feb5c2d227c174ef2a22",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "mise-v2026.8.3-windows-x64.exe"
+      "bin": "mise.exe"
     }
   },
   "checkver": {
@@ -31,10 +21,10 @@
   "autoupdate": {
     "architecture": {
       "arm64": {
-        "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-arm64.exe"
+        "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-arm64.exe#/mise.exe"
       },
       "64bit": {
-        "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-x64.exe"
+        "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-x64.exe#/mise.exe"
       }
     }
   }

@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/KKKKhazix/khazix-skills/releases/download/v1.4.3/agent-cast-1.4.3.zip",
   "hash": "sha256:c27b1a0c34e5f1b7c67be4c4ed3cdca46e9b5d44f7b88410defa2ef99d9c4cad",
-  "bin": "agent-cast-1.4.3.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/KKKKhazix/khazix-skills"
   },

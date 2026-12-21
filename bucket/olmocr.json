@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/allenai/olmocr/releases/download/v0.4.27/olmocr-0.4.27.tar.gz",
   "hash": "sha256:7da74f37a3e987f966765503c59913c2268289c9ecb14b4c5f40c89a0e8e5393",
-  "bin": "olmocr-0.4.27.tar.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/allenai/olmocr"
   },

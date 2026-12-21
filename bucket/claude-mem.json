@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/thedotmack/claude-mem/releases/download/v17.0.0/Claude-Mem-Messages.zip",
   "hash": "sha256:96085d5d238a74d8abbd64c0ef61d320f08421c450c5222fdab21a2563d55408",
-  "bin": "Claude-Mem-Messages.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/thedotmack/claude-mem"
   },

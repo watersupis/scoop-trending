@@ -6,15 +6,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/abhinavxd/libredesk/releases/download/v2.10.0/libredesk_2.10.0_netbsd_amd64.tar.gz",
-      "hash": "sha256:c0eb652ff5439dd933e0048f9f2fc4a9a0160801d40df390ac9dd9c17311365d",
-      "bin": "libredesk_2.10.0_netbsd_amd64.tar.exe",
-      "extract_dir": ""
+      "hash": "sha256:c0eb652ff5439dd933e0048f9f2fc4a9a0160801d40df390ac9dd9c17311365d"
     },
     "arm64": {
       "url": "https://github.com/abhinavxd/libredesk/releases/download/v2.10.0/libredesk_2.10.0_netbsd_arm64.tar.gz",
-      "hash": "sha256:e0b131ec7ce1b32b2b6bb047a428add1f9bd5e272297bf044dc867a4800654d7",
-      "bin": "libredesk_2.10.0_netbsd_arm64.tar.exe",
-      "extract_dir": ""
+      "hash": "sha256:e0b131ec7ce1b32b2b6bb047a428add1f9bd5e272297bf044dc867a4800654d7"
     }
   },
   "checkver": {

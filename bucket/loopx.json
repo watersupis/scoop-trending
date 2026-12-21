@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/huangruiteng/loopx/releases/download/v0.4.4/loopx-0.4.4.tar.gz",
   "hash": "sha256:a3c51f866c9c5bcf3208916fdc1d318009ac64f1fc2eb9a7c6d09dbe4358de58",
-  "bin": "loopx-0.4.4.tar.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/huangruiteng/loopx"
   },

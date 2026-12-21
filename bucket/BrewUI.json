@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/Homebrew/BrewUI/releases/download/v0.4.2/Homebrew-0.4.2.dSYMs.zip",
   "hash": "sha256:dde1276e6a01dcb00482d5150daca83765d957fcfb656190a216769b6121b569",
-  "bin": "Homebrew-0.4.2.dSYMs.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/Homebrew/BrewUI"
   },

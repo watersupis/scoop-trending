@@ -6,19 +6,12 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/jihe520/MathModelAgent/releases/download/v0.0.19/mathmodel-0.0.19-arm64.zip",
-      "hash": "sha256:dddc81d9231701e6bc749d6e1ebfe3f8e64311418ee2088b920f7aa9927ccdff",
-      "bin": "mathmodel-0.0.19-arm64.exe",
-      "extract_dir": ""
+      "hash": "sha256:dddc81d9231701e6bc749d6e1ebfe3f8e64311418ee2088b920f7aa9927ccdff"
     },
     "64bit": {
-      "url": "https://github.com/jihe520/MathModelAgent/releases/download/v0.0.19/mathmodel-0.0.19-x64.exe",
+      "url": "https://github.com/jihe520/MathModelAgent/releases/download/v0.0.19/mathmodel-0.0.19-x64.exe#/MathModelAgent.exe",
       "hash": "sha256:b437f58a155488acaaf26d150f054b8adc6674bff80b2eff11f356cd342d0e88",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "mathmodel-0.0.19-x64.exe"
+      "bin": "MathModelAgent.exe"
     }
   },
   "checkver": {
@@ -30,7 +23,7 @@
         "url": "https://github.com/jihe520/MathModelAgent/releases/download/v$version/mathmodel-$version-arm64.zip"
       },
       "64bit": {
-        "url": "https://github.com/jihe520/MathModelAgent/releases/download/v$version/mathmodel-$version-x64.exe"
+        "url": "https://github.com/jihe520/MathModelAgent/releases/download/v$version/mathmodel-$version-x64.exe#/MathModelAgent.exe"
       }
     }
   }

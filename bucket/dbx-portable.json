@@ -6,15 +6,11 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/t8y2/dbx/releases/download/v0.5.43/DBX_0.5.43_arm64-portable.zip",
-      "hash": "sha256:f1a5f81a9c46974fd4a36fced9cc1a43dcfbf930b0ec5975653644dbce53aaec",
-      "bin": "DBX_0.5.43_arm64-portable.exe",
-      "extract_dir": ""
+      "hash": "sha256:f1a5f81a9c46974fd4a36fced9cc1a43dcfbf930b0ec5975653644dbce53aaec"
     },
     "64bit": {
       "url": "https://github.com/t8y2/dbx/releases/download/v0.5.43/DBX_0.5.43_x64-portable.zip",
-      "hash": "sha256:9653cbadcd7351026e8e935d7c0f485dba40a022c40d6a82537f93ec3ad898f0",
-      "bin": "DBX_0.5.43_x64-portable.exe",
-      "extract_dir": ""
+      "hash": "sha256:9653cbadcd7351026e8e935d7c0f485dba40a022c40d6a82537f93ec3ad898f0"
     }
   },
   "checkver": {

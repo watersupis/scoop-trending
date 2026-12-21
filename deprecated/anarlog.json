@@ -1,0 +1,8 @@
+{
+  "version": "desktop_v2.0.20",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "homepage": "https://github.com/fastrepl/anarlog",
+  "license": "unknown",
+  "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.20/anarlog-windows-x86_64-setup.exe",
+  "hash": "sha256:923deda899f0c65ed509d7c668f476f2a6fd87f4f6a470db5666a73d295a6d52"
+}

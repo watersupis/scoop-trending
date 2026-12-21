@@ -3,18 +3,13 @@
   "description": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
   "homepage": "https://github.com/vitali87/code-graph-rag",
   "license": "unknown",
-  "url": "https://github.com/vitali87/code-graph-rag/releases/download/v0.0.589/code-graph-rag-windows-amd64.exe",
+  "url": "https://github.com/vitali87/code-graph-rag/releases/download/v0.0.589/code-graph-rag-windows-amd64.exe#/code-graph-rag.exe",
   "hash": "sha256:e9838d11a8a6664e85df0b26b3b2babd96115741de85e0bfd8b5731b1c13dbb0",
-  "installer": {
-    "args": [
-      "/S"
-    ]
-  },
-  "bin": "code-graph-rag-windows-amd64.exe",
+  "bin": "code-graph-rag.exe",
   "checkver": {
     "github": "https://github.com/vitali87/code-graph-rag"
   },
   "autoupdate": {
-    "url": "https://github.com/vitali87/code-graph-rag/releases/download/v$version/code-graph-rag-windows-amd64.exe"
+    "url": "https://github.com/vitali87/code-graph-rag/releases/download/v$version/code-graph-rag-windows-amd64.exe#/code-graph-rag.exe"
   }
 }

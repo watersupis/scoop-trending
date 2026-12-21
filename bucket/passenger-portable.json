@@ -6,15 +6,11 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-arm64-portable.zip",
-      "hash": "sha256:a477723f591d0297d36141675236f47326ac83682f6386d28b9b933cb821e525",
-      "bin": "Passenger-windows-arm64-portable.exe",
-      "extract_dir": ""
+      "hash": "sha256:a477723f591d0297d36141675236f47326ac83682f6386d28b9b933cb821e525"
     },
     "64bit": {
       "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-x64-portable.zip",
-      "hash": "sha256:5c3d5a0731c4274ffc8220aab432409c628782bbeb1e345b44878ba673b740d5",
-      "bin": "Passenger-windows-x64-portable.exe",
-      "extract_dir": ""
+      "hash": "sha256:5c3d5a0731c4274ffc8220aab432409c628782bbeb1e345b44878ba673b740d5"
     }
   },
   "checkver": {
