@@ -1,15 +1,15 @@
 {
-  "version": "0.4.4",
-  "description": "local multi-agent harness",
-  "homepage": "https://github.com/chaitanyagiri/munder-difflin",
-  "license": "MIT",
-  "url": "https://github.com/chaitanyagiri/munder-difflin/releases/download/v0.4.4/Munder-Difflin-0.4.4-win-x64-portable.exe#/munder-difflin-portable.exe",
-  "hash": "sha256:c778a7a35720aa29d73b77af14c23394a4f204654a3676903c45933e9bb80407",
-  "bin": "munder-difflin-portable.exe",
-  "checkver": {
-    "github": "https://github.com/chaitanyagiri/munder-difflin"
-  },
-  "autoupdate": {
-    "url": "https://github.com/chaitanyagiri/munder-difflin/releases/download/v$version/Munder-Difflin-$version-win-x64-portable.exe#/munder-difflin-portable.exe"
-  }
+    "version": "0.5.5",
+    "description": "local multi-agent harness",
+    "homepage": "https://github.com/chaitanyagiri/munder-difflin",
+    "license": "MIT",
+    "url": "https://github.com/chaitanyagiri/munder-difflin/releases/download/v0.5.5/Munder-Difflin-0.5.5-win-x64-portable.exe#/munder-difflin-portable.exe",
+    "hash": "dc58b7bfd5fdf277c7f349ea0e85ba4352a1abbc4e4a1d620c3a9cbbb2d7564d",
+    "bin": "munder-difflin-portable.exe",
+    "checkver": {
+        "github": "https://github.com/chaitanyagiri/munder-difflin"
+    },
+    "autoupdate": {
+        "url": "https://github.com/chaitanyagiri/munder-difflin/releases/download/v$version/Munder-Difflin-$version-win-x64-portable.exe#/munder-difflin-portable.exe"
+    }
 }
