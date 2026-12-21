@@ -1,36 +1,36 @@
 {
-  "version": "3.16.0",
-  "description": "The Prometheus monitoring system and time series database.",
-  "homepage": "https://github.com/prometheus/prometheus",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.dragonfly-amd64.tar.gz",
-      "hash": "sha256:be4dea93fd05e7e53e1374f7fa13f738905a555a4afd5ced6b290607373840f6"
-    },
-    "32bit": {
-      "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-386.tar.gz",
-      "hash": "sha256:866dc111858295f7464e431c35b0a34f2fcb787b31f1e69879de9d7451e58a81"
-    },
-    "arm64": {
-      "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-arm64.tar.gz",
-      "hash": "sha256:d00144aae7990cec8b5196a3b74b1812257335942a87e716dc6de91f28f7c721"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/prometheus/prometheus"
-  },
-  "autoupdate": {
+    "version": "3.17.0",
+    "description": "The Prometheus monitoring system and time series database.",
+    "homepage": "https://github.com/prometheus/prometheus",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.dragonfly-amd64.tar.gz"
-      },
-      "32bit": {
-        "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.netbsd-386.tar.gz"
-      },
-      "arm64": {
-        "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.netbsd-arm64.tar.gz"
-      }
+        "64bit": {
+            "url": "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.dragonfly-amd64.tar.gz",
+            "hash": "8724d13d792e73c1b83af86b8ae56bcf67f5ecabea3002f157feb0069e6725cc"
+        },
+        "32bit": {
+            "url": "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.netbsd-386.tar.gz",
+            "hash": "e6f596f563f6abe3b6af13c322e3a1fc7cab2b785e0a893a85004c11891d186d"
+        },
+        "arm64": {
+            "url": "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.netbsd-arm64.tar.gz",
+            "hash": "0571a4be8864fec91f70420536d9ac698dc23fe64cbdc3e74c7479b2386b29c5"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/prometheus/prometheus"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.dragonfly-amd64.tar.gz"
+            },
+            "32bit": {
+                "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.netbsd-386.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.netbsd-arm64.tar.gz"
+            }
+        }
     }
-  }
 }
