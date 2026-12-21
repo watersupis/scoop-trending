@@ -1,14 +1,14 @@
 {
-  "version": "0.2.20",
-  "description": "\ud83d\udcd1 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-  "homepage": "https://github.com/VectifyAI/PageIndex",
-  "license": "MIT",
-  "url": "https://github.com/VectifyAI/PageIndex/releases/download/v0.2.20/pageindex-0.2.20.tar.gz",
-  "hash": "sha256:271ab0cae42ef4967deeebd8ea1894a1f06822ba91aa8d5686b201044940287f",
-  "checkver": {
-    "github": "https://github.com/VectifyAI/PageIndex"
-  },
-  "autoupdate": {
-    "url": "https://github.com/VectifyAI/PageIndex/releases/download/v$version/pageindex-$version.tar.gz"
-  }
+    "version": "0.8.13",
+    "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+    "homepage": "https://github.com/VectifyAI/PageIndex",
+    "license": "MIT",
+    "url": "https://github.com/VectifyAI/PageIndex/releases/download/v0.8.13/pageindex-0.8.13.tar.gz",
+    "hash": "2ef63b01029d4fa31498fa2a1cb5d7a9ccd3d9d6e55745b4c9d2024928a07102",
+    "checkver": {
+        "github": "https://github.com/VectifyAI/PageIndex"
+    },
+    "autoupdate": {
+        "url": "https://github.com/VectifyAI/PageIndex/releases/download/v$version/pageindex-$version.tar.gz"
+    }
 }
