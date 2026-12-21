@@ -2,7 +2,7 @@
   "version": "4.0.19.2979",
   "description": "Smart PVR for newsgroup and bittorrent users.",
   "homepage": "https://github.com/Sonarr/Sonarr",
-  "license": "unknown",
+  "license": "GPL-3.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/Sonarr/Sonarr/releases/download/v4.0.19.2979/Sonarr.main.4.0.19.2979.osx-arm64-app.zip",

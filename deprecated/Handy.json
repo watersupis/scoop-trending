@@ -2,7 +2,7 @@
   "version": "0.9.8",
   "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
   "homepage": "https://github.com/cjpais/Handy",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/cjpais/Handy/releases/download/v0.9.8/Handy_0.9.8_arm64-setup.exe",

@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "description": "IP addresses break, dial keys instead. Modular networking stack in Rust.",
   "homepage": "https://github.com/n0-computer/iroh",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "url": "https://github.com/n0-computer/iroh/releases/download/v1.0.0/iroh-relay-v1.0.0-x86_64-pc-windows-msvc.zip",
   "hash": "sha256:da534567cf4cd4f533142299705ecb3aa678b0a97fce88e163c7d0fc89f5d3ae",
   "checkver": {

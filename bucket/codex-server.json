@@ -2,7 +2,7 @@
   "version": "rust-v0.144.6",
   "description": "Lightweight coding agent that runs in your terminal",
   "homepage": "https://github.com/openai/codex",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/openai/codex/releases/download/rust-v0.144.6/codex-app-server-aarch64-pc-windows-msvc.exe#/codex-server.exe",
@@ -13,6 +13,21 @@
       "url": "https://github.com/openai/codex/releases/download/rust-v0.144.6/codex-app-server-x86_64-pc-windows-msvc.exe#/codex-server.exe",
       "hash": "sha256:94884f0f00d4e1b9fdd2d70670169c4dd3d6533ef93002cea963ced863101e57",
       "bin": "codex-server.exe"
+    }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/openai/codex/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"rust-v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-app-server-aarch64-pc-windows-msvc.exe#/codex-server.exe"
+      },
+      "32bit": {
+        "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-app-server-x86_64-pc-windows-msvc.exe#/codex-server.exe"
+      }
     }
   }
 }

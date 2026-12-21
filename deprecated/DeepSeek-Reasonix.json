@@ -2,7 +2,7 @@
   "version": "desktop-v1.10.0",
   "description": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability \u2014 leave it running.",
   "homepage": "https://github.com/esengine/DeepSeek-Reasonix",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/download/desktop-v1.10.0/Reasonix-windows-amd64-installer.exe",

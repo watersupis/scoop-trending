@@ -2,7 +2,7 @@
   "version": "1.4.0",
   "description": "",
   "homepage": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
-  "license": "unknown",
+  "license": "GPL-3.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/releases/download/v1.4.0/DiscImageStudio-CLI-v1.4.0-osx-arm64.tar.gz",

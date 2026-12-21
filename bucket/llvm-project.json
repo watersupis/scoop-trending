@@ -2,7 +2,7 @@
   "version": "llvmorg-23.1.0",
   "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
   "homepage": "https://github.com/llvm/llvm-project",
-  "license": "unknown",
+  "license": "Apache-2.0 WITH LLVM-exception",
   "architecture": {
     "arm64": {
       "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.0/clang%2Bllvm-23.1.0-aarch64-pc-windows-msvc.tar.xz",
@@ -11,6 +11,22 @@
     "32bit": {
       "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.0/clang%2Bllvm-23.1.0-x86_64-pc-windows-msvc.tar.xz",
       "hash": "sha256:5799ebeca6870e9e61d5b4c8bc869ca8490e8db55f22d1388c4545404864d9e3"
+    }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/llvm/llvm-project/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+    "regex": "llvmorg-(?<version>[\\d.]+)/clang(?:%2B|\\+)llvm-[\\d.]+-x86_64-pc-windows-msvc\\.tar\\.xz",
+    "replace": "${version}"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-$version/clang%2Bllvm-$version-aarch64-pc-windows-msvc.tar.xz"
+      },
+      "32bit": {
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-$version/clang%2Bllvm-$version-x86_64-pc-windows-msvc.tar.xz"
+      }
     }
   }
 }

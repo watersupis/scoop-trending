@@ -2,7 +2,7 @@
   "version": "0.3.3",
   "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.",
   "homepage": "https://github.com/pranshuparmar/witr",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/pranshuparmar/witr/releases/download/v0.3.3/witr-windows-amd64.zip",

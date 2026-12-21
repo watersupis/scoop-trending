@@ -2,7 +2,7 @@
   "version": "0.3.2",
   "description": "An offline-first photo manager for large local libraries",
   "homepage": "https://github.com/julyx10/lap",
-  "license": "unknown",
+  "license": "GPL-3.0-only",
   "architecture": {
     "32bit": {
       "url": "https://github.com/julyx10/lap/releases/download/v0.3.2/Lap_x86_64.app.tar.gz",

@@ -2,7 +2,7 @@
   "version": "1.40.1",
   "description": "\ud83e\uddd1\u200d\ud83d\ude80 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
   "homepage": "https://github.com/logto-io/logto",
-  "license": "unknown",
+  "license": "MPL-2.0",
   "url": "https://github.com/logto-io/logto/releases/download/v1.40.1/logto.tar.gz",
   "hash": "sha256:975b6722ecf818f7b0a90ad81c6f1c5cfa5fb86f0435646f45145a7b05872fa0",
   "checkver": {

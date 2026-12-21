@@ -2,7 +2,7 @@
   "version": "3.3.0",
   "description": "Local voice dictation for mac, windows and linux",
   "homepage": "https://github.com/anomalyco/hex",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/anomalyco/hex/releases/download/v3.3.0/hex-3.3.0-windows-arm64.exe#/hex.exe",

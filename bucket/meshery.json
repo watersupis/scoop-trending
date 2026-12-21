@@ -2,7 +2,7 @@
   "version": "1.0.43",
   "description": "Meshery, the cloud native manager",
   "homepage": "https://github.com/meshery/meshery",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "url": "https://github.com/meshery/meshery/releases/download/v1.0.43/mesheryctl_1.0.43_Windows_x86_64.zip",
   "hash": "sha256:85e29f740e8724a7cde13b1851301d3fc691a9ffbcb8c8c54679fc0e9ee2dedd",
   "checkver": {

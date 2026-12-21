@@ -2,7 +2,7 @@
   "version": "2.6.0",
   "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
   "homepage": "https://github.com/Automattic/harper",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/Automattic/harper/releases/download/v2.6.0/harper-chrome-plugin.zip",

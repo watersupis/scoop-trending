@@ -2,7 +2,7 @@
   "version": "1.4.9",
   "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
   "homepage": "https://github.com/rustdesk/rustdesk",
-  "license": "unknown",
+  "license": "AGPL-3.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.exe#/rustdesk.exe",

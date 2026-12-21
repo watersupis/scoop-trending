@@ -2,7 +2,7 @@
   "version": "1.49.0",
   "description": "Kimi Code CLI is your next CLI agent.",
   "homepage": "https://github.com/MoonshotAI/kimi-cli",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.49.0/kimi-1.49.0-aarch64-pc-windows-msvc-onedir.zip",

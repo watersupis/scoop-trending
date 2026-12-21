@@ -2,7 +2,7 @@
   "version": "1.5.7",
   "description": "Zstandard - Fast real-time compression algorithm",
   "homepage": "https://github.com/facebook/zstd",
-  "license": "unknown",
+  "license": "BSD-2-Clause",
   "architecture": {
     "64bit": {
       "url": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",

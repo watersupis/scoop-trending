@@ -2,7 +2,7 @@
   "version": "0.0.1",
   "description": "Network stack research tool. TCP tunnel with pluggable transports.",
   "homepage": "https://github.com/p1neappleXpress/OpenFlux",
-  "license": "unknown",
+  "license": "GPL-3.0-only",
   "architecture": {
     "32bit": {
       "url": "https://github.com/p1neappleXpress/OpenFlux/releases/download/0.0.1/universal-bypass-tool-windows-386.exe#/OpenFlux.exe",

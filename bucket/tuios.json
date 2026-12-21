@@ -2,7 +2,7 @@
   "version": "0.11.0",
   "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this rep",
   "homepage": "https://github.com/Gaurav-Gosain/tuios",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.11.0/sketch_0.11.0_Windows_arm64.tar.gz",

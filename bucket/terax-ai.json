@@ -2,7 +2,7 @@
   "version": "0.8.2",
   "description": "Lightweight (7MB) Terminal-first AI-native dev workspace",
   "homepage": "https://github.com/crynta/terax-ai",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/crynta/terax-ai/releases/download/v0.8.2/Terax_aarch64.app.tar.gz",

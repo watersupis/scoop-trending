@@ -2,7 +2,7 @@
   "version": "rust-v0.0.25",
   "description": "A coding agent for low-cost models",
   "homepage": "https://github.com/openinterpreter/openinterpreter",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.25/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz",
@@ -11,6 +11,21 @@
     "32bit": {
       "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.25/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz",
       "hash": "sha256:2480084aeae20b409dccb737257c09b2cdb2d4493f07206c36358e266d935b27"
+    }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/openinterpreter/openinterpreter/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"rust-v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v$version/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v$version/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz"
+      }
     }
   }
 }

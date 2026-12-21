@@ -2,7 +2,7 @@
   "version": "0.1.3",
   "description": " ggml speech-to-text inference for 16+ model families",
   "homepage": "https://github.com/handy-computer/transcribe.cpp",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "32bit": {
       "url": "https://github.com/handy-computer/transcribe.cpp/releases/download/v0.1.3/transcribe-native-0.1.3-windows-x86_64-cpu-vulkan.tar.gz",

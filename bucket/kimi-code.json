@@ -2,7 +2,7 @@
   "version": "kimi-code@0.29.0",
   "description": "Kimi Code CLI  \u2014  The Starting Point for Next-Gen Agents",
   "homepage": "https://github.com/MoonshotAI/kimi-code",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai/kimi-code%400.29.0/kimi-code-win32-arm64.zip",
@@ -11,6 +11,21 @@
     "32bit": {
       "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai/kimi-code%400.29.0/kimi-code-win32-x64.zip",
       "hash": "sha256:02bb04912b8a717c4815b3068564d89b44a9fd81f0dfb4db0e4b491db45b376a"
+    }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/MoonshotAI/kimi-code/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"@moonshot-ai/kimi-code@([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai/kimi-code%40$version/kimi-code-win32-arm64.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai/kimi-code%40$version/kimi-code-win32-x64.zip"
+      }
     }
   }
 }

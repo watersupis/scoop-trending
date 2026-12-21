@@ -43,7 +43,7 @@ scoop update *
 
 The daily workflow runs at `00:00 UTC` and can also be started manually.
 
-1. Merge previous auto-update pull requests whose branch is older than today's branch.
+1. Merge previous auto-update pull requests whose branch is older than today's branch, but only if their CI checks all passed; PRs with failing, pending, `action_required`, or missing checks are left open (CI is dispatched on their branch) and retried on the next run.
 2. Prepare today's branch, named `scoop-update-YYYY-MM-DD`.
 3. If today's branch already exists, continue from it so repeated runs on the same day accumulate changes.
 4. Run `auto_scoop.py` to scan GitHub Trending and generate new manifests.
@@ -96,4 +96,4 @@ Use an issue to request a package, report a broken manifest, or suggest a better
 
 ## License
 
-The scripts and configuration in this repository are licensed under the MIT License. Application names, trademarks, and copyrights belong to their respective owners.
+The scripts and configuration in this repository are released into the public domain under the [Unlicense](LICENSE). Application names, trademarks, and copyrights belong to their respective owners.

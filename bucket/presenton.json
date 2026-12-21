@@ -2,8 +2,17 @@
   "version": "electron-v0.8.6-beta",
   "description": "Open-Source AI Presentation Generator and API (Gamma, Beautiful AI, Decktopus Alternative)",
   "homepage": "https://github.com/presenton/presenton",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "url": "https://github.com/presenton/presenton/releases/download/electron-v0.8.6-beta/Presenton-0.8.6-beta.exe#/presenton.exe",
   "hash": "sha256:bb3761858be05314670f532d73e213320f316b9755f225c516fddf731b848a14",
-  "bin": "presenton.exe"
+  "bin": "presenton.exe",
+  "checkver": {
+    "github": "https://api.github.com/repos/presenton/presenton/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+    "regex": "electron-v(?<version>[\\d.]+(?:-beta)?)/Presenton-[\\d.]+(?:-beta)?\\.exe",
+    "replace": "${version}"
+  },
+  "autoupdate": {
+    "url": "https://github.com/presenton/presenton/releases/download/electron-v$version/Presenton-$version.exe#/presenton.exe"
+  }
 }

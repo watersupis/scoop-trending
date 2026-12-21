@@ -2,7 +2,7 @@
   "version": "3.1.6",
   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
   "homepage": "https://github.com/PurpleDoubleD/locally-uncensored",
-  "license": "unknown",
+  "license": "AGPL-3.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/download/v3.1.6/LU_aarch64.app.tar.gz",

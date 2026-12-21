@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "description": "A smarter, self-hosted AI assistant \u2014 multi-user, multi-agent.",
   "homepage": "https://github.com/TencentCloud/Octop",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.0/Octop-desktop-windows-amd64-1.0.0.exe#/Octop-desktop.exe",

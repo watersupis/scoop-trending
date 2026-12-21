@@ -2,7 +2,7 @@
   "version": "2.8.17",
   "description": "Claude / Codex / Gemini API Proxy - CCX",
   "homepage": "https://github.com/BenedictKing/ccx",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/CCX-Desktop-2.8.17-windows-amd64-setup.exe",

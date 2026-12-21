@@ -2,7 +2,7 @@
   "version": "1.6.0",
   "description": "Pretty fancy and modern terminal file manager",
   "homepage": "https://github.com/yorukot/superfile",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/yorukot/superfile/releases/download/v1.6.0/superfile-windows-v1.6.0-amd64.zip",

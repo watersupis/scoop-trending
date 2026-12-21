@@ -2,7 +2,7 @@
   "version": "0.6.5",
   "description": "The Destructive Command Guard (dcg) is for blocking dangerous git and shell commands from being executed by agents.",
   "homepage": "https://github.com/Dicklesworthstone/destructive_command_guard",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.6.5/dcg-aarch64-pc-windows-msvc.zip",

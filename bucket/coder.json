@@ -2,7 +2,7 @@
   "version": "2.36.5",
   "description": "Secure environments for developers and their agents",
   "homepage": "https://github.com/coder/coder",
-  "license": "unknown",
+  "license": "AGPL-3.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/coder/coder/releases/download/v2.36.5/coder_2.36.5_windows_arm64.zip",

@@ -2,7 +2,7 @@
   "version": "0.6.0",
   "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
   "homepage": "https://github.com/tailscale/tailcat",
-  "license": "unknown",
+  "license": "BSD-3-Clause",
   "architecture": {
     "64bit": {
       "url": "https://github.com/tailscale/tailcat/releases/download/v0.6.0/tailcat_0.6.0_windows_amd64.zip",

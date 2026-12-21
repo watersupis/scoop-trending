@@ -2,7 +2,15 @@
   "version": "cli@0.1.3",
   "description": "Open source inference engine optimized for consumer hardware. Profiles your machine, recommends the best models for it, then downloads, tunes, and runs them. Works on Apple Silicon, NVIDIA, AMD, or no",
   "homepage": "https://github.com/magnitudedev/magnitude",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.1.3/magnitude-acn-windows-x64-msvc.tar.gz",
-  "hash": "sha256:d0007ade70567246668692aee4bbf388e6f014c9daa625106c75c89c54b85d1c"
+  "hash": "sha256:d0007ade70567246668692aee4bbf388e6f014c9daa625106c75c89c54b85d1c",
+  "checkver": {
+    "github": "https://api.github.com/repos/magnitudedev/magnitude/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"@magnitudedev/cli@([\\d.]+)\""
+  },
+  "autoupdate": {
+    "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%40$version/magnitude-acn-windows-x64-msvc.tar.gz"
+  }
 }

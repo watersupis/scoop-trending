@@ -2,7 +2,7 @@
   "version": "1.28.0",
   "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
   "homepage": "https://github.com/akitaonrails/ai-memory",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/akitaonrails/ai-memory/releases/download/v1.28.0/ai-memory-hooks.tar.gz",

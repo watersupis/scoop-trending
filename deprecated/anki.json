@@ -2,7 +2,7 @@
   "version": "26.09.2",
   "description": "Anki is a smart spaced repetition flashcard program",
   "homepage": "https://github.com/ankitects/anki",
-  "license": "unknown",
+  "license": "AGPL-3.0-or-later",
   "architecture": {
     "arm64": {
       "url": "https://github.com/ankitects/anki/releases/download/26.09.2/anki-26.09.2-win-arm64.msi",

@@ -2,7 +2,7 @@
   "version": "1.11.0",
   "description": "Extremely Fast Compression algorithm",
   "homepage": "https://github.com/lz4/lz4",
-  "license": "unknown",
+  "license": "BSD-2-Clause AND GPL-2.0-or-later",
   "architecture": {
     "64bit": {
       "url": "https://github.com/lz4/lz4/releases/download/v1.11.0/lz4-1.11.0.tar.gz",
