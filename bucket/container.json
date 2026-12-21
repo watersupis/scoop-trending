@@ -1,14 +1,14 @@
 {
-  "version": "1.0.0",
-  "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
-  "homepage": "https://github.com/apple/container",
-  "license": "Apache-2.0",
-  "url": "https://github.com/apple/container/releases/download/1.0.0/container-dSYM.zip",
-  "hash": "sha256:e7f1549a530a6c87d8c130c2a53454cfc4440fe75c9d96bc4ac1fe17ff7bd0fa",
-  "checkver": {
-    "github": "https://github.com/apple/container"
-  },
-  "autoupdate": {
-    "url": "https://github.com/apple/container/releases/download/$version/container-dSYM.zip"
-  }
+    "version": "1.8.0",
+    "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
+    "homepage": "https://github.com/apple/container",
+    "license": "Apache-2.0",
+    "url": "https://github.com/apple/container/releases/download/1.8.0/container-dSYM.zip",
+    "hash": "5b7786f172be9b050c85e7e27f39d1780e2c904ae77fbfdf0b7fd402fe6af9c2",
+    "checkver": {
+        "github": "https://github.com/apple/container"
+    },
+    "autoupdate": {
+        "url": "https://github.com/apple/container/releases/download/$version/container-dSYM.zip"
+    }
 }
