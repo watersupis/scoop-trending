@@ -1,0 +1,8 @@
+{
+  "version": "0.5.3",
+  "description": "Build your own 'AirTags' today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. (macOS app, not Windows)",
+  "homepage": "https://github.com/seemoo-lab/openhaystack",
+  "license": "unknown",
+  "url": "https://github.com/seemoo-lab/openhaystack/releases/download/v0.5.3/OpenHaystack.zip",
+  "hash": "sha256:593de581b0daf2784901237528c312006fb3e23b1deddf09457c6b7708e2e010"
+}
