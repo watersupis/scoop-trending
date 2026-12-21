@@ -1,14 +1,14 @@
 {
-  "version": "0.0.8",
-  "description": "Instatic is a modern self-hosted visual CMS - get it running in 1 minute",
-  "homepage": "https://github.com/CoreBunch/Instatic",
-  "license": "MIT",
-  "url": "https://github.com/CoreBunch/Instatic/releases/download/v0.0.8/instatic-0.0.8-release-bundle.tar.gz",
-  "hash": "sha256:b556f058dd52c9f025de3986cc9423af4646e0bc0181985700f1d602a781e3d6",
-  "checkver": {
-    "github": "https://github.com/CoreBunch/Instatic"
-  },
-  "autoupdate": {
-    "url": "https://github.com/CoreBunch/Instatic/releases/download/v$version/instatic-$version-release-bundle.tar.gz"
-  }
+    "version": "1.0.0",
+    "description": "Instatic is a modern self-hosted visual CMS - get it running in 1 minute",
+    "homepage": "https://github.com/CoreBunch/Instatic",
+    "license": "MIT",
+    "url": "https://github.com/CoreBunch/Instatic/releases/download/v1.0.0/instatic-1.0.0-release-bundle.tar.gz",
+    "hash": "cd9b1f342d96f1ca88aca3db862fae9c9e9672acc22d2962c60b962c7fb9fd37",
+    "checkver": {
+        "github": "https://github.com/CoreBunch/Instatic"
+    },
+    "autoupdate": {
+        "url": "https://github.com/CoreBunch/Instatic/releases/download/v$version/instatic-$version-release-bundle.tar.gz"
+    }
 }
