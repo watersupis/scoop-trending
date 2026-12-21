@@ -1,29 +1,29 @@
 {
-  "version": "0.2.0",
-  "description": "Run parallel research agents with any model",
-  "homepage": "https://github.com/alphaXiv/OpenResearch",
-  "license": "MIT",
-  "architecture": {
-    "32bit": {
-      "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.0/openresearch-cli-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:ce673547318f38d046254050c617ab270c4b9bb07a2c34af5164ee2ad837cf73"
-    },
-    "64bit": {
-      "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.0/source.tar.gz",
-      "hash": "sha256:87e9730b82703b3f80a5710072c61537988b7e70129fd0af265aee9240fd45e9"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/alphaXiv/OpenResearch"
-  },
-  "autoupdate": {
+    "version": "0.2.32",
+    "description": "Run parallel research agents with any model",
+    "homepage": "https://github.com/alphaXiv/OpenResearch",
+    "license": "MIT",
     "architecture": {
-      "32bit": {
-        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v$version/openresearch-cli-x86_64-pc-windows-msvc.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v$version/source.tar.gz"
-      }
+        "32bit": {
+            "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.32/openresearch-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "69df3f14071ee43c82eb737c98d676d996d8c478297b47c6ee4e76da3db1d871"
+        },
+        "64bit": {
+            "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.32/source.tar.gz",
+            "hash": "8488eb4be25b0c42a4e1f4e28bd5217decb063b2450a40b6303ad25063f936e9"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/alphaXiv/OpenResearch"
+    },
+    "autoupdate": {
+        "architecture": {
+            "32bit": {
+                "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v$version/openresearch-cli-x86_64-pc-windows-msvc.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v$version/source.tar.gz"
+            }
+        }
     }
-  }
 }
