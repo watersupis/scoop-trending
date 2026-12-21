@@ -1,38 +1,38 @@
 {
-  "version": "1.4.9",
-  "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-  "homepage": "https://github.com/rustdesk/rustdesk",
-  "license": "AGPL-3.0-only",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.exe#/rustdesk.exe",
-      "hash": "sha256:c717bf52fdd601c58419e46c503176dd87187d174ebf8b3b5854ca381e8e9145",
-      "bin": "rustdesk.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-unsigned.tar.gz",
-      "hash": "sha256:81d03a1e0cf1a2cc2f4568b8aae58fdf76b5625892d7c61d7882a4e85b320236"
-    },
-    "32bit": {
-      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86-sciter.exe#/rustdesk.exe",
-      "hash": "sha256:28e89fc56598978799b87b3d177464a112da174fceb61512919c514a7e90ea20",
-      "bin": "rustdesk.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/rustdesk/rustdesk"
-  },
-  "autoupdate": {
+    "version": "1.5.5",
+    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+    "homepage": "https://github.com/rustdesk/rustdesk",
+    "license": "AGPL-3.0-only",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-aarch64.exe#/rustdesk.exe"
-      },
-      "64bit": {
-        "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-unsigned.tar.gz"
-      },
-      "32bit": {
-        "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-x86-sciter.exe#/rustdesk.exe"
-      }
+        "arm64": {
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe#/rustdesk.exe",
+            "hash": "3fd8478ef23f6f017ebdd96cb1f3914f63c3330b5ea608f0f8649b64f0568166",
+            "bin": "rustdesk.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-unsigned.tar.gz",
+            "hash": "9787f759a9f4bff50798ff3e0da2f32cc72b9aebba1d3d67962df1c48e5c30a7"
+        },
+        "32bit": {
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe#/rustdesk.exe",
+            "hash": "dca7952826f226cded9840240f47064acfa851dcfaadfb7d34db6cc46617b1d2",
+            "bin": "rustdesk.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/rustdesk/rustdesk"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-aarch64.exe#/rustdesk.exe"
+            },
+            "64bit": {
+                "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-unsigned.tar.gz"
+            },
+            "32bit": {
+                "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-x86-sciter.exe#/rustdesk.exe"
+            }
+        }
     }
-  }
 }
