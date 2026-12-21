@@ -204,14 +204,25 @@ def decide_manifest_name(repo, asset_name):
     return repo
 
 
+def is_installer_asset(name):
+    """安装器资产：msi/msix/appx，或文件名带 setup/install 的 exe。
+    这类资产的静默参数因打包工具而异（NSIS /S、Inno /VERYSILENT、MSI 参数），
+    猜错就弹向导或装失败，因此一律不收，只收 portable。"""
+    lower = name.lower()
+    if lower.endswith((".msi", ".msix", ".appx")):
+        return True
+    return lower.endswith(".exe") and bool(re.search(r"setup|install", lower))
+
+
 def choose_best_asset_for_arch(assets_list):
+    # 只选 portable：优先压缩包，其次单 exe（无 setup/install 字样）
     for a in assets_list:
-        if a["name"].lower().endswith((".exe", ".msi", ".msix", ".appx")):
+        if a["name"].lower().endswith((".zip", ".7z", ".tar.gz", ".tar.xz", ".tgz")):
             return a
     for a in assets_list:
-        if a["name"].lower().endswith((".zip", ".7z", ".tar.gz", ".tar.xz")):
+        if a["name"].lower().endswith(".exe") and not is_installer_asset(a["name"]):
             return a
-    return assets_list[0]
+    return None
 
 
 def generate_manifest(app_name, version, assets_info, description, homepage, tag_name=None):
@@ -224,32 +235,25 @@ def generate_manifest(app_name, version, assets_info, description, homepage, tag
     if not assets_info:
         return None
 
+    def make_entry(asset, sha):
+        # 不猜 installer 静默参数、不猜压缩包内部 exe 名、不写空 extract_dir。
+        # 单 exe portable：用 #/ 片段把下载重命名为 <app>.exe，
+        # 这样 bin 稳定、autoupdate 换版本后 shim 不失效。
+        url = asset["browser_download_url"]
+        entry = {"url": url, "hash": f"sha256:{sha}"}
+        if asset["name"].lower().endswith(".exe"):
+            entry["url"] = f"{url}#/{app_name}.exe"
+            entry["bin"] = f"{app_name}.exe"
+        return entry
+
     if len(assets_info) == 1:
         arch, (asset, sha) = next(iter(assets_info.items()))
-        url = asset["browser_download_url"]
-        ext = Path(asset["name"]).suffix.lower()
-        manifest["url"] = url
-        manifest["hash"] = f"sha256:{sha}"
-        if ext in (".exe", ".msi", ".msix", ".appx"):
-            manifest["installer"] = {"args": ["/S"]}
-            manifest["bin"] = Path(asset["name"]).stem + ".exe"
-        else:
-            manifest["bin"] = Path(asset["name"]).stem + ".exe"
-            manifest["extract_dir"] = ""
+        manifest.update(make_entry(asset, sha))
     else:
-        architecture = {}
-        for arch, (asset, sha) in assets_info.items():
-            url = asset["browser_download_url"]
-            ext = Path(asset["name"]).suffix.lower()
-            entry = {"url": url, "hash": f"sha256:{sha}"}
-            if ext in (".exe", ".msi", ".msix", ".appx"):
-                entry["installer"] = {"args": ["/S"]}
-                entry["bin"] = Path(asset["name"]).stem + ".exe"
-            else:
-                entry["bin"] = Path(asset["name"]).stem + ".exe"
-                entry["extract_dir"] = ""
-            architecture[arch] = entry
-        manifest["architecture"] = architecture
+        manifest["architecture"] = {
+            arch: make_entry(asset, sha)
+            for arch, (asset, sha) in assets_info.items()
+        }
 
     # checkver/autoupdate：仅当能可靠推导时才加，避免生成坏的更新模板。
     # 条件：homepage 是 GitHub 仓库、version 是纯数字点分版本、
@@ -346,10 +350,13 @@ def main():
             for a in assets:
                 name = a["name"]
                 if is_windows_asset(name) and "checksum" not in name.lower() and "sha" not in name.lower():
+                    if is_installer_asset(name):
+                        print(f"    🚫 安装器资产不收 (portable-only): {name}")
+                        continue
                     candidates.append(a)
 
             if not candidates:
-                print("  无 Windows 资产，跳过")
+                print("  无 portable Windows 资产，跳过")
                 continue
 
             # 按 manifest 名和架构分组
@@ -366,6 +373,8 @@ def main():
                 assets_info = {}
                 for arch, asset_list in arch_dict.items():
                     best = choose_best_asset_for_arch(asset_list)
+                    if best is None:
+                        continue
                     sha = get_sha256(best["browser_download_url"], best["name"], hash_map)
                     if sha is None:
                         print(f"    ⚠️ 无法获取哈希，跳过架构 {arch} 的 {best['name']}")

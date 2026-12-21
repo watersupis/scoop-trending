@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/Leonxlnx/cinetic/releases/download/v3.0.0/cinetic-studio.zip",
   "hash": "sha256:ba8372e6d859de1923996a1ce0d093725564d9da356bb9c6fb852bbfe5386be0",
-  "bin": "cinetic-studio.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/Leonxlnx/cinetic"
   },

@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/zeux/meshoptimizer/releases/download/v1.2/gltfpack-ubuntu.zip",
   "hash": "sha256:ebc236f5f6c08c7e5c5750476a187d24805d44d8c680449c4b7369c333f817b1",
-  "bin": "gltfpack-ubuntu.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/zeux/meshoptimizer"
   },

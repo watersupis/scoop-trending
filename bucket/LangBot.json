@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/langbot-app/LangBot/releases/download/v4.12.1/langbot-v4.12.1-all.zip",
   "hash": "sha256:ee3a10e3b5b6a658c6893f728a3df7d317d07449625b78076a0cc1cd80281c70",
-  "bin": "langbot-v4.12.1-all.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/langbot-app/LangBot"
   },

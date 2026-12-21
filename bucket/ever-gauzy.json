@@ -3,18 +3,13 @@
   "description": "Ever\u00ae Gauzy\u2122 - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
   "homepage": "https://github.com/ever-co/ever-gauzy",
   "license": "unknown",
-  "url": "https://github.com/ever-co/ever-gauzy/releases/download/v111.0.11/gauzy-agent-x64-111.0.11.exe",
+  "url": "https://github.com/ever-co/ever-gauzy/releases/download/v111.0.11/gauzy-agent-x64-111.0.11.exe#/ever-gauzy.exe",
   "hash": "sha256:f7124d2016122b78a50168e1a97ba13d533bcda9dee91150dd7968492f6eff7e",
-  "installer": {
-    "args": [
-      "/S"
-    ]
-  },
-  "bin": "gauzy-agent-x64-111.0.11.exe",
+  "bin": "ever-gauzy.exe",
   "checkver": {
     "github": "https://github.com/ever-co/ever-gauzy"
   },
   "autoupdate": {
-    "url": "https://github.com/ever-co/ever-gauzy/releases/download/v$version/gauzy-agent-x64-$version.exe"
+    "url": "https://github.com/ever-co/ever-gauzy/releases/download/v$version/gauzy-agent-x64-$version.exe#/ever-gauzy.exe"
   }
 }

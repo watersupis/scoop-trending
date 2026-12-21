@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/dreamhunter2333/cloudflare_temp_email/releases/download/v1.9.0/frontend.zip",
   "hash": "sha256:2575feffcbfa5ffba3ab8ae215f28e2edb2b9e67c1ebda4e0c162f6ba9a274b3",
-  "bin": "frontend.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/dreamhunter2333/cloudflare_temp_email"
   },

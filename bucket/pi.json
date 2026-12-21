@@ -6,15 +6,11 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/earendil-works/pi/releases/download/v0.80.10/pi-windows-arm64.zip",
-      "hash": "sha256:1c26248dddc4fb887954f828409c844418e7defb042dac50ca5433f62e79f38f",
-      "bin": "pi-windows-arm64.exe",
-      "extract_dir": ""
+      "hash": "sha256:1c26248dddc4fb887954f828409c844418e7defb042dac50ca5433f62e79f38f"
     },
     "64bit": {
       "url": "https://github.com/earendil-works/pi/releases/download/v0.80.10/pi-windows-x64.zip",
-      "hash": "sha256:125be42fd277e20e1bb5f366aa88fc32dec924338d610c52b51c5b42b15b66e2",
-      "bin": "pi-windows-x64.exe",
-      "extract_dir": ""
+      "hash": "sha256:125be42fd277e20e1bb5f366aa88fc32dec924338d610c52b51c5b42b15b66e2"
     }
   },
   "checkver": {

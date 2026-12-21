@@ -5,30 +5,18 @@
   "license": "unknown",
   "architecture": {
     "arm64": {
-      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.exe",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.exe#/rustdesk.exe",
       "hash": "sha256:c717bf52fdd601c58419e46c503176dd87187d174ebf8b3b5854ca381e8e9145",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "rustdesk-1.4.9-aarch64.exe"
+      "bin": "rustdesk.exe"
     },
     "64bit": {
       "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-unsigned.tar.gz",
-      "hash": "sha256:81d03a1e0cf1a2cc2f4568b8aae58fdf76b5625892d7c61d7882a4e85b320236",
-      "bin": "rustdesk-1.4.9-unsigned.tar.exe",
-      "extract_dir": ""
+      "hash": "sha256:81d03a1e0cf1a2cc2f4568b8aae58fdf76b5625892d7c61d7882a4e85b320236"
     },
     "32bit": {
-      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86-sciter.exe",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86-sciter.exe#/rustdesk.exe",
       "hash": "sha256:28e89fc56598978799b87b3d177464a112da174fceb61512919c514a7e90ea20",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "rustdesk-1.4.9-x86-sciter.exe"
+      "bin": "rustdesk.exe"
     }
   },
   "checkver": {
@@ -37,13 +25,13 @@
   "autoupdate": {
     "architecture": {
       "arm64": {
-        "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-aarch64.exe"
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-aarch64.exe#/rustdesk.exe"
       },
       "64bit": {
         "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-unsigned.tar.gz"
       },
       "32bit": {
-        "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-x86-sciter.exe"
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/$version/rustdesk-$version-x86-sciter.exe#/rustdesk.exe"
       }
     }
   }

@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/manaflow-ai/cmux/releases/download/v0.65.0/gettext-0.24.tar.gz",
   "hash": "sha256:c918503d593d70daf4844d175a13d816afacb667c06fba1ec9dcd5002c1518b7",
-  "bin": "gettext-0.24.tar.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/manaflow-ai/cmux"
   },

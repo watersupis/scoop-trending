@@ -5,24 +5,14 @@
   "license": "unknown",
   "architecture": {
     "arm64": {
-      "url": "https://github.com/1jehuang/jcode/releases/download/v0.16.0/jcode-windows-aarch64.exe",
+      "url": "https://github.com/1jehuang/jcode/releases/download/v0.16.0/jcode-windows-aarch64.exe#/jcode.exe",
       "hash": "sha256:a9d857115005f7078b283d41b2a99ede1ce8faa601b7ae13ff58006beffd6c53",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "jcode-windows-aarch64.exe"
+      "bin": "jcode.exe"
     },
     "64bit": {
-      "url": "https://github.com/1jehuang/jcode/releases/download/v0.16.0/jcode-windows-x86_64.exe",
+      "url": "https://github.com/1jehuang/jcode/releases/download/v0.16.0/jcode-windows-x86_64.exe#/jcode.exe",
       "hash": "sha256:4a005fbb5275889394257738909cb682979f47d157a633ee5bd00a923322b8b2",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "jcode-windows-x86_64.exe"
+      "bin": "jcode.exe"
     }
   },
   "checkver": {
@@ -31,10 +21,10 @@
   "autoupdate": {
     "architecture": {
       "arm64": {
-        "url": "https://github.com/1jehuang/jcode/releases/download/v$version/jcode-windows-aarch64.exe"
+        "url": "https://github.com/1jehuang/jcode/releases/download/v$version/jcode-windows-aarch64.exe#/jcode.exe"
       },
       "64bit": {
-        "url": "https://github.com/1jehuang/jcode/releases/download/v$version/jcode-windows-x86_64.exe"
+        "url": "https://github.com/1jehuang/jcode/releases/download/v$version/jcode-windows-x86_64.exe#/jcode.exe"
       }
     }
   }

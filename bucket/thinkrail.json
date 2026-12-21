@@ -3,18 +3,13 @@
   "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work \u2014 The Vibe You Need",
   "homepage": "https://github.com/JetBrains/thinkrail",
   "license": "unknown",
-  "url": "https://github.com/JetBrains/thinkrail/releases/download/v0.2.0/thinkrail-windows-x64.exe",
+  "url": "https://github.com/JetBrains/thinkrail/releases/download/v0.2.0/thinkrail-windows-x64.exe#/thinkrail.exe",
   "hash": "sha256:e82521939e728557e2afe2dfb0d3928db8f0b60002a42a112ff123ba17713bec",
-  "installer": {
-    "args": [
-      "/S"
-    ]
-  },
-  "bin": "thinkrail-windows-x64.exe",
+  "bin": "thinkrail.exe",
   "checkver": {
     "github": "https://github.com/JetBrains/thinkrail"
   },
   "autoupdate": {
-    "url": "https://github.com/JetBrains/thinkrail/releases/download/v$version/thinkrail-windows-x64.exe"
+    "url": "https://github.com/JetBrains/thinkrail/releases/download/v$version/thinkrail-windows-x64.exe#/thinkrail.exe"
   }
 }

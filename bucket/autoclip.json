@@ -6,19 +6,7 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.3.1/AutoClip.Desktop_1.3.1_aarch64.app.tar.gz",
-      "hash": "sha256:5a3c69df2814742f1ad359bded90b15759c7760c9843554ce23a8bc393ba0343",
-      "bin": "AutoClip.Desktop_1.3.1_aarch64.app.tar.exe",
-      "extract_dir": ""
-    },
-    "64bit": {
-      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.3.1/AutoClip.Desktop_1.3.1_x64-setup.exe",
-      "hash": "sha256:95d1e196e668c19e5dbac0cbf683969289e325badbb588d56d61934c4f86dcb1",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "AutoClip.Desktop_1.3.1_x64-setup.exe"
+      "hash": "sha256:5a3c69df2814742f1ad359bded90b15759c7760c9843554ce23a8bc393ba0343"
     }
   },
   "checkver": {
@@ -28,9 +16,6 @@
     "architecture": {
       "arm64": {
         "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v$version/AutoClip.Desktop_$version_aarch64.app.tar.gz"
-      },
-      "64bit": {
-        "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v$version/AutoClip.Desktop_$version_x64-setup.exe"
       }
     }
   }

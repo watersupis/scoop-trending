@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/kangarooking/cangjie-skill/releases/download/v2.0.0/cangjie-skill-v2.0.0.zip",
   "hash": "sha256:970413e54b2903a82ab43e0a307a54bd844af0810c3745977dd2936d46e05df9",
-  "bin": "cangjie-skill-v2.0.0.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/kangarooking/cangjie-skill"
   },

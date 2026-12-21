@@ -5,8 +5,6 @@
   "license": "unknown",
   "url": "https://github.com/YuJunZhiXue/dsh-purge/releases/download/v1.1.71/dsh-purge-1.1.71.zip",
   "hash": "sha256:6e916a2f767ae78a0458d82df766ad34c5a1975249d2fdfcf41395dae264dded",
-  "bin": "dsh-purge-1.1.71.exe",
-  "extract_dir": "",
   "checkver": {
     "github": "https://github.com/YuJunZhiXue/dsh-purge"
   },

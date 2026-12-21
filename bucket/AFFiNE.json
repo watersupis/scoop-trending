@@ -5,24 +5,14 @@
   "license": "unknown",
   "architecture": {
     "arm64": {
-      "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-arm64.exe",
+      "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-arm64.exe#/AFFiNE.exe",
       "hash": "sha256:25464eaaab6f23e88a98e6713383a2c28f97bb32474736978e20bf9e58cbf998",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "affine-0.27.4-stable-windows-arm64.exe"
+      "bin": "AFFiNE.exe"
     },
     "64bit": {
-      "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-x64.exe",
+      "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-x64.exe#/AFFiNE.exe",
       "hash": "sha256:b9719c96a92062abe4eddf4340a0f9c68997754d338f6c713b33af631f23983d",
-      "installer": {
-        "args": [
-          "/S"
-        ]
-      },
-      "bin": "affine-0.27.4-stable-windows-x64.exe"
+      "bin": "AFFiNE.exe"
     }
   },
   "checkver": {
@@ -31,10 +21,10 @@
   "autoupdate": {
     "architecture": {
       "arm64": {
-        "url": "https://github.com/toeverything/AFFiNE/releases/download/v$version/affine-$version-stable-windows-arm64.exe"
+        "url": "https://github.com/toeverything/AFFiNE/releases/download/v$version/affine-$version-stable-windows-arm64.exe#/AFFiNE.exe"
       },
       "64bit": {
-        "url": "https://github.com/toeverything/AFFiNE/releases/download/v$version/affine-$version-stable-windows-x64.exe"
+        "url": "https://github.com/toeverything/AFFiNE/releases/download/v$version/affine-$version-stable-windows-x64.exe#/AFFiNE.exe"
       }
     }
   }
