@@ -1,31 +1,31 @@
 {
-  "version": "0.8.4",
-  "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools \u2013 AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more \u2013 c",
-  "homepage": "https://github.com/PostHog/posthog",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.8.4/posthog-cli-npm-package.tar.gz",
-      "hash": "sha256:5f622efb8f14dadab40b12ddf4fc4a63d5625c78ba21a1fe1bd8bea5cebd1976"
-    },
-    "32bit": {
-      "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.8.4/posthog-cli-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:5b0a148eb4fa09244dc30cdcfcb081ec6557a0359aaf6f95efe823500cf9f41d"
-    }
-  },
-  "checkver": {
-    "github": "https://api.github.com/repos/PostHog/posthog/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"posthog-cli/v([\\d.]+)\""
-  },
-  "autoupdate": {
+    "version": "0.20.2",
+    "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – c",
+    "homepage": "https://github.com/PostHog/posthog",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v$version/posthog-cli-npm-package.tar.gz"
-      },
-      "32bit": {
-        "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v$version/posthog-cli-x86_64-pc-windows-msvc.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.2/posthog-cli-npm-package.tar.gz",
+            "hash": "d48527f11033d3059fe5ae6dd5312b57267630b9927b4fb1116c40a4071fad43"
+        },
+        "32bit": {
+            "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.2/posthog-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "8d3b6be6ac57a9e5d50367392bc1caeec078af0aa9df3d4a7ed77d1d1af04109"
+        }
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/PostHog/posthog/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"posthog-cli/v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v$version/posthog-cli-npm-package.tar.gz"
+            },
+            "32bit": {
+                "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v$version/posthog-cli-x86_64-pc-windows-msvc.zip"
+            }
+        }
     }
-  }
 }
