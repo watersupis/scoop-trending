@@ -1,29 +1,29 @@
 {
-  "version": "1.17.11",
-  "description": "The open source coding agent.",
-  "homepage": "https://github.com/anomalyco/opencode",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/anomalyco/opencode/releases/download/v1.17.11/opencode-windows-arm64.zip",
-      "hash": "sha256:cdc2c564b0a70bdba57fb94810a437cf64397b042c5a507aaed2840b8171f598"
-    },
-    "64bit": {
-      "url": "https://github.com/anomalyco/opencode/releases/download/v1.17.11/opencode-windows-x64-baseline.zip",
-      "hash": "sha256:8f635056f0397a0af3376d6e17de7cfc1ba12f6c4100769d446f1041fa685438"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/anomalyco/opencode"
-  },
-  "autoupdate": {
+    "version": "2.6.6",
+    "description": "The open source coding agent.",
+    "homepage": "https://github.com/anomalyco/opencode",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-arm64.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-x64-baseline.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-windows-arm64.zip",
+            "hash": "e8bab42cbbb97230f08eb6cb62929037c15d41286f12b82a0b2efae314f61bbf"
+        },
+        "64bit": {
+            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-windows-x64-baseline.zip",
+            "hash": "54bb4740b05b2be103e7dfaea15add8069a36eeffd4c3fbb940a69c2f1a0fa15"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/anomalyco/opencode"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-arm64.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-x64-baseline.zip"
+            }
+        }
     }
-  }
 }
