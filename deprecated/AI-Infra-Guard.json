@@ -1,8 +1,8 @@
 {
-  "version": "4.6.14",
-  "description": "A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
-  "homepage": "https://github.com/Tencent/AI-Infra-Guard",
-  "license": "Apache-2.0",
-  "url": "https://github.com/Tencent/AI-Infra-Guard/releases/download/v4.6.14/AI-Infra-Guard-v4.6.14.tar.gz",
-  "hash": "ca2c03a85fe0a754cabdf39ccad1d2e00f5fa9772adda72d096236c223a316ed"
+    "version": "4.6.14",
+    "description": "A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
+    "homepage": "https://github.com/Tencent/AI-Infra-Guard",
+    "license": "Apache-2.0",
+    "url": "https://github.com/Tencent/AI-Infra-Guard/releases/download/v4.6.14/AI-Infra-Guard-v4.6.14.tar.gz",
+    "hash": "ca2c03a85fe0a754cabdf39ccad1d2e00f5fa9772adda72d096236c223a316ed"
 }

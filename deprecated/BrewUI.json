@@ -1,9 +1,9 @@
 {
-  "version": "0.7.0",
-  "description": "\ud83d\udcfa Homebrew's official macOS GUI",
-  "homepage": "https://github.com/Homebrew/BrewUI",
-  "license": "AGPL-3.0-only",
-  "url": "https://github.com/Homebrew/BrewUI/releases/download/v0.7.0/Homebrew-0.7.0.dSYMs.zip",
-  "hash": "c3d1550ee58b0bce1fdd7046143bdada4bed15fe5a36d756eceebaa213f9bc93",
-  "extract_dir": "dSYMs"
+    "version": "0.7.0",
+    "description": "📺 Homebrew's official macOS GUI",
+    "homepage": "https://github.com/Homebrew/BrewUI",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/Homebrew/BrewUI/releases/download/v0.7.0/Homebrew-0.7.0.dSYMs.zip",
+    "hash": "c3d1550ee58b0bce1fdd7046143bdada4bed15fe5a36d756eceebaa213f9bc93",
+    "extract_dir": "dSYMs"
 }

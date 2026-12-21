@@ -1,32 +1,32 @@
 {
-  "version": "159.0-beta.43",
-  "description": "Stealth headless browser for AI agents \u2014 bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
-  "homepage": "https://github.com/jo-inc/camofox-browser",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/jo-inc/camofox-browser/releases/download/camoufox-backup-454829964/camoufox-159.0-beta.43-lin.arm64.zip",
-      "hash": "4b57cba5ae88388c2440200daf2257be240cf1eac2c2b3adff1e2ecda1900c16"
-    },
-    "64bit": {
-      "url": "https://github.com/jo-inc/camofox-browser/releases/download/camoufox-backup-454829964/camoufox-159.0-beta.43-lin.x86_64.zip",
-      "hash": "9315ff337b730b697a17298b37575945036a2607b888759e900bc31f7f910cb2"
-    }
-  },
-  "checkver": {
-    "github": "https://api.github.com/repos/jo-inc/camofox-browser/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
-    "regex": "camoufox-backup-(?<backup>\\d+)/camoufox-(?<version>[\\d.]+-beta\\.\\d+)-lin\\.",
-    "replace": "${version}"
-  },
-  "autoupdate": {
+    "version": "159.0-beta.43",
+    "description": "Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
+    "homepage": "https://github.com/jo-inc/camofox-browser",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/jo-inc/camofox-browser/releases/download/camoufox-backup-$matchBackup/camoufox-$version-lin.arm64.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/jo-inc/camofox-browser/releases/download/camoufox-backup-$matchBackup/camoufox-$version-lin.x86_64.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/jo-inc/camofox-browser/releases/download/camoufox-backup-454829964/camoufox-159.0-beta.43-lin.arm64.zip",
+            "hash": "4b57cba5ae88388c2440200daf2257be240cf1eac2c2b3adff1e2ecda1900c16"
+        },
+        "64bit": {
+            "url": "https://github.com/jo-inc/camofox-browser/releases/download/camoufox-backup-454829964/camoufox-159.0-beta.43-lin.x86_64.zip",
+            "hash": "9315ff337b730b697a17298b37575945036a2607b888759e900bc31f7f910cb2"
+        }
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/jo-inc/camofox-browser/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+        "regex": "camoufox-backup-(?<backup>\\d+)/camoufox-(?<version>[\\d.]+-beta\\.\\d+)-lin\\.",
+        "replace": "${version}"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/jo-inc/camofox-browser/releases/download/camoufox-backup-$matchBackup/camoufox-$version-lin.arm64.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/jo-inc/camofox-browser/releases/download/camoufox-backup-$matchBackup/camoufox-$version-lin.x86_64.zip"
+            }
+        }
     }
-  }
 }

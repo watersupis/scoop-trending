@@ -1,14 +1,14 @@
 {
-  "version": "0.1.192",
-  "description": "Consider it done. The open-source AI agent that works out of the box \u00b7 \u60f3\u5230\uff0c\u5c31\u80fd\u505a\u5230\u3002\u5f00\u6e90\u3001\u5f00\u7bb1\u5373\u7528\u7684 AI Agent\u3002",
-  "homepage": "https://github.com/makecindy/cindy",
-  "license": "Apache-2.0",
-  "url": "https://github.com/makecindy/cindy/releases/download/v0.1.192/cindy-0.1.192-win32-x64-cn.exe#/cindy.exe",
-  "hash": "25ec33a76b88bb4bf93ea62c416eb1bfc2f4668434b74f0c8be52dcc41456621",
-  "bin": "cindy.exe",
-  "installer": {
-    "args": [
-      "/S"
-    ]
-  }
+    "version": "0.1.192",
+    "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+    "homepage": "https://github.com/makecindy/cindy",
+    "license": "Apache-2.0",
+    "url": "https://github.com/makecindy/cindy/releases/download/v0.1.192/cindy-0.1.192-win32-x64-cn.exe#/cindy.exe",
+    "hash": "25ec33a76b88bb4bf93ea62c416eb1bfc2f4668434b74f0c8be52dcc41456621",
+    "bin": "cindy.exe",
+    "installer": {
+        "args": [
+            "/S"
+        ]
+    }
 }

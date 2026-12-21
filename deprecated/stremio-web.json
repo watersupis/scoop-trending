@@ -1,9 +1,9 @@
 {
-  "version": "6.3.2",
-  "description": "Stremio - Freedom to Stream",
-  "homepage": "https://github.com/Stremio/stremio-web",
-  "license": "GPL-2.0-only",
-  "url": "https://github.com/Stremio/stremio-web/releases/download/v6.3.2/stremio-web.zip",
-  "hash": "9c0bceebfd3388a6908e30e8ff9c6029288dc2f6b31637e001c7239f451366eb",
-  "extract_dir": "build"
+    "version": "6.3.2",
+    "description": "Stremio - Freedom to Stream",
+    "homepage": "https://github.com/Stremio/stremio-web",
+    "license": "GPL-2.0-only",
+    "url": "https://github.com/Stremio/stremio-web/releases/download/v6.3.2/stremio-web.zip",
+    "hash": "9c0bceebfd3388a6908e30e8ff9c6029288dc2f6b31637e001c7239f451366eb",
+    "extract_dir": "build"
 }

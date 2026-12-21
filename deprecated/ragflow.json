@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
-  "homepage": "https://github.com/infiniflow/ragflow",
-  "license": "Apache-2.0",
-  "architecture": {}
+    "version": "1.1.0",
+    "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+    "homepage": "https://github.com/infiniflow/ragflow",
+    "license": "Apache-2.0",
+    "architecture": {}
 }

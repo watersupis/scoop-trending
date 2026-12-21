@@ -1,32 +1,33 @@
 {
-  "version": "1.11.0",
-  "description": "Extremely Fast Compression algorithm",
-  "homepage": "https://github.com/lz4/lz4",
-  "license": "BSD-2-Clause AND GPL-2.0-or-later",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/lz4/lz4/releases/download/v1.11.0/lz4-1.11.0.tar.gz",
-      "hash": "sha256:247e5fa64da5f7b75ee3dd3bed484076396c9ebe8254d9ccf693eb62800c5e26",
-      "extract_dir": "lz4-1.11.0",
-      "bin": "build/VS2022/_build.bat"
-    },
-    "32bit": {
-      "url": "https://github.com/lz4/lz4/releases/download/v1.11.0/lz4_win32_v1_11_0.zip",
-      "hash": "sha256:791ad842bb8d4163a62731f546597d8a43f70d6c53ca9542e09302bce5371441",
-      "bin": "lz4.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/lz4/lz4"
-  },
-  "autoupdate": {
+    "version": "1.11.0",
+    "description": "Extremely Fast Compression algorithm",
+    "homepage": "https://github.com/lz4/lz4",
+    "license": "BSD-2-Clause AND GPL-2.0-or-later",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/lz4/lz4/releases/download/v$version/lz4-$version.tar.gz"
-      },
-      "32bit": {
-        "url": "https://github.com/lz4/lz4/releases/download/v$version/lz4_win32_v1_11_0.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/lz4/lz4/releases/download/v1.11.0/lz4-1.11.0.tar.gz",
+            "hash": "sha256:247e5fa64da5f7b75ee3dd3bed484076396c9ebe8254d9ccf693eb62800c5e26",
+            "extract_dir": "lz4-1.11.0",
+            "bin": "build/VS2022/_build.bat"
+        },
+        "32bit": {
+            "url": "https://github.com/lz4/lz4/releases/download/v1.11.0/lz4_win32_v1_11_0.zip",
+            "hash": "sha256:791ad842bb8d4163a62731f546597d8a43f70d6c53ca9542e09302bce5371441",
+            "bin": "lz4.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/lz4/lz4"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/lz4/lz4/releases/download/v$version/lz4-$version.tar.gz",
+                "extract_dir": "lz4-$version"
+            },
+            "32bit": {
+                "url": "https://github.com/lz4/lz4/releases/download/v$version/lz4_win32_v1_11_0.zip"
+            }
+        }
     }
-  }
 }

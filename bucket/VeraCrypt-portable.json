@@ -1,17 +1,17 @@
 {
-  "version": "1.26.31",
-  "description": "Disk encryption with strong security based on TrueCrypt",
-  "homepage": "https://github.com/veracrypt/VeraCrypt",
-  "license": "Apache-2.0",
-  "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Portable.1.26.31.exe#/VeraCrypt-portable.exe",
-  "hash": "05712c10d0e27b88a2e16ae62b807a77afd2d11c48847fccb2e51d004bd4252b",
-  "bin": "VeraCrypt-portable.exe",
-  "checkver": {
-    "github": "https://api.github.com/repos/veracrypt/VeraCrypt/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"VeraCrypt_([\\d.]+)\""
-  },
-  "autoupdate": {
-    "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_$version/VeraCrypt.Portable.$version.exe#/VeraCrypt-portable.exe"
-  }
+    "version": "1.26.31",
+    "description": "Disk encryption with strong security based on TrueCrypt",
+    "homepage": "https://github.com/veracrypt/VeraCrypt",
+    "license": "Apache-2.0",
+    "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Portable.1.26.31.exe#/VeraCrypt-portable.exe",
+    "hash": "05712c10d0e27b88a2e16ae62b807a77afd2d11c48847fccb2e51d004bd4252b",
+    "bin": "VeraCrypt-portable.exe",
+    "checkver": {
+        "github": "https://api.github.com/repos/veracrypt/VeraCrypt/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"VeraCrypt_([\\d.]+)\""
+    },
+    "autoupdate": {
+        "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_$version/VeraCrypt.Portable.$version.exe#/VeraCrypt-portable.exe"
+    }
 }

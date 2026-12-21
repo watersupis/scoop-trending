@@ -1,31 +1,31 @@
 {
-  "version": "0.11.1",
-  "description": "Toolkit for building native desktop apps",
-  "homepage": "https://github.com/vercel-labs/native",
-  "license": "Apache-2.0",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/vercel-labs/native/releases/download/v0.11.1/native-sdk-win32-arm64.exe#/native.exe",
-      "hash": "28a3733c124b2102b43598228146bf407bea8c60a985d63eb92b5ed08f15db47",
-      "bin": "native.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/vercel-labs/native/releases/download/v0.11.1/native-sdk-win32-x64.exe#/native.exe",
-      "hash": "6510ef4ed6762a723bc3f2d297985fbae5d40f0afd05f970a918c38c395974a6",
-      "bin": "native.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/vercel-labs/native"
-  },
-  "autoupdate": {
+    "version": "0.11.1",
+    "description": "Toolkit for building native desktop apps",
+    "homepage": "https://github.com/vercel-labs/native",
+    "license": "Apache-2.0",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/vercel-labs/native/releases/download/v$version/native-sdk-win32-arm64.exe#/native.exe"
-      },
-      "64bit": {
-        "url": "https://github.com/vercel-labs/native/releases/download/v$version/native-sdk-win32-x64.exe#/native.exe"
-      }
+        "arm64": {
+            "url": "https://github.com/vercel-labs/native/releases/download/v0.11.1/native-sdk-win32-arm64.exe#/native.exe",
+            "hash": "28a3733c124b2102b43598228146bf407bea8c60a985d63eb92b5ed08f15db47",
+            "bin": "native.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/vercel-labs/native/releases/download/v0.11.1/native-sdk-win32-x64.exe#/native.exe",
+            "hash": "6510ef4ed6762a723bc3f2d297985fbae5d40f0afd05f970a918c38c395974a6",
+            "bin": "native.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/vercel-labs/native"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/vercel-labs/native/releases/download/v$version/native-sdk-win32-arm64.exe#/native.exe"
+            },
+            "64bit": {
+                "url": "https://github.com/vercel-labs/native/releases/download/v$version/native-sdk-win32-x64.exe#/native.exe"
+            }
+        }
     }
-  }
 }

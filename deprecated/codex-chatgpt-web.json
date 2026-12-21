@@ -1,14 +1,14 @@
 {
-  "version": "6.2.2",
-  "description": "Use ChatGPT Web (including Pro) as a native model in Codex \u2014 with context, tools, streaming and images, without using Codex quota.",
-  "homepage": "https://github.com/miuuyy/codex-chatgpt-web",
-  "license": "MIT",
-  "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.2/codex-web-gpt-6.2.2-win-x64.exe#/codex-chatgpt-web.exe",
-  "hash": "859be48644fcf63bfaab2f50aab49c6b88ab73588a638858d53a982703fda3e9",
-  "bin": "codex-chatgpt-web.exe",
-  "installer": {
-    "args": [
-      "/S"
-    ]
-  }
+    "version": "6.2.2",
+    "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
+    "homepage": "https://github.com/miuuyy/codex-chatgpt-web",
+    "license": "MIT",
+    "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.2/codex-web-gpt-6.2.2-win-x64.exe#/codex-chatgpt-web.exe",
+    "hash": "859be48644fcf63bfaab2f50aab49c6b88ab73588a638858d53a982703fda3e9",
+    "bin": "codex-chatgpt-web.exe",
+    "installer": {
+        "args": [
+            "/S"
+        ]
+    }
 }

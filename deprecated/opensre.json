@@ -1,9 +1,9 @@
 {
-  "version": "0.1.2026.12.21",
-  "description": "The open-source agent for CI/CD reliability.",
-  "homepage": "https://github.com/Tracer-Cloud/opensre",
-  "license": "Apache-2.0",
-  "url": "https://github.com/Tracer-Cloud/opensre/releases/download/v0.1.2026.12.21/opensre-0.1.2026.12.21.tar.gz",
-  "hash": "c6c744eb2b1d432e2ea380cfef49dac11c6bf59949652b372466395e8146c772",
-  "extract_dir": "opensre-0.1.2026.11.20"
+    "version": "0.1.2026.12.21",
+    "description": "The open-source agent for CI/CD reliability.",
+    "homepage": "https://github.com/Tracer-Cloud/opensre",
+    "license": "Apache-2.0",
+    "url": "https://github.com/Tracer-Cloud/opensre/releases/download/v0.1.2026.12.21/opensre-0.1.2026.12.21.tar.gz",
+    "hash": "c6c744eb2b1d432e2ea380cfef49dac11c6bf59949652b372466395e8146c772",
+    "extract_dir": "opensre-0.1.2026.11.20"
 }

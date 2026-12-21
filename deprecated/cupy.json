@@ -1,9 +1,9 @@
 {
-  "version": "14.3.0",
-  "description": "NumPy & SciPy for GPU",
-  "homepage": "https://github.com/cupy/cupy",
-  "license": "MIT",
-  "url": "https://github.com/cupy/cupy/releases/download/v14.3.0/cupy-14.3.0.tar.gz",
-  "hash": "a94b16f168079d55e51ca1229cbed9712fc5be4e8226115e524b31d03be722c0",
-  "extract_dir": "cupy-14.1.1"
+    "version": "14.3.0",
+    "description": "NumPy & SciPy for GPU",
+    "homepage": "https://github.com/cupy/cupy",
+    "license": "MIT",
+    "url": "https://github.com/cupy/cupy/releases/download/v14.3.0/cupy-14.3.0.tar.gz",
+    "hash": "a94b16f168079d55e51ca1229cbed9712fc5be4e8226115e524b31d03be722c0",
+    "extract_dir": "cupy-14.1.1"
 }

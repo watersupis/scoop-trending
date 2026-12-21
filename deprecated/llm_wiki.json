@@ -1,7 +1,7 @@
 {
-  "version": "0.6.13",
-  "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base \u2014 automatically. Instead of traditional RAG (retrieve-and-answer from scratch e",
-  "homepage": "https://github.com/nashsu/llm_wiki",
-  "license": "GPL-3.0-only",
-  "architecture": {}
+    "version": "0.6.13",
+    "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch e",
+    "homepage": "https://github.com/nashsu/llm_wiki",
+    "license": "GPL-3.0-only",
+    "architecture": {}
 }

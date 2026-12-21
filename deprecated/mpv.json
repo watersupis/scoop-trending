@@ -1,7 +1,7 @@
 {
-  "version": "0.42.0",
-  "description": "\ud83c\udfa5 Command line media player",
-  "homepage": "https://github.com/mpv-player/mpv",
-  "license": "GPL-2.0-only",
-  "architecture": {}
+    "version": "0.42.0",
+    "description": "🎥 Command line media player",
+    "homepage": "https://github.com/mpv-player/mpv",
+    "license": "GPL-2.0-only",
+    "architecture": {}
 }

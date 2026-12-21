@@ -1,24 +1,24 @@
 {
-  "version": "1.8.0",
-  "description": "AutoClip : AI-powered video clipping and highlight generation \u00b7 \u4e00\u6b3e\u667a\u80fd\u9ad8\u5149\u63d0\u53d6\u4e0e\u526a\u8f91\u7684\u4e8c\u521b\u5de5\u5177",
-  "homepage": "https://github.com/zhouxiaoka/autoclip",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.0/AutoClip.Desktop_1.8.0_aarch64.app.tar.gz",
-      "hash": "9681bf25ca99203baa36e44f38c7eeb26be5c850b761f179d813e0fc14f43680",
-      "extract_dir": "AutoClip Desktop.app",
-      "bin": "Contents/Resources/resources/python/lib/python3.13/site-packages/pip/_vendor/distlib/t32.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/zhouxiaoka/autoclip"
-  },
-  "autoupdate": {
+    "version": "1.8.0",
+    "description": "AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具",
+    "homepage": "https://github.com/zhouxiaoka/autoclip",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v$version/AutoClip.Desktop_$version_aarch64.app.tar.gz"
-      }
+        "arm64": {
+            "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.0/AutoClip.Desktop_1.8.0_aarch64.app.tar.gz",
+            "hash": "9681bf25ca99203baa36e44f38c7eeb26be5c850b761f179d813e0fc14f43680",
+            "extract_dir": "AutoClip Desktop.app",
+            "bin": "Contents/Resources/resources/python/lib/python3.13/site-packages/pip/_vendor/distlib/t32.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/zhouxiaoka/autoclip"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v$version/AutoClip.Desktop_$version_aarch64.app.tar.gz"
+            }
+        }
     }
-  }
 }

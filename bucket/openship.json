@@ -1,23 +1,23 @@
 {
-  "version": "2.1.2",
-  "description": "Self-hosted deployment platform",
-  "homepage": "https://github.com/oblien/openship",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/oblien/openship/releases/download/v2.1.2/Openship-win32-x64.zip",
-      "hash": "5f2559f45ec734b0424c65857115ee9b8dd2b5e43732f8613b46d2ad69da9b37",
-      "bin": "openship.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/oblien/openship"
-  },
-  "autoupdate": {
+    "version": "2.1.2",
+    "description": "Self-hosted deployment platform",
+    "homepage": "https://github.com/oblien/openship",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/oblien/openship/releases/download/v$version/Openship-win32-x64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/oblien/openship/releases/download/v2.1.2/Openship-win32-x64.zip",
+            "hash": "5f2559f45ec734b0424c65857115ee9b8dd2b5e43732f8613b46d2ad69da9b37",
+            "bin": "openship.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/oblien/openship"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/oblien/openship/releases/download/v$version/Openship-win32-x64.zip"
+            }
+        }
     }
-  }
 }

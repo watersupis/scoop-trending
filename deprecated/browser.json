@@ -1,8 +1,8 @@
 {
-  "version": "1.0.10",
-  "description": "Lightpanda: the headless browser designed for AI and automation",
-  "homepage": "https://github.com/lightpanda-io/browser",
-  "license": "AGPL-3.0-only",
-  "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-docs.tar.gz",
-  "hash": "6033cc7c2ccb6e5e6f73afbb5e5b5bb1e831eb9e39a0291180da24e2eff1822b"
+    "version": "1.0.10",
+    "description": "Lightpanda: the headless browser designed for AI and automation",
+    "homepage": "https://github.com/lightpanda-io/browser",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-docs.tar.gz",
+    "hash": "6033cc7c2ccb6e5e6f73afbb5e5b5bb1e831eb9e39a0291180da24e2eff1822b"
 }

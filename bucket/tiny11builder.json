@@ -1,35 +1,37 @@
 {
-  "version": "0.2.0",
-  "description": "WinUI app for building smaller, customized Windows 11 images.",
-  "homepage": "https://github.com/ntdevlabs/tiny11builder",
-  "license": "unknown",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v0.2.0/Tiny11Builder-0.2.0-win-arm64.zip",
-      "hash": "44e7458b2227eb181af3cb6a55e0d103f836a2f0af85178065b235e9f028055f",
-      "extract_dir": "Tiny11Builder-0.1.1-win-arm64",
-      "bin": "Tiny11Builder.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v0.2.0/Tiny11Builder-0.2.0-win-x64.zip",
-      "hash": "88f4b958d45b87601b3dbc97c089712a3cedc7820744f980379055de604b5766",
-      "extract_dir": "Tiny11Builder-0.1.1-win-x64",
-      "bin": "Tiny11Builder.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://api.github.com/repos/ntdevlabs/tiny11builder/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"winui-v([\\d.]+)\""
-  },
-  "autoupdate": {
+    "version": "0.2.0",
+    "description": "WinUI app for building smaller, customized Windows 11 images.",
+    "homepage": "https://github.com/ntdevlabs/tiny11builder",
+    "license": "unknown",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v$version/Tiny11Builder-$version-win-arm64.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v$version/Tiny11Builder-$version-win-x64.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v0.2.0/Tiny11Builder-0.2.0-win-arm64.zip",
+            "hash": "44e7458b2227eb181af3cb6a55e0d103f836a2f0af85178065b235e9f028055f",
+            "extract_dir": "Tiny11Builder-0.2.0-win-arm64",
+            "bin": "Tiny11Builder.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v0.2.0/Tiny11Builder-0.2.0-win-x64.zip",
+            "hash": "88f4b958d45b87601b3dbc97c089712a3cedc7820744f980379055de604b5766",
+            "extract_dir": "Tiny11Builder-0.2.0-win-x64",
+            "bin": "Tiny11Builder.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/ntdevlabs/tiny11builder/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"winui-v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v$version/Tiny11Builder-$version-win-arm64.zip",
+                "extract_dir": "Tiny11Builder-$version-win-arm64"
+            },
+            "64bit": {
+                "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v$version/Tiny11Builder-$version-win-x64.zip",
+                "extract_dir": "Tiny11Builder-$version-win-x64"
+            }
+        }
     }
-  }
 }

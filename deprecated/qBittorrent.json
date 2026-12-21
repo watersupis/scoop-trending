@@ -1,13 +1,13 @@
 {
-  "version": "release-5.3.1",
-  "description": "qBittorrent BitTorrent client",
-  "homepage": "https://github.com/qbittorrent/qBittorrent",
-  "license": "GPL-3.0-or-later",
-  "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent_5.3.1_lt12_x64_setup.exe",
-  "hash": "sha256:d346156630550bb8eabd6a587302a7aca2811d1927c5b554293f3c48704b191e",
-  "installer": {
-    "args": [
-      "/S"
-    ]
-  }
+    "version": "release-5.3.1",
+    "description": "qBittorrent BitTorrent client",
+    "homepage": "https://github.com/qbittorrent/qBittorrent",
+    "license": "GPL-3.0-or-later",
+    "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent_5.3.1_lt12_x64_setup.exe",
+    "hash": "sha256:d346156630550bb8eabd6a587302a7aca2811d1927c5b554293f3c48704b191e",
+    "installer": {
+        "args": [
+            "/S"
+        ]
+    }
 }

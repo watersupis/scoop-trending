@@ -1,7 +1,7 @@
 {
-  "version": "3.3.1",
-  "description": "\ud83d\udcf1 Display and control your Android device graphically with scrcpy.",
-  "homepage": "https://github.com/viarotel-org/escrcpy",
-  "license": "Apache-2.0",
-  "architecture": {}
+    "version": "3.3.1",
+    "description": "📱 Display and control your Android device graphically with scrcpy.",
+    "homepage": "https://github.com/viarotel-org/escrcpy",
+    "license": "Apache-2.0",
+    "architecture": {}
 }

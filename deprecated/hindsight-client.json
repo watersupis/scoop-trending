@@ -1,9 +1,9 @@
 {
-  "version": "1.3.3",
-  "description": "Hindsight: Agent Memory That Learns",
-  "homepage": "https://github.com/vectorize-io/hindsight",
-  "license": "MIT",
-  "url": "https://github.com/vectorize-io/hindsight/releases/download/v1.3.3/vectorize-io-hindsight-client-1.3.3.tgz",
-  "hash": "c11967075d5fedb089788842c97a0ce29c5b3ebfadf8cb113b815a59e158fef3",
-  "extract_dir": "package"
+    "version": "1.3.3",
+    "description": "Hindsight: Agent Memory That Learns",
+    "homepage": "https://github.com/vectorize-io/hindsight",
+    "license": "MIT",
+    "url": "https://github.com/vectorize-io/hindsight/releases/download/v1.3.3/vectorize-io-hindsight-client-1.3.3.tgz",
+    "hash": "c11967075d5fedb089788842c97a0ce29c5b3ebfadf8cb113b815a59e158fef3",
+    "extract_dir": "package"
 }

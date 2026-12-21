@@ -1,14 +1,14 @@
 {
-  "version": "0.16.5",
-  "description": "",
-  "homepage": "https://github.com/craft-ai-agents/craft-agents-oss",
-  "license": "Apache-2.0",
-  "url": "https://github.com/craft-ai-agents/craft-agents-oss/releases/download/v0.16.5/Craft-Agents-0.16.5-win-x64.exe#/craft-agents-oss.exe",
-  "hash": "7fc615acbde71616983e1460c1be78f51669192d21e6799c1a6b078f92b80a22",
-  "bin": "craft-agents-oss.exe",
-  "installer": {
-    "args": [
-      "/S"
-    ]
-  }
+    "version": "0.16.5",
+    "description": "",
+    "homepage": "https://github.com/craft-ai-agents/craft-agents-oss",
+    "license": "Apache-2.0",
+    "url": "https://github.com/craft-ai-agents/craft-agents-oss/releases/download/v0.16.5/Craft-Agents-0.16.5-win-x64.exe#/craft-agents-oss.exe",
+    "hash": "7fc615acbde71616983e1460c1be78f51669192d21e6799c1a6b078f92b80a22",
+    "bin": "craft-agents-oss.exe",
+    "installer": {
+        "args": [
+            "/S"
+        ]
+    }
 }

@@ -1,9 +1,9 @@
 {
-  "version": "2.14.0",
-  "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo",
-  "homepage": "https://github.com/NVIDIA/SkillSpector",
-  "license": "Apache-2.0",
-  "url": "https://github.com/NVIDIA/SkillSpector/releases/download/v2.14.0/skillspector-2.14.0.tar.gz",
-  "hash": "5485cd90f3ffac49a696134611a3e7b031e6af78dde01ac54fd226b5f7a482b8",
-  "extract_dir": "skillspector-2.12.0"
+    "version": "2.14.0",
+    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo",
+    "homepage": "https://github.com/NVIDIA/SkillSpector",
+    "license": "Apache-2.0",
+    "url": "https://github.com/NVIDIA/SkillSpector/releases/download/v2.14.0/skillspector-2.14.0.tar.gz",
+    "hash": "5485cd90f3ffac49a696134611a3e7b031e6af78dde01ac54fd226b5f7a482b8",
+    "extract_dir": "skillspector-2.12.0"
 }

@@ -1,31 +1,31 @@
 {
-  "version": "2026.05.10.180256-27c7e11",
-  "description": "Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and SlipStream with low-overhead ARQ, resolver load balancing, high packet-loss stability and speed.",
-  "homepage": "https://github.com/masterking32/MasterDnsVPN",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v2026.05.10.180256-27c7e11/MasterDnsVPN_Client_Windows_AMD64.zip",
-      "hash": "sha256:320f7b6e6458de6b9177005318df1bbf37047fbcf518fe7e9ae9b5ba2fea5572",
-      "bin": "MasterDnsVPN_Client_Windows_AMD64_v2026.05.10.180256-27c7e11.exe"
-    },
-    "32bit": {
-      "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v2026.05.10.180256-27c7e11/MasterDnsVPN_Client_Windows_X86.zip",
-      "hash": "sha256:a69ff7dbd557af9d5830397573c960d7d75baadbd9dcc0c231368fbd937353c7",
-      "bin": "MasterDnsVPN_Client_Windows_X86_v2026.05.10.180256-27c7e11.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/masterking32/MasterDnsVPN"
-  },
-  "autoupdate": {
+    "version": "2026.05.10.180256-27c7e11",
+    "description": "Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and SlipStream with low-overhead ARQ, resolver load balancing, high packet-loss stability and speed.",
+    "homepage": "https://github.com/masterking32/MasterDnsVPN",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v$version/MasterDnsVPN_Client_Windows_AMD64.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v$version/MasterDnsVPN_Client_Windows_X86.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v2026.05.10.180256-27c7e11/MasterDnsVPN_Client_Windows_AMD64.zip",
+            "hash": "sha256:320f7b6e6458de6b9177005318df1bbf37047fbcf518fe7e9ae9b5ba2fea5572",
+            "bin": "MasterDnsVPN_Client_Windows_AMD64_v2026.05.10.180256-27c7e11.exe"
+        },
+        "32bit": {
+            "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v2026.05.10.180256-27c7e11/MasterDnsVPN_Client_Windows_X86.zip",
+            "hash": "sha256:a69ff7dbd557af9d5830397573c960d7d75baadbd9dcc0c231368fbd937353c7",
+            "bin": "MasterDnsVPN_Client_Windows_X86_v2026.05.10.180256-27c7e11.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/masterking32/MasterDnsVPN"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v$version/MasterDnsVPN_Client_Windows_AMD64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v$version/MasterDnsVPN_Client_Windows_X86.zip"
+            }
+        }
     }
-  }
 }

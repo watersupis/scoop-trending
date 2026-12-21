@@ -1,14 +1,14 @@
 {
-  "version": "1.2.9",
-  "description": "\u5229\u7528AI\u5927\u6a21\u578b\uff0c\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891 Generate short videos with one click using AI LLM.",
-  "homepage": "https://github.com/harry0703/MoneyPrinterTurbo",
-  "license": "MIT",
-  "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.2.9/MoneyPrinterTurbo-Portable-Windows-1.2.9.7z",
-  "hash": "sha256:727c88b6c3c45319989d5c57497d59877bf2c58eac23f970086b4750ee39e938",
-  "checkver": {
-    "github": "https://github.com/harry0703/MoneyPrinterTurbo"
-  },
-  "autoupdate": {
-    "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v$version/MoneyPrinterTurbo-Portable-Windows-$version.7z"
-  }
+    "version": "1.2.9",
+    "description": "利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM.",
+    "homepage": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "license": "MIT",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.2.9/MoneyPrinterTurbo-Portable-Windows-1.2.9.7z",
+    "hash": "sha256:727c88b6c3c45319989d5c57497d59877bf2c58eac23f970086b4750ee39e938",
+    "checkver": {
+        "github": "https://github.com/harry0703/MoneyPrinterTurbo"
+    },
+    "autoupdate": {
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v$version/MoneyPrinterTurbo-Portable-Windows-$version.7z"
+    }
 }
