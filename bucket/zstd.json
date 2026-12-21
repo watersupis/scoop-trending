@@ -1,19 +1,19 @@
 {
-    "version": "1.5.7",
+    "version": "1.6.0",
     "description": "Zstandard - Fast real-time compression algorithm",
     "homepage": "https://github.com/facebook/zstd",
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",
-            "hash": "sha256:eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
-            "extract_dir": "zstd-1.5.7",
+            "url": "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz",
+            "hash": "2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8",
+            "extract_dir": "zstd-1.6.0",
             "bin": "build/VS_scripts/build.VS2010.cmd"
         },
         "32bit": {
-            "url": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-v1.5.7-win32.zip",
-            "hash": "sha256:231265caed189d933339cda2352e0905ae9076b43c534ba24f84fbab8f719a2d",
-            "extract_dir": "zstd-v1.5.7-win32",
+            "url": "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-v1.6.0-win32.zip",
+            "hash": "22f3f40945660f832a427bdcb2e5113d681e4a342adf2196d31c81570248f537",
+            "extract_dir": "zstd-v1.6.0-win32",
             "bin": "zstd.exe"
         }
     },
