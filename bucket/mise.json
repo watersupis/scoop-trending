@@ -1,31 +1,31 @@
 {
-  "version": "2026.8.3",
-  "description": "dev tools, env vars, task runner",
-  "homepage": "https://github.com/jdx/mise",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/jdx/mise/releases/download/v2026.8.3/mise-v2026.8.3-windows-arm64.exe#/mise.exe",
-      "hash": "sha256:c6a02022bf20d44f06b631683dc63eea7736ab6beabb4b5504075bdc0de55687",
-      "bin": "mise.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/jdx/mise/releases/download/v2026.8.3/mise-v2026.8.3-windows-x64.exe#/mise.exe",
-      "hash": "sha256:b09bfe160ffa33236f03547e6e0ef2bd937fcd7556b1feb5c2d227c174ef2a22",
-      "bin": "mise.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/jdx/mise"
-  },
-  "autoupdate": {
+    "version": "2026.12.14",
+    "description": "dev tools, env vars, task runner",
+    "homepage": "https://github.com/jdx/mise",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-arm64.exe#/mise.exe"
-      },
-      "64bit": {
-        "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-x64.exe#/mise.exe"
-      }
+        "arm64": {
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-windows-arm64.exe#/mise.exe",
+            "hash": "4e61162cf18c40cdbb6f404a80ea3d7affb06442b34ee098b347cedbd2bf54fe",
+            "bin": "mise.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-windows-x64.exe#/mise.exe",
+            "hash": "d7f543f4e81e0e9eb1005ee196013663e12236841cc2fe4b2fb0ce43b7f474d6",
+            "bin": "mise.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/jdx/mise"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-arm64.exe#/mise.exe"
+            },
+            "64bit": {
+                "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-x64.exe#/mise.exe"
+            }
+        }
     }
-  }
 }
