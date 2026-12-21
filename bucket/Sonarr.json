@@ -1,22 +1,22 @@
 {
-  "version": "4.0.19.2979",
-  "description": "Smart PVR for newsgroup and bittorrent users.",
-  "homepage": "https://github.com/Sonarr/Sonarr",
-  "license": "GPL-3.0-only",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/Sonarr/Sonarr/releases/download/v4.0.19.2979/Sonarr.main.4.0.19.2979.osx-arm64-app.zip",
-      "hash": "sha256:fbc2acc3984f12e1bae95f07ad7424425b5f1058fc02f8bb79e709638d2c5c94"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/Sonarr/Sonarr"
-  },
-  "autoupdate": {
+    "version": "4.0.20.3014",
+    "description": "Smart PVR for newsgroup and bittorrent users.",
+    "homepage": "https://github.com/Sonarr/Sonarr",
+    "license": "GPL-3.0-only",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/Sonarr/Sonarr/releases/download/v$version/Sonarr.main.$version.osx-arm64-app.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/Sonarr/Sonarr/releases/download/v4.0.20.3014/Sonarr.main.4.0.20.3014.osx-arm64-app.zip",
+            "hash": "cee10454f117605faf8db2e8c6acb938c0cfa4907eb302cc159b7e8cafe564c0"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Sonarr/Sonarr"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/Sonarr/Sonarr/releases/download/v$version/Sonarr.main.$version.osx-arm64-app.zip"
+            }
+        }
     }
-  }
 }
