@@ -2,7 +2,7 @@
   "version": "1.1.6",
   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
   "homepage": "https://github.com/AlexsJones/llmfit",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.6/llmfit-v1.1.6-aarch64-pc-windows-msvc.zip",

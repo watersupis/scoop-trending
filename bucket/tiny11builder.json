@@ -12,5 +12,20 @@
       "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v0.1.1/Tiny11Builder-0.1.1-win-x64.zip",
       "hash": "sha256:da74c179e1f6ae0576210d3c5f138e74529de7c245ad1054e86def2f6fe63f92"
     }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/ntdevlabs/tiny11builder/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"winui-v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v$version/Tiny11Builder-$version-win-arm64.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v$version/Tiny11Builder-$version-win-x64.zip"
+      }
+    }
   }
 }

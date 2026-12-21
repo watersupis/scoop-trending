@@ -2,7 +2,7 @@
   "version": "3.2.0",
   "description": "\ud83d\udcf1 Display and control your Android device graphically with scrcpy.",
   "homepage": "https://github.com/viarotel-org/escrcpy",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/viarotel-org/escrcpy/releases/download/v3.2.0/Escrcpy-3.2.0-win-setup-arm64.exe",

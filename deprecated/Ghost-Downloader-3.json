@@ -2,7 +2,7 @@
   "version": "4.5.10",
   "description": "The only downloader you need. \u4e0b\u8f7d\u5668\u7684\u96c6\u5927\u6210\u8005\u3002",
   "homepage": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-  "license": "unknown",
+  "license": "GPL-3.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.5.10/Ghost-Downloader-v4.5.10-Windows-arm64-Setup.exe",

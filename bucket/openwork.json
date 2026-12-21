@@ -2,7 +2,7 @@
   "version": "0.18.10",
   "description": "The open-source alternative to Claude Cowork (powered by opencode)",
   "homepage": "https://github.com/different-ai/openwork",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/different-ai/openwork/releases/download/v0.18.10/openwork-cloud-win-arm64-0.18.10.exe#/openwork.exe",

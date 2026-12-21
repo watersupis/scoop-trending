@@ -2,7 +2,7 @@
   "version": "2.7.0",
   "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
   "homepage": "https://github.com/openbao/openbao",
-  "license": "unknown",
+  "license": "MPL-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/openbao/openbao/releases/download/v2.7.0/openbao-dist-v2.7.0.tar.xz",

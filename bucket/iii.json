@@ -12,5 +12,20 @@
       "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.17.0/iii-i686-pc-windows-msvc.zip",
       "hash": "sha256:25e9d07bd99d7603d17a3436de007a6ca62fa7bea734bfe351ac148e2d192928"
     }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/iii-hq/iii/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"iii/v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-aarch64-pc-windows-msvc.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-i686-pc-windows-msvc.zip"
+      }
+    }
   }
 }

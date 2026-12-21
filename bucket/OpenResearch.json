@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "description": "Run parallel research agents with any model",
   "homepage": "https://github.com/alphaXiv/OpenResearch",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "32bit": {
       "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.0/openresearch-cli-x86_64-pc-windows-msvc.zip",

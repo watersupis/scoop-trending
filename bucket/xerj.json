@@ -2,7 +2,7 @@
   "version": "1.0.0-rc.95",
   "description": "XERJ is the new way for AI to search data. Its autoindex capability activates agents to know your data without the token waste of grep and sed. One command indexes code, docs, logs and PDFs for search",
   "homepage": "https://github.com/xerj-org/xerj",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/xerj-org/xerj/releases/download/v1.0.0-rc.95/xerj-1.0.0-rc.95-aarch64-pc-windows-msvc.zip",

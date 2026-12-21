@@ -2,7 +2,7 @@
   "version": "0.4.4",
   "description": "local multi-agent harness",
   "homepage": "https://github.com/chaitanyagiri/munder-difflin",
-  "license": "unknown",
+  "license": "MIT",
   "url": "https://github.com/chaitanyagiri/munder-difflin/releases/download/v0.4.4/Munder-Difflin-0.4.4-win-x64-portable.exe#/munder-difflin-portable.exe",
   "hash": "sha256:c778a7a35720aa29d73b77af14c23394a4f204654a3676903c45933e9bb80407",
   "bin": "munder-difflin-portable.exe",

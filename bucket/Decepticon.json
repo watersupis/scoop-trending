@@ -2,7 +2,7 @@
   "version": "2.2.2",
   "description": "Autonomous Hacking Agent for Red Team",
   "homepage": "https://github.com/BitterSecurity/Decepticon",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/BitterSecurity/Decepticon/releases/download/v2.2.2/decepticon-windows-amd64.exe#/Decepticon.exe",

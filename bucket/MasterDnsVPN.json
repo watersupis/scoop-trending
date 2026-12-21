@@ -2,7 +2,7 @@
   "version": "2026.05.10.180256-27c7e11",
   "description": "Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and SlipStream with low-overhead ARQ, resolver load balancing, high packet-loss stability and speed.",
   "homepage": "https://github.com/masterking32/MasterDnsVPN",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v2026.05.10.180256-27c7e11/MasterDnsVPN_Client_Termux_ARM64.tar.gz",

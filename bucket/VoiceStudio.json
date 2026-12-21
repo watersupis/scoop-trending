@@ -2,7 +2,7 @@
   "version": "0.5.1",
   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "homepage": "https://github.com/debpalash/VoiceStudio",
-  "license": "unknown",
+  "license": "AGPL-3.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.5.1/VoiceStudio_aarch64.app.tar.gz",

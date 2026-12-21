@@ -2,7 +2,7 @@
   "version": "1.24.11911.0",
   "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
   "homepage": "https://github.com/microsoft/terminal",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/microsoft/terminal/releases/download/v1.24.11911.0/GroupPolicyTemplates_1.24.11911.0.zip",

@@ -2,7 +2,7 @@
   "version": "0.1.0-beta.1",
   "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
   "homepage": "https://github.com/flectar/mail",
-  "license": "unknown",
+  "license": "AGPL-3.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-arm64-setup.exe",

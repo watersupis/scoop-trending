@@ -2,7 +2,7 @@
   "version": "7.3.46",
   "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
   "homepage": "https://github.com/Kilo-Org/kilocode",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.3.46/kilo-windows-arm64.zip",

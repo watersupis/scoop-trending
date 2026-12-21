@@ -2,7 +2,7 @@
   "version": "0.5.7",
   "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia a",
   "homepage": "https://github.com/Zaneris/passenger",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-arm64-portable.zip",

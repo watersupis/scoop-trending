@@ -2,7 +2,7 @@
   "version": "0.8.4",
   "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools \u2013 AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more \u2013 c",
   "homepage": "https://github.com/PostHog/posthog",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.8.4/posthog-cli-npm-package.tar.gz",
@@ -11,6 +11,21 @@
     "32bit": {
       "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.8.4/posthog-cli-x86_64-pc-windows-msvc.zip",
       "hash": "sha256:5b0a148eb4fa09244dc30cdcfcb081ec6557a0359aaf6f95efe823500cf9f41d"
+    }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/PostHog/posthog/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"posthog-cli/v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v$version/posthog-cli-npm-package.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/PostHog/posthog/releases/download/posthog-cli/v$version/posthog-cli-x86_64-pc-windows-msvc.zip"
+      }
     }
   }
 }

@@ -2,7 +2,7 @@
   "version": "0.42.0",
   "description": "\ud83c\udfa5 Command line media player",
   "homepage": "https://github.com/mpv-player/mpv",
-  "license": "unknown",
+  "license": "GPL-2.0-only",
   "architecture": {
     "arm64": {
       "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/libmpv-v0.42.0-aarch64-w64-mingw32-gpl.zip",

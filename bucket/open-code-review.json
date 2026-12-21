@@ -2,7 +2,7 @@
   "version": "1.7.15",
   "description": "Open-source & free \u2014 Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-",
   "homepage": "https://github.com/alibaba/open-code-review",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/alibaba/open-code-review/releases/download/v1.7.15/opencodereview-windows-amd64.exe#/open-code-review.exe",

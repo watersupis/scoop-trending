@@ -2,7 +2,7 @@
   "version": "0.26.4",
   "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
   "homepage": "https://github.com/infiniflow/ragflow",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/infiniflow/ragflow/releases/download/v0.26.4/ragflow-cli-v0.26.4-windows-amd64.exe#/ragflow.exe",

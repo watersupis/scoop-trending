@@ -225,12 +225,16 @@ def choose_best_asset_for_arch(assets_list):
     return None
 
 
-def generate_manifest(app_name, version, assets_info, description, homepage, tag_name=None):
+def generate_manifest(app_name, version, assets_info, description, homepage, tag_name=None, license_spdx=None):
+    # repo_info["license"]["spdx_id"] from the GitHub API; "NOASSERTION"/missing
+    # means GitHub could not detect a license, keep "unknown" rather than guess.
+    if not license_spdx or license_spdx == "NOASSERTION":
+        license_spdx = "unknown"
     manifest = {
         "version": version,
         "description": description,
         "homepage": homepage,
-        "license": "unknown",
+        "license": license_spdx,
     }
     if not assets_info:
         return None
@@ -278,9 +282,11 @@ def generate_manifest(app_name, version, assets_info, description, homepage, tag
 
 
 def is_existing(repo_full, bucket_subdir):
-    if not bucket_subdir.exists():
-        return None
-    for f in bucket_subdir.glob("*.json"):
+    # Scan deprecated/ too: a retired app must not be re-added (it may also
+    # collide case-insensitively with a live manifest on Windows).
+    dirs = [bucket_subdir, bucket_subdir.parent / "deprecated"]
+    files = [f for d in dirs if d.exists() for f in d.glob("*.json")]
+    for f in files:
         try:
             with open(f, "r", encoding="utf-8") as fh:
                 data = json.load(fh)
@@ -309,7 +315,7 @@ def main():
     trending = fetch_trending_repos(periods)
     print(f"📊 去重后共 {len(trending)} 个热门仓库")
 
-    max_new = int(os.environ.get("MAX_APPS", "3"))
+    max_new = int(os.environ.get("MAX_APPS", "20"))  # keep in sync with README + daily-update.yml
     added = 0
 
     for repo_full in trending:
@@ -386,7 +392,7 @@ def main():
                     continue
 
                 # 修正：去掉多余的 None 参数
-                manifest = generate_manifest(mname, version, assets_info, description, homepage, release.get("tag_name"))
+                manifest = generate_manifest(mname, version, assets_info, description, homepage, release.get("tag_name"), (repo_info.get("license") or {}).get("spdx_id"))
                 if not manifest:
                     continue
 

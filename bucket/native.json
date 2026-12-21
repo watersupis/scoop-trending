@@ -2,7 +2,7 @@
   "version": "0.5.3",
   "description": "Toolkit for building native desktop apps",
   "homepage": "https://github.com/vercel-labs/native",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/vercel-labs/native/releases/download/v0.5.3/native-sdk-win32-arm64.exe#/native.exe",

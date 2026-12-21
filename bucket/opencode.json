@@ -2,7 +2,7 @@
   "version": "1.17.11",
   "description": "The open source coding agent.",
   "homepage": "https://github.com/anomalyco/opencode",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/anomalyco/opencode/releases/download/v1.17.11/opencode-windows-arm64.zip",

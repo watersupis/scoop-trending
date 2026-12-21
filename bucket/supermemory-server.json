@@ -2,8 +2,17 @@
   "version": "server-v0.0.8",
   "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
   "homepage": "https://github.com/supermemoryai/supermemory",
-  "license": "unknown",
+  "license": "MIT",
   "url": "https://github.com/supermemoryai/supermemory/releases/download/server-v0.0.8/supermemory-server-windows-x64.exe#/supermemory-server.exe",
   "hash": "sha256:d8fb2ac0d52eeb230ad15dc8bf70dbc2ae481f0f8cfaeec70d97f7955ce71c47",
-  "bin": "supermemory-server.exe"
+  "bin": "supermemory-server.exe",
+  "checkver": {
+    "github": "https://api.github.com/repos/supermemoryai/supermemory/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+    "regex": "server-v(?<version>[\\d.]+)/supermemory-server-windows-x64\\.exe",
+    "replace": "${version}"
+  },
+  "autoupdate": {
+    "url": "https://github.com/supermemoryai/supermemory/releases/download/server-v$version/supermemory-server-windows-x64.exe#/supermemory-server.exe"
+  }
 }

@@ -2,7 +2,7 @@
   "version": "rust-v0.144.6",
   "description": "Lightweight coding agent that runs in your terminal",
   "homepage": "https://github.com/openai/codex",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "32bit": {
       "url": "https://github.com/openai/codex/releases/download/rust-v0.144.6/codex-code-mode-host-x86_64-pc-windows-msvc.exe#/codex.exe",
@@ -17,6 +17,24 @@
     "64bit": {
       "url": "https://github.com/openai/codex/releases/download/rust-v0.144.6/codex-npm-0.144.6.tgz",
       "hash": "sha256:779eab25aa8473583b3d1d6f9316a0ab8d0643fdfd0bfef80ce76cc8cf85e401"
+    }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/openai/codex/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"rust-v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "32bit": {
+        "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-code-mode-host-x86_64-pc-windows-msvc.exe#/codex.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-aarch64-pc-windows-msvc.exe#/codex.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-npm-$version.tgz"
+      }
     }
   }
 }

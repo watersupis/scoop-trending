@@ -2,7 +2,7 @@
   "version": "0.9.0",
   "description": "A fast, native Microsoft Teams chat client.",
   "homepage": "https://github.com/danieldaeschle/rusty-teams",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.9.0/rusty-teams-0.9.0-windows-amd64.exe#/rusty-teams.exe",

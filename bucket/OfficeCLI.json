@@ -2,7 +2,7 @@
   "version": "1.0.129",
   "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation requir",
   "homepage": "https://github.com/iOfficeAI/OfficeCLI",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.129/officecli-win-arm64.exe#/OfficeCLI.exe",

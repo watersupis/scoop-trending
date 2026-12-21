@@ -12,5 +12,21 @@
       "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.17.0/iii-console-i686-pc-windows-msvc.zip",
       "hash": "sha256:31ece8c340dcc030016c9260eafaf879961f60ff397288a8a77933f2731fe4f5"
     }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/iii-hq/iii/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+    "regex": "iii/v(?<version>[\\d.]+)/iii-console-aarch64-pc-windows-msvc\\.zip",
+    "replace": "${version}"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-console-aarch64-pc-windows-msvc.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-console-i686-pc-windows-msvc.zip"
+      }
+    }
   }
 }

@@ -2,7 +2,7 @@
   "version": "0.6.10",
   "description": "\ud83e\uddf1 easy fast local-first microVM runtime and library",
   "homepage": "https://github.com/superradcompany/microsandbox",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.6.10/msb-metrics-windows-aarch64.exe#/microsandbox.exe",

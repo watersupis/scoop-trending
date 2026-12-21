@@ -2,7 +2,7 @@
   "version": "0.6.1",
   "description": "Turso is an in-process SQL database, compatible with SQLite.",
   "homepage": "https://github.com/tursodatabase/turso",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/tursodatabase/turso/releases/download/v0.6.1/source.tar.gz",

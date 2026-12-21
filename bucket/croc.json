@@ -2,7 +2,7 @@
   "version": "10.5.0",
   "description": "Easily and securely send things from one computer to another :crocodile: :package:",
   "homepage": "https://github.com/schollz/croc",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/schollz/croc/releases/download/v10.5.0/croc_v10.5.0_DragonFlyBSD-64bit.tar.gz",

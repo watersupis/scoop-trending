@@ -2,7 +2,7 @@
   "version": "0.13.9",
   "description": "An extremely fast Python package and project manager, written in Rust.",
   "homepage": "https://github.com/astral-sh/uv",
-  "license": "unknown",
+  "license": "MIT OR Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/astral-sh/uv/releases/download/0.13.9/source.tar.gz",

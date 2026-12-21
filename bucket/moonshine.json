@@ -2,7 +2,7 @@
   "version": "0.0.69",
   "description": "Very low latency speech to text, intent recognition, and text to speech, for building voice agents and interfaces",
   "homepage": "https://github.com/moonshine-ai/moonshine",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/moonshine-ai/moonshine/releases/download/v0.0.69/moonshine-voice-rpi-arm64.tar.gz",

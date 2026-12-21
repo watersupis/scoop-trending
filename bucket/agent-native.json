@@ -2,7 +2,7 @@
   "version": "0.1.264",
   "description": "A framework for building agentic apps",
   "homepage": "https://github.com/BuilderIO/agent-native",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/BuilderIO/agent-native/releases/download/v0.1.264/Agent-Native-arm64.exe#/agent-native.exe",

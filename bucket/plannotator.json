@@ -2,7 +2,7 @@
   "version": "0.28.64",
   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
   "homepage": "https://github.com/backnotprop/plannotator",
-  "license": "unknown",
+  "license": "MIT OR Apache-2.0",
   "architecture": {
     "arm64": {
       "url": "https://github.com/backnotprop/plannotator/releases/download/v0.28.64/plannotator-paste-win32-arm64.exe#/plannotator.exe",

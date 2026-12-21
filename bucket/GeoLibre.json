@@ -2,7 +2,7 @@
   "version": "2.3.0",
   "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
   "homepage": "https://github.com/opengeos/GeoLibre",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/opengeos/GeoLibre/releases/download/v2.3.0/geolibre-desktop_windows_x64.exe#/GeoLibre.exe",

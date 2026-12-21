@@ -2,7 +2,7 @@
   "version": "0.1.11",
   "description": "Self-hosted deployment platform",
   "homepage": "https://github.com/oblien/openship",
-  "license": "unknown",
+  "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/oblien/openship/releases/download/v0.1.11/openship-dashboard-v0.1.11.tar.gz",

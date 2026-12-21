@@ -2,7 +2,7 @@
   "version": "2.4.0",
   "description": "Command-line tool that allows searching and downloading app packages (known as ipa files) for iOS, iPadOS, tvOS, and visionOS from the App Store.",
   "homepage": "https://github.com/majd/ipatool",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/majd/ipatool/releases/download/v2.4.0/ipatool-2.4.0-windows-amd64.tar.gz",

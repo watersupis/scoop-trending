@@ -2,7 +2,7 @@
   "version": "bun-v1.3.14",
   "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
   "homepage": "https://github.com/oven-sh/bun",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "arm64": {
       "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.3.14/bun-windows-aarch64-profile.zip",
@@ -11,6 +11,21 @@
     "64bit": {
       "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.3.14/bun-windows-x64-baseline-profile.zip",
       "hash": "sha256:905896dfff2e4e84f5c340e69974a58857e88fd330f01de673414d2f6cbeb486"
+    }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/oven-sh/bun/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"bun-v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-aarch64-profile.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64-baseline-profile.zip"
+      }
     }
   }
 }

@@ -2,7 +2,7 @@
   "version": "1.30.1",
   "description": "git push no-mistakes",
   "homepage": "https://github.com/kunchenguid/no-mistakes",
-  "license": "unknown",
+  "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v1.30.1/no-mistakes-v1.30.1-windows-amd64.zip",
