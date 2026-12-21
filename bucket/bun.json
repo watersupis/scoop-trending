@@ -1,31 +1,31 @@
 {
-  "version": "bun-v1.3.14",
-  "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
-  "homepage": "https://github.com/oven-sh/bun",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.3.14/bun-windows-aarch64-profile.zip",
-      "hash": "sha256:9a342170a91463688703127a46c617ef2ab3f2a4694f4de8990e3846e463abed"
-    },
-    "64bit": {
-      "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.3.14/bun-windows-x64-baseline-profile.zip",
-      "hash": "sha256:905896dfff2e4e84f5c340e69974a58857e88fd330f01de673414d2f6cbeb486"
-    }
-  },
-  "checkver": {
-    "github": "https://api.github.com/repos/oven-sh/bun/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"bun-v([\\d.]+)\""
-  },
-  "autoupdate": {
+    "version": "1.5.0",
+    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+    "homepage": "https://github.com/oven-sh/bun",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-aarch64-profile.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64-baseline-profile.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64-profile.zip",
+            "hash": "7c6b7e524050e5145e4909e306cf0affdaac7b13003b1943f33891ee6c2bcd34"
+        },
+        "64bit": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-baseline-profile.zip",
+            "hash": "1d7ace5b89b768681bd29f02460a88af484d35ebfefdf16ca0fecafdfa7a99b3"
+        }
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/oven-sh/bun/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"bun-v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-aarch64-profile.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64-baseline-profile.zip"
+            }
+        }
     }
-  }
 }
