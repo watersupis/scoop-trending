@@ -1,10 +1,10 @@
 {
-    "version": "0.3.36",
+    "version": "0.3.37",
     "description": "OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。",
     "homepage": "https://github.com/yynxxxxx/Codex-X",
     "license": "MIT",
-    "url": "https://github.com/yynxxxxx/Codex-X/releases/download/v0.3.36/Codex-X-0.3.36-windows-x64-portable.zip",
-    "hash": "09645380c1b6f318f5550e8e4d7b8b0882b6973244abcd7c4807d0ce9f0240ef",
+    "url": "https://github.com/yynxxxxx/Codex-X/releases/download/v0.3.37/Codex-X-0.3.37-windows-x64-portable.zip",
+    "hash": "2817bbbbc3df522125ab4fc99fe5cb2c918799cdeb5012a2090ee4abf66545bd",
     "checkver": {
         "github": "https://github.com/yynxxxxx/Codex-X"
     },
