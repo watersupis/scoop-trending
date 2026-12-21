@@ -1,14 +1,14 @@
 {
-  "version": "0.65.0",
-  "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-  "homepage": "https://github.com/google-gemini/gemini-cli",
-  "license": "Apache-2.0",
-  "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.65.0/gemini-cli-bundle.zip",
-  "hash": "sha256:bb5e7e879608bd9b3fe261930d3886fa56aacbf471da1655f2978eb35b705a73",
-  "checkver": {
-    "github": "https://github.com/google-gemini/gemini-cli"
-  },
-  "autoupdate": {
-    "url": "https://github.com/google-gemini/gemini-cli/releases/download/v$version/gemini-cli-bundle.zip"
-  }
+    "version": "0.74.1",
+    "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+    "homepage": "https://github.com/google-gemini/gemini-cli",
+    "license": "Apache-2.0",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.74.1/gemini-cli-bundle.zip",
+    "hash": "7d3c358a993cb526c96e18d50cbea5428f192f927dd349d5af9fde592ff3771b",
+    "checkver": {
+        "github": "https://github.com/google-gemini/gemini-cli"
+    },
+    "autoupdate": {
+        "url": "https://github.com/google-gemini/gemini-cli/releases/download/v$version/gemini-cli-bundle.zip"
+    }
 }
