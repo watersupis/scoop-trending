@@ -1,14 +1,14 @@
 {
-  "version": "0.10.1",
-  "description": "Hindsight: Agent Memory That Learns",
-  "homepage": "https://github.com/vectorize-io/hindsight",
-  "license": "MIT",
-  "url": "https://github.com/vectorize-io/hindsight/releases/download/v0.10.1/hindsight_all-0.10.1.tar.gz",
-  "hash": "sha256:59fd1c2873bfb506fc8ee828e124232c7bea712b8bf8decb8c8e40378f17dd47",
-  "checkver": {
-    "github": "https://github.com/vectorize-io/hindsight"
-  },
-  "autoupdate": {
-    "url": "https://github.com/vectorize-io/hindsight/releases/download/v$version/hindsight_all-$version.tar.gz"
-  }
+    "version": "1.3.3",
+    "description": "Hindsight: Agent Memory That Learns",
+    "homepage": "https://github.com/vectorize-io/hindsight",
+    "license": "MIT",
+    "url": "https://github.com/vectorize-io/hindsight/releases/download/v1.3.3/hindsight_all-1.3.3.tar.gz",
+    "hash": "3db5503333e6f41bcdaa670ecccb9bf7af211a5056cc32a99064516f4234eff9",
+    "checkver": {
+        "github": "https://github.com/vectorize-io/hindsight"
+    },
+    "autoupdate": {
+        "url": "https://github.com/vectorize-io/hindsight/releases/download/v$version/hindsight_all-$version.tar.gz"
+    }
 }
