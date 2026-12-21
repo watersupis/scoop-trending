@@ -1,29 +1,29 @@
 {
-  "version": "7.3.46",
-  "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
-  "homepage": "https://github.com/Kilo-Org/kilocode",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.3.46/kilo-windows-arm64.zip",
-      "hash": "sha256:9a333f60b9a72ec9c712775de59832c6cdb230e3621291173122d9a93b07251c"
-    },
-    "64bit": {
-      "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.3.46/kilo-windows-x64-baseline.zip",
-      "hash": "sha256:9060fad816f4edc0de7933a2185d31d30717c5b63f2ccd37a8093d67def1b558"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/Kilo-Org/kilocode"
-  },
-  "autoupdate": {
+    "version": "7.10.0",
+    "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
+    "homepage": "https://github.com/Kilo-Org/kilocode",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/Kilo-Org/kilocode/releases/download/v$version/kilo-windows-arm64.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/Kilo-Org/kilocode/releases/download/v$version/kilo-windows-x64-baseline.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.10.0/kilo-windows-arm64.zip",
+            "hash": "1349978f33f1e4d750de881f655e40b3e8a6771aaeec9c1f0f6a67b2bdff3eb3"
+        },
+        "64bit": {
+            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.10.0/kilo-windows-x64-baseline.zip",
+            "hash": "bfd7cd3ad3750ab21a418804ed8fcd13de7a87742f3168e6d31daf35acae3a46"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Kilo-Org/kilocode"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/Kilo-Org/kilocode/releases/download/v$version/kilo-windows-arm64.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/Kilo-Org/kilocode/releases/download/v$version/kilo-windows-x64-baseline.zip"
+            }
+        }
     }
-  }
 }
