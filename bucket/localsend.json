@@ -1,12 +1,12 @@
 {
-    "version": "1.18.2",
+    "version": "1.19.1",
     "description": "An open-source cross-platform alternative to AirDrop",
     "homepage": "https://github.com/localsend/localsend",
     "license": "Apache-2.0",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/localsend/localsend/releases/download/v1.18.2/LocalSend-CLI-1.18.2-windows-arm-64.exe#/localsend.exe",
-            "hash": "sha256:0ff4c4c90ea68f0cc586b5a08c900f89bf71c02a454c78cd035bc3c4fc879bf7",
+            "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-arm-64.exe#/localsend.exe",
+            "hash": "0ef78ddae4d5e10f135a04110791c1dca9ed600f1f09b91f800f05ca13bf7ca3",
             "bin": "localsend.exe"
         }
     },
