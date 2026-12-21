@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "AgentsView_0.32.1_x64-setup.exe"
+  "bin": "AgentsView_0.32.1_x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/kenn-io/agentsview"
+  },
+  "autoupdate": {
+    "url": "https://github.com/kenn-io/agentsview/releases/download/v$version/AgentsView_$version_x64-setup.exe"
+  }
 }

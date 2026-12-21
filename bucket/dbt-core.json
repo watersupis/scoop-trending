@@ -6,5 +6,11 @@
   "url": "https://github.com/dbt-labs/dbt-core/releases/download/v1.11.11/dbt_core-1.11.11.tar.gz",
   "hash": "sha256:e53cfccc8c9c13a082e518bf80cf3bb33c2f1fdc3cab48ec822ef93737eccb81",
   "bin": "dbt_core-1.11.11.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/dbt-labs/dbt-core"
+  },
+  "autoupdate": {
+    "url": "https://github.com/dbt-labs/dbt-core/releases/download/v$version/dbt_core-$version.tar.gz"
+  }
 }

@@ -24,5 +24,18 @@
       },
       "bin": "opencodereview-windows-arm64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/alibaba/open-code-review"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/alibaba/open-code-review/releases/download/v$version/opencodereview-windows-amd64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/alibaba/open-code-review/releases/download/v$version/opencodereview-windows-arm64.exe"
+      }
+    }
   }
 }

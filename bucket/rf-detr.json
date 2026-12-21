@@ -6,5 +6,11 @@
   "url": "https://github.com/roboflow/rf-detr/releases/download/1.10.1/rfdetr-1.10.1.tar.gz",
   "hash": "sha256:90632c4c528c254216c8cd2f8141bd93f88c6c4948adaaa621e464cfcf805c3a",
   "bin": "rfdetr-1.10.1.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/roboflow/rf-detr"
+  },
+  "autoupdate": {
+    "url": "https://github.com/roboflow/rf-detr/releases/download/$version/rfdetr-$version.tar.gz"
+  }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Orkas.Setup.1.9.5.exe"
+  "bin": "Orkas.Setup.1.9.5.exe",
+  "checkver": {
+    "github": "https://github.com/Orkas-AI/Orkas"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Orkas-AI/Orkas/releases/download/v$version/Orkas.Setup.1.9.5.exe"
+  }
 }

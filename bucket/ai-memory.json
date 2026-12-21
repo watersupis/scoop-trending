@@ -16,5 +16,18 @@
       "bin": "ai-memory-windows-x86_64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/akitaonrails/ai-memory"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/akitaonrails/ai-memory/releases/download/v$version/ai-memory-hooks.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/akitaonrails/ai-memory/releases/download/v$version/ai-memory-windows-x86_64.zip"
+      }
+    }
   }
 }

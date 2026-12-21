@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "simplex-desktop-windows-x86_64.exe"
+  "bin": "simplex-desktop-windows-x86_64.exe",
+  "checkver": {
+    "github": "https://github.com/simplex-chat/simplex-chat"
+  },
+  "autoupdate": {
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v$version/simplex-desktop-windows-x86_64.msi"
+  }
 }

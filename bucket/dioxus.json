@@ -16,5 +16,18 @@
       "bin": "dx-x86_64-pc-windows-msvc.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/DioxusLabs/dioxus"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/DioxusLabs/dioxus/releases/download/v$version/dx-aarch64-pc-windows-msvc.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/DioxusLabs/dioxus/releases/download/v$version/dx-x86_64-pc-windows-msvc.zip"
+      }
+    }
   }
 }

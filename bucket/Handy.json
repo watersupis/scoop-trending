@@ -24,5 +24,18 @@
       },
       "bin": "Handy_0.9.8_x64-setup.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/cjpais/Handy"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/cjpais/Handy/releases/download/v$version/Handy_$version_arm64-setup.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/cjpais/Handy/releases/download/v$version/Handy_$version_x64-setup.exe"
+      }
+    }
   }
 }

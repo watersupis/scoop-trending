@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "code-graph-rag-windows-amd64.exe"
+  "bin": "code-graph-rag-windows-amd64.exe",
+  "checkver": {
+    "github": "https://github.com/vitali87/code-graph-rag"
+  },
+  "autoupdate": {
+    "url": "https://github.com/vitali87/code-graph-rag/releases/download/v$version/code-graph-rag-windows-amd64.exe"
+  }
 }

@@ -16,5 +16,18 @@
       "bin": "Goose.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/aaif-goose/goose"
+  },
+  "autoupdate": {
+    "architecture": {
+      "32bit": {
+        "url": "https://github.com/aaif-goose/goose/releases/download/v$version/Goose-win32-x64-cuda.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/aaif-goose/goose/releases/download/v$version/Goose.zip"
+      }
+    }
   }
 }

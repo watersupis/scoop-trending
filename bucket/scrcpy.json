@@ -22,5 +22,21 @@
       "bin": "scrcpy-winarm64-v5.1.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/Genymobile/scrcpy"
+  },
+  "autoupdate": {
+    "architecture": {
+      "32bit": {
+        "url": "https://github.com/Genymobile/scrcpy/releases/download/v$version/scrcpy-win32-v$version.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/Genymobile/scrcpy/releases/download/v$version/scrcpy-win64-v$version.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/Genymobile/scrcpy/releases/download/v$version/scrcpy-winarm64-v$version.zip"
+      }
+    }
   }
 }

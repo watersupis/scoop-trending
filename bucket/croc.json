@@ -22,5 +22,21 @@
       "bin": "croc_v10.5.0_NetBSD-ARM64.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/schollz/croc"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_DragonFlyBSD-64bit.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_NetBSD-32bit.tar.gz"
+      },
+      "arm64": {
+        "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_NetBSD-ARM64.tar.gz"
+      }
+    }
   }
 }

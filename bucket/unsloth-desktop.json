@@ -20,5 +20,18 @@
       },
       "bin": "Unsloth-Desktop-0_1_701_beta-Windows.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/unslothai/unsloth"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/unslothai/unsloth/releases/download/v$version/Unsloth-Desktop-0_1_701_beta-ARM64.app.tar.gz"
+      },
+      "64bit": {
+        "url": "https://github.com/unslothai/unsloth/releases/download/v$version/Unsloth-Desktop-0_1_701_beta-Windows.exe"
+      }
+    }
   }
 }

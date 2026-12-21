@@ -34,5 +34,21 @@
       },
       "bin": "universal-bypass-tool-windows-arm64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/p1neappleXpress/OpenFlux"
+  },
+  "autoupdate": {
+    "architecture": {
+      "32bit": {
+        "url": "https://github.com/p1neappleXpress/OpenFlux/releases/download/$version/universal-bypass-tool-windows-386.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/p1neappleXpress/OpenFlux/releases/download/$version/universal-bypass-tool-windows-amd64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/p1neappleXpress/OpenFlux/releases/download/$version/universal-bypass-tool-windows-arm64.exe"
+      }
+    }
   }
 }

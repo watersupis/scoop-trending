@@ -6,5 +6,11 @@
   "url": "https://github.com/tt-a1i/archify/releases/download/v2.10.0/archify.zip",
   "hash": "sha256:40ba10f476067a7f0494a8cb3a254eda28c0d9bc962d8e06119850f98f72d348",
   "bin": "archify.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/tt-a1i/archify"
+  },
+  "autoupdate": {
+    "url": "https://github.com/tt-a1i/archify/releases/download/v$version/archify.zip"
+  }
 }

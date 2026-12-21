@@ -22,5 +22,21 @@
       "bin": "deno_src.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/denoland/deno"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/denoland/deno/releases/download/v$version/deno-aarch64-pc-windows-msvc.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/denoland/deno/releases/download/v$version/deno-x86_64-pc-windows-msvc.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/denoland/deno/releases/download/v$version/deno_src.tar.gz"
+      }
+    }
   }
 }

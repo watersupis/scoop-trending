@@ -20,5 +20,18 @@
       },
       "bin": "OpenBot-0.51.1-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/nightly-labs/openbot"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/nightly-labs/openbot/releases/download/v$version/OpenBot-$version-arm64.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/nightly-labs/openbot/releases/download/v$version/OpenBot-$version-x64.exe"
+      }
+    }
   }
 }

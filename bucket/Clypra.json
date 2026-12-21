@@ -20,5 +20,18 @@
       "bin": "Clypra_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/AIEraDev/Clypra"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/AIEraDev/Clypra/releases/download/v$version/Clypra_$version_x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/AIEraDev/Clypra/releases/download/v$version/Clypra_aarch64.app.tar.gz"
+      }
+    }
   }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "raddbg.exe"
+  "bin": "raddbg.exe",
+  "checkver": {
+    "github": "https://github.com/EpicGames/raddebugger"
+  },
+  "autoupdate": {
+    "url": "https://github.com/EpicGames/raddebugger/releases/download/v$version/raddbg.exe"
+  }
 }

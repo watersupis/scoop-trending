@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Motrix-1.8.19-ia32.exe"
+  "bin": "Motrix-1.8.19-ia32.exe",
+  "checkver": {
+    "github": "https://github.com/agalwood/Motrix"
+  },
+  "autoupdate": {
+    "url": "https://github.com/agalwood/Motrix/releases/download/v$version/Motrix-$version-ia32.appx"
+  }
 }

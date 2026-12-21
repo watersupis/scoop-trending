@@ -16,5 +16,18 @@
       "bin": "DBX_0.5.43_x64-portable.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/t8y2/dbx"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_arm64-portable.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_x64-portable.zip"
+      }
+    }
   }
 }

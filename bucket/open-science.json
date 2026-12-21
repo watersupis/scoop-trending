@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "aipoch-open-science-0.26.0-win-x64-setup.exe"
+  "bin": "aipoch-open-science-0.26.0-win-x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/aipoch/open-science"
+  },
+  "autoupdate": {
+    "url": "https://github.com/aipoch/open-science/releases/download/v$version/aipoch-open-science-$version-win-x64-setup.exe"
+  }
 }

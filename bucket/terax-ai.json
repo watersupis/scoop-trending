@@ -20,5 +20,18 @@
       "bin": "Terax_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/crynta/terax-ai"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/crynta/terax-ai/releases/download/v$version/Terax_$version_x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/crynta/terax-ai/releases/download/v$version/Terax_aarch64.app.tar.gz"
+      }
+    }
   }
 }

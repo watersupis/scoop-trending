@@ -22,5 +22,21 @@
       "bin": "source.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/astral-sh/ruff"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/astral-sh/ruff/releases/download/$version/ruff-aarch64-pc-windows-msvc.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/astral-sh/ruff/releases/download/$version/ruff-i686-pc-windows-msvc.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/astral-sh/ruff/releases/download/$version/source.tar.gz"
+      }
+    }
   }
 }

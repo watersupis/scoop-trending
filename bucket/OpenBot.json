@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "OpenBot-windows-x64-setup.exe"
+  "bin": "OpenBot-windows-x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/CopilotKit/OpenBot"
+  },
+  "autoupdate": {
+    "url": "https://github.com/CopilotKit/OpenBot/releases/download/v$version/OpenBot-windows-x64-setup.exe"
+  }
 }

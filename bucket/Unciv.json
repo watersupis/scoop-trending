@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Unciv.exe"
+  "bin": "Unciv.exe",
+  "checkver": {
+    "github": "https://github.com/yairm210/Unciv"
+  },
+  "autoupdate": {
+    "url": "https://github.com/yairm210/Unciv/releases/download/$version/Unciv.msi"
+  }
 }

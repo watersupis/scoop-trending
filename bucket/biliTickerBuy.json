@@ -6,5 +6,11 @@
   "url": "https://github.com/mikumifa/biliTickerBuy/releases/download/v2.15.13/biliTickerBuy_windows_amd64_v2.15.13.zip",
   "hash": "sha256:2a298dcad6dbc73c544dd66103f25c21a2073df825ca63025f6efbe3de23926a",
   "bin": "biliTickerBuy_windows_amd64_v2.15.13.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/mikumifa/biliTickerBuy"
+  },
+  "autoupdate": {
+    "url": "https://github.com/mikumifa/biliTickerBuy/releases/download/v$version/biliTickerBuy_windows_amd64_v$version.zip"
+  }
 }

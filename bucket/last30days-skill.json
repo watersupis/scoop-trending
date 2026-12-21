@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "last30days-core-windows-amd64.exe"
+  "bin": "last30days-core-windows-amd64.exe",
+  "checkver": {
+    "github": "https://github.com/mvanhorn/last30days-skill"
+  },
+  "autoupdate": {
+    "url": "https://github.com/mvanhorn/last30days-skill/releases/download/v$version/last30days-core-windows-amd64.exe"
+  }
 }

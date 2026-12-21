@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "OpenHuman_0.57.18_x64-setup.exe"
+  "bin": "OpenHuman_0.57.18_x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/tinyhumansai/openhuman"
+  },
+  "autoupdate": {
+    "url": "https://github.com/tinyhumansai/openhuman/releases/download/v$version/OpenHuman_$version_x64-setup.exe"
+  }
 }

@@ -20,5 +20,18 @@
       "bin": "World.Monitor_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/koala73/worldmonitor"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/koala73/worldmonitor/releases/download/v$version/World.Monitor_$version_x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/koala73/worldmonitor/releases/download/v$version/World.Monitor_aarch64.app.tar.gz"
+      }
+    }
   }
 }

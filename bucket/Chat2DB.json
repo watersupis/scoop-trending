@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Chat2DB-Community-5.3.0.exe"
+  "bin": "Chat2DB-Community-5.3.0.exe",
+  "checkver": {
+    "github": "https://github.com/OtterMind/Chat2DB"
+  },
+  "autoupdate": {
+    "url": "https://github.com/OtterMind/Chat2DB/releases/download/v$version/Chat2DB-Community-$version.msi"
+  }
 }

@@ -6,5 +6,11 @@
   "url": "https://github.com/hugohe3/ppt-master/releases/download/v2.11.0/ppt-master-skill-v2.11.0.zip",
   "hash": "sha256:e1bb002c7730715ed3177807cd6a390076efd93e85596dd9f35e15c8c88e969d",
   "bin": "ppt-master-skill-v2.11.0.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/hugohe3/ppt-master"
+  },
+  "autoupdate": {
+    "url": "https://github.com/hugohe3/ppt-master/releases/download/v$version/ppt-master-skill-v$version.zip"
+  }
 }

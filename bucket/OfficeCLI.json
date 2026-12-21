@@ -24,5 +24,18 @@
       },
       "bin": "officecli-win-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/iOfficeAI/OfficeCLI"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v$version/officecli-win-arm64.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v$version/officecli-win-x64.exe"
+      }
+    }
   }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "thinkrail-windows-x64.exe"
+  "bin": "thinkrail-windows-x64.exe",
+  "checkver": {
+    "github": "https://github.com/JetBrains/thinkrail"
+  },
+  "autoupdate": {
+    "url": "https://github.com/JetBrains/thinkrail/releases/download/v$version/thinkrail-windows-x64.exe"
+  }
 }

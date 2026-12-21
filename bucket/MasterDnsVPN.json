@@ -22,5 +22,21 @@
       "bin": "MasterDnsVPN_Client_Windows_X86.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/masterking32/MasterDnsVPN"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v$version/MasterDnsVPN_Client_Termux_ARM64.tar.gz"
+      },
+      "64bit": {
+        "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v$version/MasterDnsVPN_Client_Windows_AMD64.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/masterking32/MasterDnsVPN/releases/download/v$version/MasterDnsVPN_Client_Windows_X86.zip"
+      }
+    }
   }
 }

@@ -16,5 +16,18 @@
       "bin": "opencode-windows-x64-baseline.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/anomalyco/opencode"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-arm64.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-x64-baseline.zip"
+      }
+    }
   }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "gauzy-server-x64-111.0.11.exe"
+  "bin": "gauzy-server-x64-111.0.11.exe",
+  "checkver": {
+    "github": "https://github.com/ever-co/ever-gauzy"
+  },
+  "autoupdate": {
+    "url": "https://github.com/ever-co/ever-gauzy/releases/download/v$version/gauzy-server-x64-$version.exe"
+  }
 }

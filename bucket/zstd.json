@@ -16,5 +16,18 @@
       "bin": "zstd-v1.5.7-win32.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/facebook/zstd"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/facebook/zstd/releases/download/v$version/zstd-$version.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/facebook/zstd/releases/download/v$version/zstd-v$version-win32.zip"
+      }
+    }
   }
 }

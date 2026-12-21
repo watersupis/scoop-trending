@@ -20,5 +20,18 @@
       "bin": "GeoLibre.Desktop_2.3.0_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/opengeos/GeoLibre"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/geolibre-desktop_windows_x64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/GeoLibre.Desktop_$version_aarch64.app.tar.gz"
+      }
+    }
   }
 }

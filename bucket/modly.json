@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Modly-Setup-0.4.1.exe"
+  "bin": "Modly-Setup-0.4.1.exe",
+  "checkver": {
+    "github": "https://github.com/lightningpixel/modly"
+  },
+  "autoupdate": {
+    "url": "https://github.com/lightningpixel/modly/releases/download/v$version/Modly-Setup-$version.exe"
+  }
 }

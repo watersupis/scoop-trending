@@ -24,5 +24,18 @@
       },
       "bin": "ccx-windows-arm64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/BenedictKing/ccx"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/BenedictKing/ccx/releases/download/v$version/ccx-windows-amd64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/BenedictKing/ccx/releases/download/v$version/ccx-windows-arm64.exe"
+      }
+    }
   }
 }

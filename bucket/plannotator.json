@@ -24,5 +24,18 @@
       },
       "bin": "plannotator-paste-win32-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/backnotprop/plannotator"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-paste-win32-arm64.exe"
+      },
+      "32bit": {
+        "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-paste-win32-x64.exe"
+      }
+    }
   }
 }

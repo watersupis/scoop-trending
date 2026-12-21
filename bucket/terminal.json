@@ -22,5 +22,21 @@
       "bin": "Microsoft.WindowsTerminal_1.24.11911.0_x86.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/microsoft/terminal"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/microsoft/terminal/releases/download/v$version/GroupPolicyTemplates_$version.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/microsoft/terminal/releases/download/v$version/Microsoft.WindowsTerminal_$version_arm64.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/microsoft/terminal/releases/download/v$version/Microsoft.WindowsTerminal_$version_x86.zip"
+      }
+    }
   }
 }

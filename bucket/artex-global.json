@@ -6,5 +6,11 @@
   "url": "https://github.com/jiwoochris/artex-global/releases/download/v0.3.15-global.1/artex-0.3.15-global.1-windows-amd64.zip",
   "hash": "sha256:fe5673a600b063d0024221b21fe2c1ca0b332b030becc4785ed635272bfdbde3",
   "bin": "artex-0.3.15-global.1-windows-amd64.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/jiwoochris/artex-global"
+  },
+  "autoupdate": {
+    "url": "https://github.com/jiwoochris/artex-global/releases/download/v$version/artex-$version-windows-amd64.zip"
+  }
 }

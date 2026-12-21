@@ -16,5 +16,18 @@
       "bin": "pi-windows-x64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/earendil-works/pi"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/earendil-works/pi/releases/download/v$version/pi-windows-arm64.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/earendil-works/pi/releases/download/v$version/pi-windows-x64.zip"
+      }
+    }
   }
 }

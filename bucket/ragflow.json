@@ -24,5 +24,18 @@
       },
       "bin": "ragflow-cli-v0.26.4-windows-arm64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/infiniflow/ragflow"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v$version/ragflow-cli-v$version-windows-amd64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v$version/ragflow-cli-v$version-windows-arm64.exe"
+      }
+    }
   }
 }

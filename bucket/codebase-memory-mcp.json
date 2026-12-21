@@ -6,5 +6,11 @@
   "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.8.1/codebase-memory-mcp-ui-windows-amd64.zip",
   "hash": "sha256:3219a73ef6e7907efcfa070cef88e39d2a020b6ebd98fc6a8963f704ac7a72c7",
   "bin": "codebase-memory-mcp-ui-windows-amd64.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/DeusData/codebase-memory-mcp"
+  },
+  "autoupdate": {
+    "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v$version/codebase-memory-mcp-ui-windows-amd64.zip"
+  }
 }

@@ -20,5 +20,18 @@
       },
       "bin": "OpenMausBot-0.1.134-setup.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/milind-soni/OpenMausBot"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v$version/OpenMausBot-$version-arm64.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v$version/OpenMausBot-$version-setup.exe"
+      }
+    }
   }
 }

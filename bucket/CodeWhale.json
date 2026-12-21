@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "codewhale-tui-windows-x64.exe"
+  "bin": "codewhale-tui-windows-x64.exe",
+  "checkver": {
+    "github": "https://github.com/Hmbown/CodeWhale"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Hmbown/CodeWhale/releases/download/v$version/codewhale-tui-windows-x64.exe"
+  }
 }

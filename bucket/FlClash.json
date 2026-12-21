@@ -24,5 +24,18 @@
       },
       "bin": "FlClash-0.8.94-windows-arm64-setup.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/chen08209/FlClash"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/chen08209/FlClash/releases/download/v$version/FlClash-$version-windows-amd64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/chen08209/FlClash/releases/download/v$version/FlClash-$version-windows-arm64-setup.exe"
+      }
+    }
   }
 }

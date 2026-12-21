@@ -16,5 +16,18 @@
       "bin": "witr-windows-arm64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/pranshuparmar/witr"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/pranshuparmar/witr/releases/download/v$version/witr-windows-amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/pranshuparmar/witr/releases/download/v$version/witr-windows-arm64.zip"
+      }
+    }
   }
 }

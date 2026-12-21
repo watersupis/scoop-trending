@@ -24,5 +24,18 @@
       },
       "bin": "magpie-cli-windows-arm64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/yetone/magpie"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/yetone/magpie/releases/download/v$version/magpie-cli-windows-amd64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/yetone/magpie/releases/download/v$version/magpie-cli-windows-arm64.exe"
+      }
+    }
   }
 }

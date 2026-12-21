@@ -20,5 +20,18 @@
       "bin": "Voicebox_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/jamiepine/voicebox"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/jamiepine/voicebox/releases/download/v$version/Voicebox_$version_x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/jamiepine/voicebox/releases/download/v$version/Voicebox_aarch64.app.tar.gz"
+      }
+    }
   }
 }

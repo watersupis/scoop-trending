@@ -6,5 +6,11 @@
   "url": "https://github.com/goharbor/harbor/releases/download/v2.15.5/harbor-offline-installer-v2.15.5.tgz",
   "hash": "sha256:18f9d4c47ad603743591e814b6c32136532ba7670132a94f4d9661f0fe46882c",
   "bin": "harbor-offline-installer-v2.15.5.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/goharbor/harbor"
+  },
+  "autoupdate": {
+    "url": "https://github.com/goharbor/harbor/releases/download/v$version/harbor-offline-installer-v$version.tgz"
+  }
 }

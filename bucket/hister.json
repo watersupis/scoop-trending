@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "hister_0.18.0_windows_amd64.exe"
+  "bin": "hister_0.18.0_windows_amd64.exe",
+  "checkver": {
+    "github": "https://github.com/asciimoo/hister"
+  },
+  "autoupdate": {
+    "url": "https://github.com/asciimoo/hister/releases/download/v$version/hister_$version_windows_amd64.exe"
+  }
 }

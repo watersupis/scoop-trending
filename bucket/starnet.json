@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "StarNet_0.12.4_x64-setup.exe"
+  "bin": "StarNet_0.12.4_x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/androoAGI/starnet"
+  },
+  "autoupdate": {
+    "url": "https://github.com/androoAGI/starnet/releases/download/v$version/StarNet_$version_x64-setup.exe"
+  }
 }

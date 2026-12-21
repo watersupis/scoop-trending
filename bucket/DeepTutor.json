@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Open-DeepTutor-Windows-v1.7.1-Setup.exe"
+  "bin": "Open-DeepTutor-Windows-v1.7.1-Setup.exe",
+  "checkver": {
+    "github": "https://github.com/HKUDS/DeepTutor"
+  },
+  "autoupdate": {
+    "url": "https://github.com/HKUDS/DeepTutor/releases/download/v$version/Open-DeepTutor-Windows-v$version-Setup.exe"
+  }
 }

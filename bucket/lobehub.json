@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "LobeHub-2.2.10-setup.exe"
+  "bin": "LobeHub-2.2.10-setup.exe",
+  "checkver": {
+    "github": "https://github.com/lobehub/lobehub"
+  },
+  "autoupdate": {
+    "url": "https://github.com/lobehub/lobehub/releases/download/v$version/LobeHub-$version-setup.exe"
+  }
 }

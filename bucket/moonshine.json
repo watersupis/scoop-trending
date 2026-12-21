@@ -22,5 +22,21 @@
       "bin": "python-ollama-voice.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/moonshine-ai/moonshine"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/moonshine-ai/moonshine/releases/download/v$version/moonshine-voice-rpi-arm64.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/moonshine-ai/moonshine/releases/download/v$version/moonshine-voice-windows-x86_64.tar.gz"
+      },
+      "64bit": {
+        "url": "https://github.com/moonshine-ai/moonshine/releases/download/v$version/python-ollama-voice.tar.gz"
+      }
+    }
   }
 }

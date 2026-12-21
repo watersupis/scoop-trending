@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "iloader-windows-x64.exe"
+  "bin": "iloader-windows-x64.exe",
+  "checkver": {
+    "github": "https://github.com/nab138/iloader"
+  },
+  "autoupdate": {
+    "url": "https://github.com/nab138/iloader/releases/download/v$version/iloader-windows-x64.exe"
+  }
 }

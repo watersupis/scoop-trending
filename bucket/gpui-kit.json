@@ -6,5 +6,11 @@
   "url": "https://github.com/longbridge/gpui-kit/releases/download/v0.7.3/gpui-shell-x86_64-pc-windows-msvc.zip",
   "hash": "sha256:ab62abc20ee325409023f5335148795b6d8fb1d11a7fa546677cf3cd6aed3ce4",
   "bin": "gpui-shell-x86_64-pc-windows-msvc.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/longbridge/gpui-kit"
+  },
+  "autoupdate": {
+    "url": "https://github.com/longbridge/gpui-kit/releases/download/v$version/gpui-shell-x86_64-pc-windows-msvc.zip"
+  }
 }

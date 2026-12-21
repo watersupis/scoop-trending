@@ -24,5 +24,18 @@
       },
       "bin": "Argus_0.9.1_x64-setup.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/Ray-lea/Argus"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_arm64-setup.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64-setup.exe"
+      }
+    }
   }
 }

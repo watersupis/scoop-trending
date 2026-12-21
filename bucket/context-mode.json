@@ -6,5 +6,11 @@
   "url": "https://github.com/mksglu/context-mode/releases/download/v2.2.12/context-mode.tar.gz",
   "hash": "sha256:7f3bf7064f717333ebda319ed21c43dd92afdd4dd76a1777594f76858d6e84d4",
   "bin": "context-mode.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/mksglu/context-mode"
+  },
+  "autoupdate": {
+    "url": "https://github.com/mksglu/context-mode/releases/download/v$version/context-mode.tar.gz"
+  }
 }

@@ -16,5 +16,18 @@
       "bin": "openbao_2.7.0_netbsd_arm64.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/openbao/openbao"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/openbao/openbao/releases/download/v$version/openbao-dist-v$version.tar.xz"
+      },
+      "arm64": {
+        "url": "https://github.com/openbao/openbao/releases/download/v$version/openbao_$version_netbsd_arm64.tar.gz"
+      }
+    }
   }
 }

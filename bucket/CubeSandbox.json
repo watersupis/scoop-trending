@@ -6,5 +6,11 @@
   "url": "https://github.com/TencentCloud/CubeSandbox/releases/download/v0.4.0/cube-sandbox-one-click-v0.4.0.tar.gz",
   "hash": "sha256:51b92c34bca49756e0fe3cf4fdb312c06cc0e91202b1d0fdd0f8307f7abb3fe8",
   "bin": "cube-sandbox-one-click-v0.4.0.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/TencentCloud/CubeSandbox"
+  },
+  "autoupdate": {
+    "url": "https://github.com/TencentCloud/CubeSandbox/releases/download/v$version/cube-sandbox-one-click-v$version.tar.gz"
+  }
 }

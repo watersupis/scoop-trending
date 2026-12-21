@@ -16,5 +16,18 @@
       "bin": "sketch_0.11.0_Windows_x86_64.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/Gaurav-Gosain/tuios"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v$version/sketch_$version_Windows_arm64.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v$version/sketch_$version_Windows_x86_64.tar.gz"
+      }
+    }
   }
 }

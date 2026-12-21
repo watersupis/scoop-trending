@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Folia-Setup-0.5.21.exe"
+  "bin": "Folia-Setup-0.5.21.exe",
+  "checkver": {
+    "github": "https://github.com/chthollyphile/folia-major"
+  },
+  "autoupdate": {
+    "url": "https://github.com/chthollyphile/folia-major/releases/download/v$version/Folia-Setup-$version.exe"
+  }
 }

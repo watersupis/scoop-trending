@@ -16,5 +16,18 @@
       "bin": "TranscribeCpp.xcframework.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/handy-computer/transcribe.cpp"
+  },
+  "autoupdate": {
+    "architecture": {
+      "32bit": {
+        "url": "https://github.com/handy-computer/transcribe.cpp/releases/download/v$version/transcribe-native-$version-windows-x86_64-cpu-vulkan.tar.gz"
+      },
+      "64bit": {
+        "url": "https://github.com/handy-computer/transcribe.cpp/releases/download/v$version/TranscribeCpp.xcframework.zip"
+      }
+    }
   }
 }

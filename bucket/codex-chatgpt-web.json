@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "codex-web-gpt-6.1.2-win-x64.exe"
+  "bin": "codex-web-gpt-6.1.2-win-x64.exe",
+  "checkver": {
+    "github": "https://github.com/miuuyy/codex-chatgpt-web"
+  },
+  "autoupdate": {
+    "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v$version/codex-web-gpt-$version-win-x64.exe"
+  }
 }

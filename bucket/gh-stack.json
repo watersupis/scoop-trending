@@ -34,5 +34,21 @@
       },
       "bin": "windows-arm64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/github/gh-stack"
+  },
+  "autoupdate": {
+    "architecture": {
+      "32bit": {
+        "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-386.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-amd64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-arm64.exe"
+      }
+    }
   }
 }

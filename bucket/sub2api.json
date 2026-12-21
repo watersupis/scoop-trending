@@ -6,5 +6,11 @@
   "url": "https://github.com/Wei-Shaw/sub2api/releases/download/v0.1.179/sub2api_0.1.179_windows_amd64.zip",
   "hash": "sha256:2df1271b8f90fd106f80363cfc753c9a32ee68eaa6170a2282bd48701c0f5f36",
   "bin": "sub2api_0.1.179_windows_amd64.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/Wei-Shaw/sub2api"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Wei-Shaw/sub2api/releases/download/v$version/sub2api_$version_windows_amd64.zip"
+  }
 }

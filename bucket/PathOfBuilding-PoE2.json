@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "PathOfBuildingCommunity-PoE2-Setup.exe"
+  "bin": "PathOfBuildingCommunity-PoE2-Setup.exe",
+  "checkver": {
+    "github": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  },
+  "autoupdate": {
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v$version/PathOfBuildingCommunity-PoE2-Setup.exe"
+  }
 }

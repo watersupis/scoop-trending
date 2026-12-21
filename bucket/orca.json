@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "orca-windows-setup.exe"
+  "bin": "orca-windows-setup.exe",
+  "checkver": {
+    "github": "https://github.com/stablyai/orca"
+  },
+  "autoupdate": {
+    "url": "https://github.com/stablyai/orca/releases/download/v$version/orca-windows-setup.exe"
+  }
 }

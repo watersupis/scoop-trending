@@ -20,5 +20,18 @@
       },
       "bin": "AutoClip.Desktop_1.3.1_x64-setup.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/zhouxiaoka/autoclip"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v$version/AutoClip.Desktop_$version_aarch64.app.tar.gz"
+      },
+      "64bit": {
+        "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v$version/AutoClip.Desktop_$version_x64-setup.exe"
+      }
+    }
   }
 }

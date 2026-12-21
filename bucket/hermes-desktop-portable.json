@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "hermes-desktop-0.5.5-portable.exe"
+  "bin": "hermes-desktop-0.5.5-portable.exe",
+  "checkver": {
+    "github": "https://github.com/fathah/hermes-desktop"
+  },
+  "autoupdate": {
+    "url": "https://github.com/fathah/hermes-desktop/releases/download/v$version/hermes-desktop-$version-portable.exe"
+  }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "crossdesk-win-x64-v1.7.8-1-20261201.exe"
+  "bin": "crossdesk-win-x64-v1.7.8-1-20261201.exe",
+  "checkver": {
+    "github": "https://github.com/kunkundi/crossdesk"
+  },
+  "autoupdate": {
+    "url": "https://github.com/kunkundi/crossdesk/releases/download/v$version/crossdesk-win-x64-v$version.exe"
+  }
 }

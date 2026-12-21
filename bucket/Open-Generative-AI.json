@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Open.Generative.AI.Setup.2.0.0.exe"
+  "bin": "Open.Generative.AI.Setup.2.0.0.exe",
+  "checkver": {
+    "github": "https://github.com/Anil-matcha/Open-Generative-AI"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Anil-matcha/Open-Generative-AI/releases/download/v$version/Open.Generative.AI.Setup.$version.exe"
+  }
 }

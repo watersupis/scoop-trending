@@ -6,5 +6,11 @@
   "url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-windows-amd64.zip",
   "hash": "sha256:e096c0cfe19b788f72d00d429ac242819f70283f95048bf3b892c6b85dc0e601",
   "bin": "artex-0.7.1-windows-amd64.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/BaaRai/ARTEX"
+  },
+  "autoupdate": {
+    "url": "https://github.com/BaaRai/ARTEX/releases/download/v$version/artex-$version-windows-amd64.zip"
+  }
 }

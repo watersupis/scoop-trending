@@ -16,5 +16,18 @@
       "bin": "kimi-1.49.0-x86_64-pc-windows-msvc-onedir.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/MoonshotAI/kimi-cli"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/$version/kimi-$version-aarch64-pc-windows-msvc-onedir.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/$version/kimi-$version-x86_64-pc-windows-msvc-onedir.zip"
+      }
+    }
   }
 }

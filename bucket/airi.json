@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "AIRI-0.11.0-windows-x64-setup.exe"
+  "bin": "AIRI-0.11.0-windows-x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/moeru-ai/airi"
+  },
+  "autoupdate": {
+    "url": "https://github.com/moeru-ai/airi/releases/download/v$version/AIRI-$version-windows-x64-setup.exe"
+  }
 }

@@ -16,5 +16,18 @@
       "bin": "Openship-win32-x64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/oblien/openship"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/oblien/openship/releases/download/v$version/openship-dashboard-v$version.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/oblien/openship/releases/download/v$version/Openship-win32-x64.zip"
+      }
+    }
   }
 }

@@ -20,5 +20,18 @@
       "bin": "strata-control-0.1.75.0-windows-x86_64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/Niko1221/Strata"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Niko1221/Strata/releases/download/v$version/Strata-$version-windows-x64-setup.exe"
+      },
+      "32bit": {
+        "url": "https://github.com/Niko1221/Strata/releases/download/v$version/strata-control-0.1.75.0-windows-x86_64.zip"
+      }
+    }
   }
 }

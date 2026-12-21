@@ -16,5 +16,18 @@
       "bin": "onnxruntime-win-x64-1.29.0.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/microsoft/onnxruntime"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/microsoft/onnxruntime/releases/download/v$version/onnxruntime-win-arm64-$version.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/microsoft/onnxruntime/releases/download/v$version/onnxruntime-win-x64-$version.zip"
+      }
+    }
   }
 }

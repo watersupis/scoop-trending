@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Buzz_0.4.24_x64-setup_alpha-unsigned.exe"
+  "bin": "Buzz_0.4.24_x64-setup_alpha-unsigned.exe",
+  "checkver": {
+    "github": "https://github.com/block/buzz"
+  },
+  "autoupdate": {
+    "url": "https://github.com/block/buzz/releases/download/v$version/Buzz_$version_x64-setup_alpha-unsigned.exe"
+  }
 }

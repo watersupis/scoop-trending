@@ -16,5 +16,18 @@
       "bin": "tailcat_0.6.0_windows_arm64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/tailscale/tailcat"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/tailscale/tailcat/releases/download/v$version/tailcat_$version_windows_amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/tailscale/tailcat/releases/download/v$version/tailcat_$version_windows_arm64.zip"
+      }
+    }
   }
 }

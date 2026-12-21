@@ -24,5 +24,18 @@
       },
       "bin": "flectar-mail-0.1.0-beta.1-windows-x64-setup.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/flectar/mail"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/flectar/mail/releases/download/v$version/flectar-mail-$version-windows-arm64-setup.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/flectar/mail/releases/download/v$version/flectar-mail-$version-windows-x64-setup.exe"
+      }
+    }
   }
 }
