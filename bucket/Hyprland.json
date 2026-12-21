@@ -1,14 +1,14 @@
 {
-  "version": "0.56.0",
-  "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
-  "homepage": "https://github.com/hyprwm/Hyprland",
-  "license": "BSD-3-Clause",
-  "url": "https://github.com/hyprwm/Hyprland/releases/download/v0.56.0/source-v0.56.0.tar.gz",
-  "hash": "sha256:3e24a3b3a989cbb49621cdcd8a50b5ee442384d0f4602834ca55c8f993d0898c",
-  "checkver": {
-    "github": "https://github.com/hyprwm/Hyprland"
-  },
-  "autoupdate": {
-    "url": "https://github.com/hyprwm/Hyprland/releases/download/v$version/source-v$version.tar.gz"
-  }
+    "version": "0.57.2",
+    "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
+    "homepage": "https://github.com/hyprwm/Hyprland",
+    "license": "BSD-3-Clause",
+    "url": "https://github.com/hyprwm/Hyprland/releases/download/v0.57.2/source-v0.57.2.tar.gz",
+    "hash": "34dbec0738ab88c8228caf89385662688ab1601ea58fbe5c60a6b6ab383db46d",
+    "checkver": {
+        "github": "https://github.com/hyprwm/Hyprland"
+    },
+    "autoupdate": {
+        "url": "https://github.com/hyprwm/Hyprland/releases/download/v$version/source-v$version.tar.gz"
+    }
 }
