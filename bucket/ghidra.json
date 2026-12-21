@@ -1,17 +1,17 @@
 {
-  "version": "Ghidra_12.1.3_build",
-  "description": "Ghidra is a software reverse engineering (SRE) framework",
-  "homepage": "https://github.com/NationalSecurityAgency/ghidra",
-  "license": "Apache-2.0",
-  "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.1.3_build/ghidra_12.1.3_PUBLIC_20260817.zip",
-  "hash": "sha256:93a5d11a9ad510622acaaf908c556a7b9b764d338e78a7567f3689bf5081fd54",
-  "checkver": {
-    "github": "https://api.github.com/repos/NationalSecurityAgency/ghidra/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
-    "regex": "Ghidra_(?<version>[\\d.]+)_build/ghidra_[\\d.]+_PUBLIC_(?<date>\\d+)\\.zip",
-    "replace": "${version}"
-  },
-  "autoupdate": {
-    "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_$version_build/ghidra_$version_PUBLIC_$matchDate.zip"
-  }
+    "version": "12.2",
+    "description": "Ghidra is a software reverse engineering (SRE) framework",
+    "homepage": "https://github.com/NationalSecurityAgency/ghidra",
+    "license": "Apache-2.0",
+    "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip",
+    "hash": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67",
+    "checkver": {
+        "github": "https://api.github.com/repos/NationalSecurityAgency/ghidra/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+        "regex": "Ghidra_(?<version>[\\d.]+)_build/ghidra_[\\d.]+_PUBLIC_(?<date>\\d+)\\.zip",
+        "replace": "${version}"
+    },
+    "autoupdate": {
+        "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_$version_build/ghidra_$version_PUBLIC_$matchDate.zip"
+    }
 }
