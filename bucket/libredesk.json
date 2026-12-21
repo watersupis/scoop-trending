@@ -16,5 +16,18 @@
       "bin": "libredesk_2.10.0_netbsd_arm64.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/abhinavxd/libredesk"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/abhinavxd/libredesk/releases/download/v$version/libredesk_$version_netbsd_amd64.tar.gz"
+      },
+      "arm64": {
+        "url": "https://github.com/abhinavxd/libredesk/releases/download/v$version/libredesk_$version_netbsd_arm64.tar.gz"
+      }
+    }
   }
 }

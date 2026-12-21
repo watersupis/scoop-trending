@@ -24,5 +24,18 @@
       },
       "bin": "decepticon-windows-arm64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/BitterSecurity/Decepticon"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/BitterSecurity/Decepticon/releases/download/v$version/decepticon-windows-amd64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/BitterSecurity/Decepticon/releases/download/v$version/decepticon-windows-arm64.exe"
+      }
+    }
   }
 }

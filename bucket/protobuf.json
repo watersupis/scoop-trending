@@ -16,5 +16,18 @@
       "bin": "protoc-35.1-osx-x86_64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/protocolbuffers/protobuf"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v$version/protobuf-$version.bazel.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v$version/protoc-$version-osx-x86_64.zip"
+      }
+    }
   }
 }

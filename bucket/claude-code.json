@@ -16,5 +16,18 @@
       "bin": "claude-win32-x64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/anthropics/claude-code"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/anthropics/claude-code/releases/download/v$version/claude-win32-arm64.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/anthropics/claude-code/releases/download/v$version/claude-win32-x64.zip"
+      }
+    }
   }
 }

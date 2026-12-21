@@ -26,5 +26,21 @@
       "bin": "omniget_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/tonhowtf/omniget"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/tonhowtf/omniget/releases/download/v$version/omniget_$version_x64-setup.exe"
+      },
+      "32bit": {
+        "url": "https://github.com/tonhowtf/omniget/releases/download/v$version/omniget-cli-$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/tonhowtf/omniget/releases/download/v$version/omniget_aarch64.app.tar.gz"
+      }
+    }
   }
 }

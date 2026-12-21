@@ -16,5 +16,18 @@
       "bin": "Octop-portable-windows-arm64-1.0.0.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/TencentCloud/Octop"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/Octop-portable-windows-amd64-$version.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/Octop-portable-windows-arm64-$version.zip"
+      }
+    }
   }
 }

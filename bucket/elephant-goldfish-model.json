@@ -6,5 +6,11 @@
   "url": "https://github.com/google/elephant-goldfish-model/releases/download/v0.1.1/egm-claude-0.1.1.zip",
   "hash": "sha256:893945da23df29ffb7e47ee3713fc7dfd790e9d6e52cb22fcecd4be74593f8d6",
   "bin": "egm-claude-0.1.1.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/google/elephant-goldfish-model"
+  },
+  "autoupdate": {
+    "url": "https://github.com/google/elephant-goldfish-model/releases/download/v$version/egm-claude-$version.zip"
+  }
 }

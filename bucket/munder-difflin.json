@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Munder-Difflin-0.4.4-win-x64-setup.exe"
+  "bin": "Munder-Difflin-0.4.4-win-x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/chaitanyagiri/munder-difflin"
+  },
+  "autoupdate": {
+    "url": "https://github.com/chaitanyagiri/munder-difflin/releases/download/v$version/Munder-Difflin-$version-win-x64-setup.exe"
+  }
 }

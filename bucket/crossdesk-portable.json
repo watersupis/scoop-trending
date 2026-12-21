@@ -6,5 +6,11 @@
   "url": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.8-1-20261201/crossdesk-win-x64-portable-v1.7.8-1-20261201.zip",
   "hash": "sha256:56c30de0f0601c070c04d85e87701f2f437fe01fbe2fb133ae1e081b5eaa0aef",
   "bin": "crossdesk-win-x64-portable-v1.7.8-1-20261201.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/kunkundi/crossdesk"
+  },
+  "autoupdate": {
+    "url": "https://github.com/kunkundi/crossdesk/releases/download/v$version/crossdesk-win-x64-portable-v$version.zip"
+  }
 }

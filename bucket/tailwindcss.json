@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "tailwindcss-windows-x64.exe"
+  "bin": "tailwindcss-windows-x64.exe",
+  "checkver": {
+    "github": "https://github.com/tailwindlabs/tailwindcss"
+  },
+  "autoupdate": {
+    "url": "https://github.com/tailwindlabs/tailwindcss/releases/download/v$version/tailwindcss-windows-x64.exe"
+  }
 }

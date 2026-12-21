@@ -24,5 +24,18 @@
       },
       "bin": "HentaiPark-0.15.6-87-windows-x64-setup-unsigned.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v$version/HentaiPark-$version-87-windows-arm64-setup-unsigned.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v$version/HentaiPark-$version-87-windows-x64-setup-unsigned.exe"
+      }
+    }
   }
 }

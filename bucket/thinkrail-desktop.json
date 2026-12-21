@@ -6,5 +6,11 @@
   "url": "https://github.com/JetBrains/thinkrail/releases/download/v0.2.0/thinkrail-desktop-windows-x64.zip",
   "hash": "sha256:9a0e51a816ecf12cf8e212feb04611fc769a15971311096f815e26274fe9efcf",
   "bin": "thinkrail-desktop-windows-x64.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/JetBrains/thinkrail"
+  },
+  "autoupdate": {
+    "url": "https://github.com/JetBrains/thinkrail/releases/download/v$version/thinkrail-desktop-windows-x64.zip"
+  }
 }

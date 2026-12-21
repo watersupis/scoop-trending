@@ -24,5 +24,18 @@
       },
       "bin": "Octop-desktop-windows-arm64-1.0.0.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/TencentCloud/Octop"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/Octop-desktop-windows-amd64-$version.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/Octop-desktop-windows-arm64-$version.exe"
+      }
+    }
   }
 }

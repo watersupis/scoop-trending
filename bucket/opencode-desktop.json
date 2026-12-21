@@ -24,5 +24,18 @@
       },
       "bin": "opencode-desktop-win-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/anomalyco/opencode"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-desktop-win-arm64.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-desktop-win-x64.exe"
+      }
+    }
   }
 }

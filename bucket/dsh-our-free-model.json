@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Our.Free.Model_2.9.0_x64-setup.exe"
+  "bin": "Our.Free.Model_2.9.0_x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/download/v$version/Our.Free.Model_$version_x64-setup.exe"
+  }
 }

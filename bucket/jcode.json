@@ -24,5 +24,18 @@
       },
       "bin": "jcode-windows-x86_64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/1jehuang/jcode"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/1jehuang/jcode/releases/download/v$version/jcode-windows-aarch64.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/1jehuang/jcode/releases/download/v$version/jcode-windows-x86_64.exe"
+      }
+    }
   }
 }

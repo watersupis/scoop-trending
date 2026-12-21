@@ -16,5 +16,18 @@
       "bin": "Passenger-windows-x64-portable.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/Zaneris/passenger"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-arm64-portable.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-x64-portable.zip"
+      }
+    }
   }
 }

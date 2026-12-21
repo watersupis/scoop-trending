@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "relinker-v0.1.1.exe"
+  "bin": "relinker-v0.1.1.exe",
+  "checkver": {
+    "github": "https://github.com/boykopovar/AnyPS5"
+  },
+  "autoupdate": {
+    "url": "https://github.com/boykopovar/AnyPS5/releases/download/v$version/relinker-v$version.exe"
+  }
 }

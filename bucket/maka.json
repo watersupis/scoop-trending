@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Maka-0.1.11-win-x64.exe"
+  "bin": "Maka-0.1.11-win-x64.exe",
+  "checkver": {
+    "github": "https://github.com/apache/maka"
+  },
+  "autoupdate": {
+    "url": "https://github.com/apache/maka/releases/download/v$version/Maka-$version-win-x64.exe"
+  }
 }

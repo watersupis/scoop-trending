@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "faceswap_setup_x64.exe"
+  "bin": "faceswap_setup_x64.exe",
+  "checkver": {
+    "github": "https://github.com/deepfakes/faceswap"
+  },
+  "autoupdate": {
+    "url": "https://github.com/deepfakes/faceswap/releases/download/v$version/faceswap_setup_x64.exe"
+  }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Enjoy-0.7.9.Setup.exe"
+  "bin": "Enjoy-0.7.9.Setup.exe",
+  "checkver": {
+    "github": "https://github.com/ZuodaoTech/everyone-can-use-english"
+  },
+  "autoupdate": {
+    "url": "https://github.com/ZuodaoTech/everyone-can-use-english/releases/download/v$version/Enjoy-$version.Setup.exe"
+  }
 }

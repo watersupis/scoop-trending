@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "open-llm-vtuber-1.2.1-setup.exe"
+  "bin": "open-llm-vtuber-1.2.1-setup.exe",
+  "checkver": {
+    "github": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/download/v$version/open-llm-vtuber-$version-setup.exe"
+  }
 }

@@ -24,5 +24,18 @@
       },
       "bin": "openwork-cloud-win-x64-0.18.10.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/different-ai/openwork"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/different-ai/openwork/releases/download/v$version/openwork-cloud-win-arm64-$version.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/different-ai/openwork/releases/download/v$version/openwork-cloud-win-x64-$version.exe"
+      }
+    }
   }
 }

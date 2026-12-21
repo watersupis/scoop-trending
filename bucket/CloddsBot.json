@@ -6,5 +6,11 @@
   "url": "https://github.com/alsk1992/CloddsBot/releases/download/v1.9.1/clodds.tgz",
   "hash": "sha256:475965fc2ff931f838d5d35f07f01f040672d7b75921a4a20fd4b2c48469c047",
   "bin": "clodds.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/alsk1992/CloddsBot"
+  },
+  "autoupdate": {
+    "url": "https://github.com/alsk1992/CloddsBot/releases/download/v$version/clodds.tgz"
+  }
 }

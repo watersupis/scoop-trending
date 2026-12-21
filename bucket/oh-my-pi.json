@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "omp-windows-x64.exe"
+  "bin": "omp-windows-x64.exe",
+  "checkver": {
+    "github": "https://github.com/can1357/oh-my-pi"
+  },
+  "autoupdate": {
+    "url": "https://github.com/can1357/oh-my-pi/releases/download/v$version/omp-windows-x64.exe"
+  }
 }

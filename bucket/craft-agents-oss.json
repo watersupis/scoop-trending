@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Craft-Agents-0.10.5-win-x64.exe"
+  "bin": "Craft-Agents-0.10.5-win-x64.exe",
+  "checkver": {
+    "github": "https://github.com/craft-ai-agents/craft-agents-oss"
+  },
+  "autoupdate": {
+    "url": "https://github.com/craft-ai-agents/craft-agents-oss/releases/download/v$version/Craft-Agents-$version-win-x64.exe"
+  }
 }

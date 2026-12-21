@@ -6,5 +6,11 @@
   "url": "https://github.com/usestrix/strix/releases/download/v1.0.4/strix-1.0.4-windows-x86_64.zip",
   "hash": "sha256:cf8bcbdab7a99a117e836cedef17c5323f9b5352dbf16cdd5ac6bf39c3ded5db",
   "bin": "strix-1.0.4-windows-x86_64.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/usestrix/strix"
+  },
+  "autoupdate": {
+    "url": "https://github.com/usestrix/strix/releases/download/v$version/strix-$version-windows-x86_64.zip"
+  }
 }

@@ -6,5 +6,11 @@
   "url": "https://github.com/LMCache/LMCache/releases/download/v0.4.7/lmcache-0.4.7.tar.gz",
   "hash": "sha256:15c6c4808e37f9ff22b46905bec6db2da65e82ce5558aab58418576ce825dfe3",
   "bin": "lmcache-0.4.7.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/LMCache/LMCache"
+  },
+  "autoupdate": {
+    "url": "https://github.com/LMCache/LMCache/releases/download/v$version/lmcache-$version.tar.gz"
+  }
 }

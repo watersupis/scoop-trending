@@ -6,5 +6,11 @@
   "url": "https://github.com/rustfs/rustfs/releases/download/1.0.0/rustfs-windows-x86_64-latest.zip",
   "hash": "sha256:4ccf5858ce8e6f70f01af2394c8cc0e0878ee77faa6c20d3179153476554b7d8",
   "bin": "rustfs-windows-x86_64-latest.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/rustfs/rustfs"
+  },
+  "autoupdate": {
+    "url": "https://github.com/rustfs/rustfs/releases/download/$version/rustfs-windows-x86_64-latest.zip"
+  }
 }

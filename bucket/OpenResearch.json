@@ -16,5 +16,18 @@
       "bin": "source.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/alphaXiv/OpenResearch"
+  },
+  "autoupdate": {
+    "architecture": {
+      "32bit": {
+        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v$version/openresearch-cli-x86_64-pc-windows-msvc.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v$version/source.tar.gz"
+      }
+    }
   }
 }

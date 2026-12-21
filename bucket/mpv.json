@@ -16,5 +16,18 @@
       "bin": "libmpv-v0.42.0-x86_64-w64-mingw32-gpl.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/mpv-player/mpv"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/mpv-player/mpv/releases/download/v$version/libmpv-v$version-aarch64-w64-mingw32-gpl.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/mpv-player/mpv/releases/download/v$version/libmpv-v$version-x86_64-w64-mingw32-gpl.zip"
+      }
+    }
   }
 }

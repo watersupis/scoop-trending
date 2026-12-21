@@ -16,5 +16,18 @@
       "bin": "agent-desktop-ffi-v1.1.0-x86_64-pc-windows-msvc.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/vercel-labs/agent-desktop"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v$version/agent-desktop-ffi-v$version-aarch64-pc-windows-msvc.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v$version/agent-desktop-ffi-v$version-x86_64-pc-windows-msvc.zip"
+      }
+    }
   }
 }

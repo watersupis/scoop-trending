@@ -20,5 +20,18 @@
       "bin": "coder_2.36.5_windows_arm64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/coder/coder"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/coder/coder/releases/download/v$version/coder_$version_windows_amd64_installer.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/coder/coder/releases/download/v$version/coder_$version_windows_arm64.zip"
+      }
+    }
   }
 }

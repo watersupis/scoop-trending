@@ -20,5 +20,18 @@
       },
       "bin": "DiscImageStudio-v1.4.0-win-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/releases/download/v$version/DiscImageStudio-CLI-v$version-osx-arm64.tar.gz"
+      },
+      "64bit": {
+        "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/releases/download/v$version/DiscImageStudio-v$version-win-x64.exe"
+      }
+    }
   }
 }

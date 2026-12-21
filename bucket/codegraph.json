@@ -16,5 +16,18 @@
       "bin": "codegraph-win32-x64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/colbymchenry/codegraph"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/colbymchenry/codegraph/releases/download/v$version/codegraph-win32-arm64.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/colbymchenry/codegraph/releases/download/v$version/codegraph-win32-x64.zip"
+      }
+    }
   }
 }

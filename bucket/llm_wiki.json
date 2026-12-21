@@ -20,5 +20,18 @@
       "bin": "LLM.Wiki_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/nashsu/llm_wiki"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/nashsu/llm_wiki/releases/download/v$version/LLM.Wiki_$version_x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/nashsu/llm_wiki/releases/download/v$version/LLM.Wiki_aarch64.app.tar.gz"
+      }
+    }
   }
 }

@@ -20,5 +20,18 @@
       },
       "bin": "mathmodel-0.0.19-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/jihe520/MathModelAgent"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/jihe520/MathModelAgent/releases/download/v$version/mathmodel-$version-arm64.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/jihe520/MathModelAgent/releases/download/v$version/mathmodel-$version-x64.exe"
+      }
+    }
   }
 }

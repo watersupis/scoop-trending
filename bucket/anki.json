@@ -24,5 +24,18 @@
       },
       "bin": "anki-26.09.2-win-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/ankitects/anki"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/ankitects/anki/releases/download/$version/anki-$version-win-arm64.msi"
+      },
+      "64bit": {
+        "url": "https://github.com/ankitects/anki/releases/download/$version/anki-$version-win-x64.msi"
+      }
+    }
   }
 }

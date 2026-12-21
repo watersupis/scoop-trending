@@ -30,5 +30,21 @@
       "bin": "Lap_x86_64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/julyx10/lap"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/julyx10/lap/releases/download/v$version/Lap_$version_arm64_en-US.msi"
+      },
+      "64bit": {
+        "url": "https://github.com/julyx10/lap/releases/download/v$version/Lap_$version_x64_en-US.msi"
+      },
+      "32bit": {
+        "url": "https://github.com/julyx10/lap/releases/download/v$version/Lap_x86_64.app.tar.gz"
+      }
+    }
   }
 }

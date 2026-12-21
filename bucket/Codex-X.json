@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Codex-X-0.3.20-windows-x64.exe"
+  "bin": "Codex-X-0.3.20-windows-x64.exe",
+  "checkver": {
+    "github": "https://github.com/yynxxxxx/Codex-X"
+  },
+  "autoupdate": {
+    "url": "https://github.com/yynxxxxx/Codex-X/releases/download/v$version/Codex-X-$version-windows-x64.msi"
+  }
 }

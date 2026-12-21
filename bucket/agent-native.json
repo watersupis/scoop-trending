@@ -24,5 +24,18 @@
       },
       "bin": "Agent-Native-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/BuilderIO/agent-native"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/BuilderIO/agent-native/releases/download/v$version/Agent-Native-arm64.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/BuilderIO/agent-native/releases/download/v$version/Agent-Native-x64.exe"
+      }
+    }
   }
 }

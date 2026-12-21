@@ -16,5 +16,18 @@
       "bin": "worktrunk-x86_64-pc-windows-msvc.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/max-sixty/worktrunk"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/max-sixty/worktrunk/releases/download/v$version/source.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/max-sixty/worktrunk/releases/download/v$version/worktrunk-x86_64-pc-windows-msvc.zip"
+      }
+    }
   }
 }

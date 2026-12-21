@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "opencv-5.0.0-windows.exe"
+  "bin": "opencv-5.0.0-windows.exe",
+  "checkver": {
+    "github": "https://github.com/opencv/opencv"
+  },
+  "autoupdate": {
+    "url": "https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows.exe"
+  }
 }

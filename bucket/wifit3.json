@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "wifit3-windows-x64.exe"
+  "bin": "wifit3-windows-x64.exe",
+  "checkver": {
+    "github": "https://github.com/derv82/wifit3"
+  },
+  "autoupdate": {
+    "url": "https://github.com/derv82/wifit3/releases/download/v$version/wifit3-windows-x64.exe"
+  }
 }

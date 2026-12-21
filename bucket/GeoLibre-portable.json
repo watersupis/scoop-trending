@@ -6,5 +6,11 @@
   "url": "https://github.com/opengeos/GeoLibre/releases/download/v2.3.0/geolibre-desktop-2.3.0-x64-portable.zip",
   "hash": "sha256:7a211c4f9d80b6d25c348f62eec93dff0ca5c8d68a74202082918539c46942cb",
   "bin": "geolibre-desktop-2.3.0-x64-portable.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/opengeos/GeoLibre"
+  },
+  "autoupdate": {
+    "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/geolibre-desktop-$version-x64-portable.zip"
+  }
 }

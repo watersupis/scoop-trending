@@ -24,5 +24,18 @@
       },
       "bin": "DBX_0.5.43_arm64-setup.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/t8y2/dbx"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_arm64-setup.exe"
+      }
+    }
   }
 }

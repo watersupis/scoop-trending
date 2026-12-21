@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "agent-browser-win32-x64.exe"
+  "bin": "agent-browser-win32-x64.exe",
+  "checkver": {
+    "github": "https://github.com/vercel-labs/agent-browser"
+  },
+  "autoupdate": {
+    "url": "https://github.com/vercel-labs/agent-browser/releases/download/v$version/agent-browser-win32-x64.exe"
+  }
 }

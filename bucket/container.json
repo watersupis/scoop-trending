@@ -6,5 +6,11 @@
   "url": "https://github.com/apple/container/releases/download/1.0.0/container-dSYM.zip",
   "hash": "sha256:e7f1549a530a6c87d8c130c2a53454cfc4440fe75c9d96bc4ac1fe17ff7bd0fa",
   "bin": "container-dSYM.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/apple/container"
+  },
+  "autoupdate": {
+    "url": "https://github.com/apple/container/releases/download/$version/container-dSYM.zip"
+  }
 }

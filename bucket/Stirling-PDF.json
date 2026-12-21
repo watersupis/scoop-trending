@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "Stirling-PDF-windows-x86_64.exe"
+  "bin": "Stirling-PDF-windows-x86_64.exe",
+  "checkver": {
+    "github": "https://github.com/Stirling-Tools/Stirling-PDF"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v$version/Stirling-PDF-windows-x86_64.msi"
+  }
 }

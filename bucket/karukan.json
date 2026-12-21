@@ -6,5 +6,11 @@
   "url": "https://github.com/togatoga/karukan/releases/download/v0.1.0/dict.tgz",
   "hash": "sha256:f194d2526bf826622bc5baf7c07e7525ad9bde2dc63896cd929045283a4aeccd",
   "bin": "dict.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/togatoga/karukan"
+  },
+  "autoupdate": {
+    "url": "https://github.com/togatoga/karukan/releases/download/v$version/dict.tgz"
+  }
 }

@@ -16,5 +16,18 @@
       "bin": "caddy_2.11.7_windows_arm64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/caddyserver/caddy"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/caddyserver/caddy/releases/download/v$version/caddy_$version_buildable-artifact.tar.gz"
+      },
+      "arm64": {
+        "url": "https://github.com/caddyserver/caddy/releases/download/v$version/caddy_$version_windows_arm64.zip"
+      }
+    }
   }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "PI-Desktop-Setup-0.14.5.exe"
+  "bin": "PI-Desktop-Setup-0.14.5.exe",
+  "checkver": {
+    "github": "https://github.com/vastsa/PI-Desktop"
+  },
+  "autoupdate": {
+    "url": "https://github.com/vastsa/PI-Desktop/releases/download/v$version/PI-Desktop-Setup-$version.exe"
+  }
 }

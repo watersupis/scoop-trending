@@ -6,5 +6,11 @@
   "url": "https://github.com/Alishahryar1/free-claude-code/releases/download/v6.16.2/free_claude_code-6.16.2.tar.gz",
   "hash": "sha256:f9671aa9bc79705dd0d3871de865d83db9cd0a0714adab114f5bb3927921a465",
   "bin": "free_claude_code-6.16.2.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/Alishahryar1/free-claude-code"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Alishahryar1/free-claude-code/releases/download/v$version/free_claude_code-$version.tar.gz"
+  }
 }

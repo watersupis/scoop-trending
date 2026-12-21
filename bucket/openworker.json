@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "OpenWorker-windows-setup.exe"
+  "bin": "OpenWorker-windows-setup.exe",
+  "checkver": {
+    "github": "https://github.com/andrewyng/openworker"
+  },
+  "autoupdate": {
+    "url": "https://github.com/andrewyng/openworker/releases/download/v$version/OpenWorker-windows-setup.exe"
+  }
 }

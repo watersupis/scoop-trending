@@ -20,5 +20,18 @@
       "bin": "LU_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/PurpleDoubleD/locally-uncensored"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/download/v$version/Locally.Uncensored_$version_x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/download/v$version/LU_aarch64.app.tar.gz"
+      }
+    }
   }
 }

@@ -24,5 +24,18 @@
       },
       "bin": "PowerToysSetup-0.100.0-arm64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/microsoft/PowerToys"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v$version/PowerToysSetup-$version-x64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v$version/PowerToysSetup-$version-arm64.exe"
+      }
+    }
   }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "OmniRoute.3.8.42.exe"
+  "bin": "OmniRoute.3.8.42.exe",
+  "checkver": {
+    "github": "https://github.com/diegosouzapw/OmniRoute"
+  },
+  "autoupdate": {
+    "url": "https://github.com/diegosouzapw/OmniRoute/releases/download/v$version/OmniRoute.$version.exe"
+  }
 }

@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "daily-stock-analysis-windows-installer-v3.23.0.exe"
+  "bin": "daily-stock-analysis-windows-installer-v3.23.0.exe",
+  "checkver": {
+    "github": "https://github.com/ZhuLinsen/daily_stock_analysis"
+  },
+  "autoupdate": {
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/download/v$version/daily-stock-analysis-windows-installer-v$version.exe"
+  }
 }

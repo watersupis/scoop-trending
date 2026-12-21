@@ -122,12 +122,14 @@ def is_windows_asset(name):
 
 def classify_arch(asset_name):
     name = asset_name.lower()
-    if any(k in name for k in ("arm64", "aarch64", "arm")):
+    # 64 位标记必须先判：x86_64 包含 x86，先判 x86 会误判为 32bit；
+    # arm 用词边界，避免误伤 alarm 之类含 arm 子串的词
+    if any(k in name for k in ("arm64", "aarch64")) or re.search(r"(?<![a-z])arm(?![a-z])", name):
         return "arm64"
-    if any(k in name for k in ("i686", "i386", "386", "x86", "win32", "32bit", "32-bit")):
-        return "32bit"
     if any(k in name for k in ("amd64", "x86_64", "x64", "win64", "64bit", "64-bit")):
         return "64bit"
+    if any(k in name for k in ("i686", "i386", "386", "x86", "win32", "32bit", "32-bit")):
+        return "32bit"
     return "64bit"
 
 
@@ -212,7 +214,7 @@ def choose_best_asset_for_arch(assets_list):
     return assets_list[0]
 
 
-def generate_manifest(app_name, version, assets_info, description, homepage):
+def generate_manifest(app_name, version, assets_info, description, homepage, tag_name=None):
     manifest = {
         "version": version,
         "description": description,
@@ -248,6 +250,26 @@ def generate_manifest(app_name, version, assets_info, description, homepage):
                 entry["extract_dir"] = ""
             architecture[arch] = entry
         manifest["architecture"] = architecture
+
+    # checkver/autoupdate：仅当能可靠推导时才加，避免生成坏的更新模板。
+    # 条件：homepage 是 GitHub 仓库、version 是纯数字点分版本、
+    # tag 是 v<version> 或 <version>、每个 url 都含 version 可替换为 $version。
+    urls = []
+    if "url" in manifest:
+        urls = [manifest["url"]]
+    else:
+        urls = [e["url"] for e in manifest["architecture"].values()]
+    if (re.fullmatch(r"https://github\.com/[^/]+/[^/]+/?", homepage or "")
+            and re.fullmatch(r"\d+(\.\d+)+([-.+][0-9A-Za-z.-]+)?", version or "")
+            and (tag_name is None or tag_name in (version, "v" + version, "V" + version))
+            and all(version in u for u in urls)):
+        manifest["checkver"] = {"github": homepage}
+        if "url" in manifest:
+            manifest["autoupdate"] = {"url": manifest["url"].replace(version, "$version")}
+        else:
+            manifest["autoupdate"] = {"architecture": {
+                arch: {"url": e["url"].replace(version, "$version")}
+                for arch, e in manifest["architecture"].items()}}
     return manifest
 
 
@@ -355,7 +377,7 @@ def main():
                     continue
 
                 # 修正：去掉多余的 None 参数
-                manifest = generate_manifest(mname, version, assets_info, description, homepage)
+                manifest = generate_manifest(mname, version, assets_info, description, homepage, release.get("tag_name"))
                 if not manifest:
                     continue
 

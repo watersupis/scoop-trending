@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "cindy-0.1.115-win32-x64-cn.exe"
+  "bin": "cindy-0.1.115-win32-x64-cn.exe",
+  "checkver": {
+    "github": "https://github.com/makecindy/cindy"
+  },
+  "autoupdate": {
+    "url": "https://github.com/makecindy/cindy/releases/download/v$version/cindy-$version-win32-x64-cn.exe"
+  }
 }

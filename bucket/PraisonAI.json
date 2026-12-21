@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "PraisonAI-v4.9.0-windows-x64-setup.exe"
+  "bin": "PraisonAI-v4.9.0-windows-x64-setup.exe",
+  "checkver": {
+    "github": "https://github.com/MervinPraison/PraisonAI"
+  },
+  "autoupdate": {
+    "url": "https://github.com/MervinPraison/PraisonAI/releases/download/v$version/PraisonAI-v$version-windows-x64-setup.exe"
+  }
 }

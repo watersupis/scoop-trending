@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "AmneziaVPN_4.8.21.0_windows_x64.exe"
+  "bin": "AmneziaVPN_4.8.21.0_windows_x64.exe",
+  "checkver": {
+    "github": "https://github.com/amnezia-vpn/amnezia-client"
+  },
+  "autoupdate": {
+    "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/$version/AmneziaVPN_$version_windows_x64.exe"
+  }
 }

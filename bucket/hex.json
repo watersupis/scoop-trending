@@ -24,5 +24,18 @@
       },
       "bin": "hex-3.3.0-windows-x64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/anomalyco/hex"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/anomalyco/hex/releases/download/v$version/hex-$version-windows-arm64.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/anomalyco/hex/releases/download/v$version/hex-$version-windows-x64.exe"
+      }
+    }
   }
 }

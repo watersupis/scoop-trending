@@ -24,5 +24,18 @@
       },
       "bin": "msb-metrics-windows-x86_64.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/superradcompany/microsandbox"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/msb-metrics-windows-aarch64.exe"
+      },
+      "32bit": {
+        "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/msb-metrics-windows-x86_64.exe"
+      }
+    }
   }
 }

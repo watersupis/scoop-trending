@@ -6,5 +6,11 @@
   "url": "https://github.com/JustVugg/colibri/releases/download/v1.10.2/colibri-v1.10.2-windows-x86_64.zip",
   "hash": "sha256:8dcad7b5806b9c54e85f04e54a65f280b43583e5eca0c59512ae23b43d19e051",
   "bin": "colibri-v1.10.2-windows-x86_64.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/JustVugg/colibri"
+  },
+  "autoupdate": {
+    "url": "https://github.com/JustVugg/colibri/releases/download/v$version/colibri-v$version-windows-x86_64.zip"
+  }
 }

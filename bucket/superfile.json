@@ -16,5 +16,18 @@
       "bin": "superfile-windows-v1.6.0-arm64.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/yorukot/superfile"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/yorukot/superfile/releases/download/v$version/superfile-windows-v$version-amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/yorukot/superfile/releases/download/v$version/superfile-windows-v$version-arm64.zip"
+      }
+    }
   }
 }

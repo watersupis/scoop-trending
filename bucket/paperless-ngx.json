@@ -6,5 +6,11 @@
   "url": "https://github.com/paperless-ngx/paperless-ngx/releases/download/v3.2.1/paperless-ngx-v3.2.1.tar.xz",
   "hash": "sha256:7391e75706d9dafe84dd2235df12c932c0034a4f453725437d07918eee7a35b8",
   "bin": "paperless-ngx-v3.2.1.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/paperless-ngx/paperless-ngx"
+  },
+  "autoupdate": {
+    "url": "https://github.com/paperless-ngx/paperless-ngx/releases/download/v$version/paperless-ngx-v$version.tar.xz"
+  }
 }

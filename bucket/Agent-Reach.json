@@ -6,5 +6,11 @@
   "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.0/agent-reach.zip",
   "hash": "sha256:59c37586e45e5e111a78686e98a9d11ae71a7b4b1a334c41aef82831ea5b0a05",
   "bin": "agent-reach.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/Panniantong/Agent-Reach"
+  },
+  "autoupdate": {
+    "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v$version/agent-reach.zip"
+  }
 }

@@ -6,5 +6,11 @@
   "url": "https://github.com/JuliusBrussee/caveman/releases/download/v4.0.1/caveman-browser-1.3.0.zip",
   "hash": "sha256:b56fe25d304e66a176f3489785fd9c170ed22d1e8b913cd4ef1ee0870d1703bd",
   "bin": "caveman-browser-1.3.0.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/JuliusBrussee/caveman"
+  },
+  "autoupdate": {
+    "url": "https://github.com/JuliusBrussee/caveman/releases/download/v$version/caveman-browser-1.3.0.zip"
+  }
 }

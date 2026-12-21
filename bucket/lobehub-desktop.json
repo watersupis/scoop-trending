@@ -6,5 +6,11 @@
   "url": "https://github.com/lobehub/lobehub/releases/download/v2.2.10/lobehub-desktop-2.2.10.tar.gz",
   "hash": "sha256:2b4c4a27d969a8f570ac093e98db7b810dc0fdc9297119722529452ed07782e2",
   "bin": "lobehub-desktop-2.2.10.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/lobehub/lobehub"
+  },
+  "autoupdate": {
+    "url": "https://github.com/lobehub/lobehub/releases/download/v$version/lobehub-desktop-$version.tar.gz"
+  }
 }

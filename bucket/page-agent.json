@@ -6,5 +6,11 @@
   "url": "https://github.com/alibaba/page-agent/releases/download/v1.10.0/page-agent-ext-1.10.0-chrome.zip",
   "hash": "sha256:a5d1afb77b739e85c615ea36bf410f9e912cdcfa5f35d3242104d5e5f0972199",
   "bin": "page-agent-ext-1.10.0-chrome.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/alibaba/page-agent"
+  },
+  "autoupdate": {
+    "url": "https://github.com/alibaba/page-agent/releases/download/v$version/page-agent-ext-$version-chrome.zip"
+  }
 }

@@ -20,5 +20,18 @@
       "bin": "meetily_aarch64.app.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/Zackriya-Solutions/meetily"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v$version/meetily_$version_x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v$version/meetily_aarch64.app.tar.gz"
+      }
+    }
   }
 }

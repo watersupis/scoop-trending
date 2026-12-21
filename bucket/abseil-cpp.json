@@ -6,5 +6,11 @@
   "url": "https://github.com/abseil/abseil-cpp/releases/download/20260526.0/abseil-cpp-20260526.0.tar.gz",
   "hash": "sha256:6e1aee535473414164bf83e4ebc40240dec71a4701f8a642d906e95bea1aea0c",
   "bin": "abseil-cpp-20260526.0.tar.exe",
-  "extract_dir": ""
+  "extract_dir": "",
+  "checkver": {
+    "github": "https://github.com/abseil/abseil-cpp"
+  },
+  "autoupdate": {
+    "url": "https://github.com/abseil/abseil-cpp/releases/download/$version/abseil-cpp-$version.tar.gz"
+  }
 }

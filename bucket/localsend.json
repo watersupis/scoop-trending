@@ -24,5 +24,18 @@
       },
       "bin": "LocalSend-1.18.2-windows-x86-64-unsigned.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/localsend/localsend"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/localsend/localsend/releases/download/v$version/LocalSend-CLI-$version-windows-arm-64.exe"
+      },
+      "32bit": {
+        "url": "https://github.com/localsend/localsend/releases/download/v$version/LocalSend-$version-windows-x86-64-unsigned.exe"
+      }
+    }
   }
 }

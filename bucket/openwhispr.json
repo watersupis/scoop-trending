@@ -10,5 +10,11 @@
       "/S"
     ]
   },
-  "bin": "OpenWhispr-1.9.2.exe"
+  "bin": "OpenWhispr-1.9.2.exe",
+  "checkver": {
+    "github": "https://github.com/OpenWhispr/openwhispr"
+  },
+  "autoupdate": {
+    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v$version/OpenWhispr-$version.exe"
+  }
 }

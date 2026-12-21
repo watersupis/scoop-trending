@@ -22,5 +22,21 @@
       "bin": "prometheus-3.16.0.netbsd-arm64.tar.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/prometheus/prometheus"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.dragonfly-amd64.tar.gz"
+      },
+      "32bit": {
+        "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.netbsd-386.tar.gz"
+      },
+      "arm64": {
+        "url": "https://github.com/prometheus/prometheus/releases/download/v$version/prometheus-$version.netbsd-arm64.tar.gz"
+      }
+    }
   }
 }

@@ -22,5 +22,21 @@
       "bin": "OpenClaw-2026.9.7-x86_64.dSYM.exe",
       "extract_dir": ""
     }
+  },
+  "checkver": {
+    "github": "https://github.com/openclaw/openclaw"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/openclaw/openclaw/releases/download/v$version/OpenClaw-$version-arm64.dSYM.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/openclaw/openclaw/releases/download/v$version/openclaw-$version-dependency-evidence.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/openclaw/openclaw/releases/download/v$version/OpenClaw-$version-x86_64.dSYM.zip"
+      }
+    }
   }
 }
