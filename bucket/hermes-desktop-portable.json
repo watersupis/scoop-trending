@@ -1,15 +1,15 @@
 {
-  "version": "0.5.5",
-  "description": "Desktop Companion for Hermes Agent",
-  "homepage": "https://github.com/fathah/hermes-desktop",
-  "license": "MIT",
-  "url": "https://github.com/fathah/hermes-desktop/releases/download/v0.5.5/hermes-desktop-0.5.5-portable.exe#/hermes-desktop-portable.exe",
-  "hash": "sha256:dd10783defd49b674e1e79dfdd13b24db62bfed1e4eee54e03459b07448d69fc",
-  "bin": "hermes-desktop-portable.exe",
-  "checkver": {
-    "github": "https://github.com/fathah/hermes-desktop"
-  },
-  "autoupdate": {
-    "url": "https://github.com/fathah/hermes-desktop/releases/download/v$version/hermes-desktop-$version-portable.exe#/hermes-desktop-portable.exe"
-  }
+    "version": "0.8.0",
+    "description": "Desktop Companion for Hermes Agent",
+    "homepage": "https://github.com/fathah/hermes-desktop",
+    "license": "MIT",
+    "url": "https://github.com/fathah/hermes-desktop/releases/download/v0.8.0/hermes-desktop-0.8.0-portable.exe#/hermes-desktop-portable.exe",
+    "hash": "11ebcfc23acad23685f551fdfbbd460070392d9680d4bc076e2fa3b7755f9dd9",
+    "bin": "hermes-desktop-portable.exe",
+    "checkver": {
+        "github": "https://github.com/fathah/hermes-desktop"
+    },
+    "autoupdate": {
+        "url": "https://github.com/fathah/hermes-desktop/releases/download/v$version/hermes-desktop-$version-portable.exe#/hermes-desktop-portable.exe"
+    }
 }
