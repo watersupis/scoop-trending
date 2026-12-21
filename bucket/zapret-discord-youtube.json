@@ -1,14 +1,14 @@
 {
-  "version": "1.9.9c",
-  "description": "",
-  "homepage": "https://github.com/Flowseal/zapret-discord-youtube",
-  "license": "MIT",
-  "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.tar.gz",
-  "hash": "sha256:a10dd4022771981efa82a9a6454dbcc3c58c419fc4a5c24c13abc5bc4bafdda2",
-  "checkver": {
-    "github": "https://github.com/Flowseal/zapret-discord-youtube"
-  },
-  "autoupdate": {
-    "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/$version/zapret-discord-youtube-$version.tar.gz"
-  }
+    "version": "2.0.0",
+    "description": "",
+    "homepage": "https://github.com/Flowseal/zapret-discord-youtube",
+    "license": "MIT",
+    "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.tar.gz",
+    "hash": "9227bf569827cb7deb9b36a0fcc63f1616539d252b3e18d1a1307e9c3f2366e3",
+    "checkver": {
+        "github": "https://github.com/Flowseal/zapret-discord-youtube"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/$version/zapret-discord-youtube-$version.tar.gz"
+    }
 }
