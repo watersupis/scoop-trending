@@ -1,14 +1,14 @@
 {
-  "version": "2.10.2",
-  "description": "3x faster speeds on MLX | Qwen 3.8 27B | Native MTP Speculative Decoding On Apple Silicon With No External Drafter.",
-  "homepage": "https://github.com/youssofal/MTPLX",
-  "license": "Apache-2.0",
-  "url": "https://github.com/youssofal/MTPLX/releases/download/v2.10.2/mtplx-2.10.2.tar.gz",
-  "hash": "sha256:78f71cbeb1ffcb6a76110158994de5d2b7a10d9b28aac0f38160a79dd4665f0a",
-  "checkver": {
-    "github": "https://github.com/youssofal/MTPLX"
-  },
-  "autoupdate": {
-    "url": "https://github.com/youssofal/MTPLX/releases/download/v$version/mtplx-$version.tar.gz"
-  }
+    "version": "3.1.0",
+    "description": "3x faster speeds on MLX | Qwen 3.8 27B | Native MTP Speculative Decoding On Apple Silicon With No External Drafter.",
+    "homepage": "https://github.com/youssofal/MTPLX",
+    "license": "Apache-2.0",
+    "url": "https://github.com/youssofal/MTPLX/releases/download/v3.1.0/mtplx-3.1.0.tar.gz",
+    "hash": "9176127130bbd70f555ae2e7386209970c9a7a9c1966cfdb5006c654c2457951",
+    "checkver": {
+        "github": "https://github.com/youssofal/MTPLX"
+    },
+    "autoupdate": {
+        "url": "https://github.com/youssofal/MTPLX/releases/download/v$version/mtplx-$version.tar.gz"
+    }
 }
