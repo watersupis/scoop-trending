@@ -1,22 +1,22 @@
 {
-  "version": "0.3.2",
-  "description": "An offline-first photo manager for large local libraries",
-  "homepage": "https://github.com/julyx10/lap",
-  "license": "GPL-3.0-only",
-  "architecture": {
-    "32bit": {
-      "url": "https://github.com/julyx10/lap/releases/download/v0.3.2/Lap_x86_64.app.tar.gz",
-      "hash": "sha256:ab003fc0307179b74b31d292aae6fae022e5e6a72408d094ea908bf1e43a75eb"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/julyx10/lap"
-  },
-  "autoupdate": {
+    "version": "0.4.2",
+    "description": "An offline-first photo manager for large local libraries",
+    "homepage": "https://github.com/julyx10/lap",
+    "license": "GPL-3.0-only",
     "architecture": {
-      "32bit": {
-        "url": "https://github.com/julyx10/lap/releases/download/v$version/Lap_x86_64.app.tar.gz"
-      }
+        "32bit": {
+            "url": "https://github.com/julyx10/lap/releases/download/v0.4.2/Lap_x86_64.app.tar.gz",
+            "hash": "fb2ca3b8c1ad35fdca70ef87dcccfacef7d1e516597dc75f27d49ac0daa1e6fe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/julyx10/lap"
+    },
+    "autoupdate": {
+        "architecture": {
+            "32bit": {
+                "url": "https://github.com/julyx10/lap/releases/download/v$version/Lap_x86_64.app.tar.gz"
+            }
+        }
     }
-  }
 }
