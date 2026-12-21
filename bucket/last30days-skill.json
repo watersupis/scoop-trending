@@ -1,10 +1,10 @@
 {
-    "version": "5.1.0",
+    "version": "5.1.2",
     "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
     "homepage": "https://github.com/mvanhorn/last30days-skill",
     "license": "MIT",
-    "url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-core-windows-amd64.exe#/last30days-skill.exe",
-    "hash": "48b610807d088b18ba52ea0ce09f3f20e646513e334b799844a87919b6f29efd",
+    "url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-windows-amd64.exe#/last30days-skill.exe",
+    "hash": "3802a6e7e8a3193136cbf25f6831b93fe40109654c03ce5193c8acd4747bbfa8",
     "bin": "last30days-skill.exe",
     "checkver": {
         "github": "https://github.com/mvanhorn/last30days-skill"
