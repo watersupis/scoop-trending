@@ -1,0 +1,14 @@
+{
+  "version": "3.8.55",
+  "description": "Never stop coding. Free AI gateway: one endpoint, 231+ providers (50+ free), connect Claude Code, Codex, Cursor, Cline & Copilot to FREE Claude/GPT/Gemini. RTK+Caveman stacked compression saves 15-95%",
+  "homepage": "https://github.com/diegosouzapw/OmniRoute",
+  "license": "MIT",
+  "url": "https://github.com/diegosouzapw/OmniRoute/releases/download/v3.8.55/OmniRoute.3.8.55.exe#/OmniRoute.exe",
+  "hash": "0f9245e622bbcbf72d3857fc4b67e964f5481b33afc909dac0d4b7e3cf8f49c6",
+  "bin": "OmniRoute.exe",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
+}

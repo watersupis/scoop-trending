@@ -1,31 +1,31 @@
 {
-    "version": "0.29.49",
-    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-    "homepage": "https://github.com/backnotprop/plannotator",
-    "license": "MIT OR Apache-2.0",
-    "architecture": {
-        "arm64": {
-            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.49/plannotator-paste-win32-arm64.exe#/plannotator.exe",
-            "hash": "d260362a3e9581378d7046124b775d7ef10095185458dae2b059cc857fca6f30",
-            "bin": "plannotator.exe"
-        },
-        "32bit": {
-            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.49/plannotator-paste-win32-x64.exe#/plannotator.exe",
-            "hash": "b1644143ec1ee9986495afc8b08d0df3a380bd28a54d839c0659f2dd0e40d06d",
-            "bin": "plannotator.exe"
-        }
+  "version": "0.29.49",
+  "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+  "homepage": "https://github.com/backnotprop/plannotator",
+  "license": "MIT OR Apache-2.0",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.49/plannotator-paste-win32-arm64.exe#/plannotator.exe",
+      "hash": "d260362a3e9581378d7046124b775d7ef10095185458dae2b059cc857fca6f30",
+      "bin": "plannotator.exe"
     },
-    "checkver": {
-        "github": "https://github.com/backnotprop/plannotator"
-    },
-    "autoupdate": {
-        "architecture": {
-            "arm64": {
-                "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-paste-win32-arm64.exe#/plannotator.exe"
-            },
-            "32bit": {
-                "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-paste-win32-x64.exe#/plannotator.exe"
-            }
-        }
+    "64bit": {
+      "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.49/plannotator-paste-win32-x64.exe#/plannotator.exe",
+      "hash": "b1644143ec1ee9986495afc8b08d0df3a380bd28a54d839c0659f2dd0e40d06d",
+      "bin": "plannotator.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/backnotprop/plannotator"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-paste-win32-arm64.exe#/plannotator.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-paste-win32-x64.exe#/plannotator.exe"
+      }
+    }
+  }
 }

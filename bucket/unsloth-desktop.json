@@ -6,12 +6,9 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.701-beta/Unsloth-Desktop-0_1_701_beta-ARM64.app.tar.gz",
-      "hash": "sha256:f49c9b456e3bd63e4ed87f4fa24f957d3d8cd909a2fd2738d1bdaf53e0a71dde"
-    },
-    "64bit": {
-      "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.701-beta/Unsloth-Desktop-0_1_701_beta-Windows.exe#/unsloth-desktop.exe",
-      "hash": "sha256:3f9fe4489d724d746909e082693a067f6b7e7803d99c5c95efe1ff604edf88e5",
-      "bin": "unsloth-desktop.exe"
+      "hash": "sha256:f49c9b456e3bd63e4ed87f4fa24f957d3d8cd909a2fd2738d1bdaf53e0a71dde",
+      "extract_dir": "Unsloth.app",
+      "bin": "Contents/Resources/install.ps1"
     }
   },
   "checkver": {
@@ -21,9 +18,6 @@
     "architecture": {
       "arm64": {
         "url": "https://github.com/unslothai/unsloth/releases/download/v$version/Unsloth-Desktop-0_1_701_beta-ARM64.app.tar.gz"
-      },
-      "64bit": {
-        "url": "https://github.com/unslothai/unsloth/releases/download/v$version/Unsloth-Desktop-0_1_701_beta-Windows.exe#/unsloth-desktop.exe"
       }
     }
   }

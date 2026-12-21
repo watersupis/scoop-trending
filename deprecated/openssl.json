@@ -1,0 +1,9 @@
+{
+  "version": "4.1.1",
+  "description": "General purpose TLS and crypto library",
+  "homepage": "https://github.com/openssl/openssl",
+  "license": "Apache-2.0",
+  "url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz",
+  "hash": "cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62",
+  "extract_dir": "openssl-4.1.0"
+}

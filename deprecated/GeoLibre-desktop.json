@@ -4,5 +4,6 @@
   "homepage": "https://github.com/opengeos/GeoLibre",
   "license": "MIT",
   "url": "https://github.com/opengeos/GeoLibre/releases/download/v2.3.0/geolibre-desktop-2.3.0-x64.msix",
-  "hash": "sha256:66bdd13f9b6c9c9cdc65085088c5234eef07f596267f6079b2ef2cad5ec0f73d"
+  "hash": "sha256:66bdd13f9b6c9c9cdc65085088c5234eef07f596267f6079b2ef2cad5ec0f73d",
+  "bin": "geolibre-desktop.exe"
 }

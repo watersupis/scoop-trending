@@ -10,5 +10,6 @@
   },
   "autoupdate": {
     "url": "https://github.com/herdrdev/herdr/releases/download/v$version/herdr-windows-x86_64.zip"
-  }
+  },
+  "bin": "herdr.exe"
 }

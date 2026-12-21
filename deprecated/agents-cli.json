@@ -1,0 +1,9 @@
+{
+  "version": "1.18.1",
+  "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
+  "homepage": "https://github.com/google/agents-cli",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google/agents-cli/releases/download/v1.18.1/google_agents_cli-1.18.1.tar.gz",
+  "hash": "06c1ab942ac69eceed128d13d48e8424cec0c983a0d38cb16dd7d67730a56357",
+  "extract_dir": "google_agents_cli-0.6.1"
+}

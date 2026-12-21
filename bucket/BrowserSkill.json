@@ -1,16 +1,17 @@
 {
-    "version": "0.7.1",
-    "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
-    "homepage": "https://github.com/Tencent/BrowserSkill",
-    "license": "MIT",
-    "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.1/bsk-v0.7.1-x86_64-pc-windows-msvc.zip",
-    "hash": "d03b674b8051bf9fb20419030600d53dbf1efa46ea4bdbf2291e44b6c53ec7a2",
-    "checkver": {
-        "github": "https://api.github.com/repos/Tencent/BrowserSkill/releases?per_page=100",
-        "jsonpath": "$[?(@.prerelease == false)].tag_name",
-        "regex": "\"cli-v([\\d.]+)\""
-    },
-    "autoupdate": {
-        "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v$version/bsk-v$version-x86_64-pc-windows-msvc.zip"
-    }
+  "version": "0.7.1",
+  "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+  "homepage": "https://github.com/Tencent/BrowserSkill",
+  "license": "MIT",
+  "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.1/bsk-v0.7.1-x86_64-pc-windows-msvc.zip",
+  "hash": "d03b674b8051bf9fb20419030600d53dbf1efa46ea4bdbf2291e44b6c53ec7a2",
+  "checkver": {
+    "github": "https://api.github.com/repos/Tencent/BrowserSkill/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"cli-v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v$version/bsk-v$version-x86_64-pc-windows-msvc.zip"
+  },
+  "bin": "bsk.exe"
 }

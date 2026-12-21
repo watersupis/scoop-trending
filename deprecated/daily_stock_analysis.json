@@ -4,5 +4,10 @@
   "homepage": "https://github.com/ZhuLinsen/daily_stock_analysis",
   "license": "MIT",
   "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/download/v3.23.0/daily-stock-analysis-windows-installer-v3.23.0.exe",
-  "hash": "sha256:c5eaf396fd45055bb787793be4c1221ec07164bdc559529c544e550d2e3cabdd"
+  "hash": "sha256:c5eaf396fd45055bb787793be4c1221ec07164bdc559529c544e550d2e3cabdd",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

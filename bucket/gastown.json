@@ -10,5 +10,6 @@
   },
   "autoupdate": {
     "url": "https://github.com/gastownhall/gastown/releases/download/v$version/gastown_$version_windows_amd64.zip"
-  }
+  },
+  "bin": "gt.exe"
 }

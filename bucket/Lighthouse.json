@@ -10,5 +10,6 @@
   },
   "autoupdate": {
     "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/$version/Lighthouse-Split-Rock-Bravo-Win64.zip"
-  }
+  },
+  "bin": "Lighthouse.exe"
 }

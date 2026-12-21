@@ -4,5 +4,10 @@
   "homepage": "https://github.com/vastsa/PI-Desktop",
   "license": "LGPL-3.0-only",
   "url": "https://github.com/vastsa/PI-Desktop/releases/download/v0.14.5/PI-Desktop-Setup-0.14.5.exe",
-  "hash": "sha256:91e1ac2d3176681617b95cae7a9c52c9d799d933eb9621ccd2bcc56f164e357d"
+  "hash": "sha256:91e1ac2d3176681617b95cae7a9c52c9d799d933eb9621ccd2bcc56f164e357d",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

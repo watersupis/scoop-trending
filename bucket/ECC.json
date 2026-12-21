@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/affaan-m/ECC/releases/download/v$version/ecc-universal-$version.tgz"
-  }
+  },
+  "extract_dir": "package",
+  "bin": "install.ps1"
 }

@@ -1,31 +1,31 @@
 {
-    "version": "0.8.7",
-    "description": "🧱 easy fast local-first microVM runtime and library",
-    "homepage": "https://github.com/superradcompany/microsandbox",
-    "license": "Apache-2.0",
-    "architecture": {
-        "arm64": {
-            "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-metrics-windows-aarch64.exe#/microsandbox.exe",
-            "hash": "17bb13a4a19bb42f3e81063ce9e05ed13d89f4e1b81d772914a3ef034f9937f1",
-            "bin": "microsandbox.exe"
-        },
-        "32bit": {
-            "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-metrics-windows-x86_64.exe#/microsandbox.exe",
-            "hash": "7dde8535def2861123ed93fb4baae0fb764093a982ae805d10cdf0705fdf61df",
-            "bin": "microsandbox.exe"
-        }
+  "version": "0.8.7",
+  "description": "\ud83e\uddf1 easy fast local-first microVM runtime and library",
+  "homepage": "https://github.com/superradcompany/microsandbox",
+  "license": "Apache-2.0",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-metrics-windows-aarch64.exe#/microsandbox.exe",
+      "hash": "17bb13a4a19bb42f3e81063ce9e05ed13d89f4e1b81d772914a3ef034f9937f1",
+      "bin": "microsandbox.exe"
     },
-    "checkver": {
-        "github": "https://github.com/superradcompany/microsandbox"
-    },
-    "autoupdate": {
-        "architecture": {
-            "arm64": {
-                "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/msb-metrics-windows-aarch64.exe#/microsandbox.exe"
-            },
-            "32bit": {
-                "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/msb-metrics-windows-x86_64.exe#/microsandbox.exe"
-            }
-        }
+    "64bit": {
+      "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-metrics-windows-x86_64.exe#/microsandbox.exe",
+      "hash": "7dde8535def2861123ed93fb4baae0fb764093a982ae805d10cdf0705fdf61df",
+      "bin": "microsandbox.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/superradcompany/microsandbox"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/msb-metrics-windows-aarch64.exe#/microsandbox.exe"
+      },
+      "64bit": {
+        "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/msb-metrics-windows-x86_64.exe#/microsandbox.exe"
+      }
+    }
+  }
 }

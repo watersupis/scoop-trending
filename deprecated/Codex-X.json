@@ -4,5 +4,11 @@
   "homepage": "https://github.com/yynxxxxx/Codex-X",
   "license": "MIT",
   "url": "https://github.com/yynxxxxx/Codex-X/releases/download/v0.3.20/Codex-X-0.3.20-windows-x64.msi",
-  "hash": "sha256:e0f2f172a31f860806a9714bab2e67eb38b85d525d7e5f0f569667cbeadfb152"
+  "hash": "sha256:e0f2f172a31f860806a9714bab2e67eb38b85d525d7e5f0f569667cbeadfb152",
+  "installer": {
+    "args": [
+      "/qn",
+      "/norestart"
+    ]
+  }
 }

@@ -1,0 +1,7 @@
+{
+  "version": "0.6.0",
+  "description": " ggml speech-to-text inference for 16+ model families",
+  "homepage": "https://github.com/handy-computer/transcribe.cpp",
+  "license": "MIT",
+  "architecture": {}
+}

@@ -1,32 +1,34 @@
 {
-    "version": "0.24.6",
-    "description": "Effortlessly compose, extend, and observe every service in real-time for the first time ever.",
-    "homepage": "https://github.com/iii-hq/iii",
-    "license": "unknown",
-    "architecture": {
-        "arm64": {
-            "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-aarch64-pc-windows-msvc.zip",
-            "hash": "8eca5e083abd2f62fbc00ec04524f882b63bd6f993d7e309cb2db1761a06cd3d"
-        },
-        "32bit": {
-            "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-i686-pc-windows-msvc.zip",
-            "hash": "6cd6dd8887ee65630b10e8b60357fb0f8017e865535ce3e9fa0d02c988a04ab6"
-        }
+  "version": "0.24.6",
+  "description": "Effortlessly compose, extend, and observe every service in real-time for the first time ever.",
+  "homepage": "https://github.com/iii-hq/iii",
+  "license": "unknown",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-aarch64-pc-windows-msvc.zip",
+      "hash": "8eca5e083abd2f62fbc00ec04524f882b63bd6f993d7e309cb2db1761a06cd3d",
+      "bin": "iii-console.exe"
     },
-    "checkver": {
-        "github": "https://api.github.com/repos/iii-hq/iii/releases?per_page=100",
-        "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
-        "regex": "iii/v(?<version>[\\d.]+)/iii-console-aarch64-pc-windows-msvc\\.zip",
-        "replace": "${version}"
-    },
-    "autoupdate": {
-        "architecture": {
-            "arm64": {
-                "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-console-aarch64-pc-windows-msvc.zip"
-            },
-            "32bit": {
-                "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-console-i686-pc-windows-msvc.zip"
-            }
-        }
+    "32bit": {
+      "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-i686-pc-windows-msvc.zip",
+      "hash": "6cd6dd8887ee65630b10e8b60357fb0f8017e865535ce3e9fa0d02c988a04ab6",
+      "bin": "iii-console.exe"
     }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/iii-hq/iii/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+    "regex": "iii/v(?<version>[\\d.]+)/iii-console-aarch64-pc-windows-msvc\\.zip",
+    "replace": "${version}"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-console-aarch64-pc-windows-msvc.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-console-i686-pc-windows-msvc.zip"
+      }
+    }
+  }
 }

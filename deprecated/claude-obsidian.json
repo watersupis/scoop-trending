@@ -1,0 +1,8 @@
+{
+  "version": "3.1.1",
+  "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal",
+  "homepage": "https://github.com/AgriciDaniel/claude-obsidian",
+  "license": "MIT",
+  "url": "https://github.com/AgriciDaniel/claude-obsidian/releases/download/v3.1.1/claude-obsidian-v3.1.1.zip",
+  "hash": "256c9b40913d5409fb092121ec60c70cabfb4710d61e4ea74af21a0f03797e19"
+}

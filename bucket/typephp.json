@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/swoole/typephp/releases/download/v$version/tpc_v$version_windows_x64.zip"
-  }
+  },
+  "extract_dir": "tpc_v0.6.6_windows_x64",
+  "bin": "php.exe"
 }

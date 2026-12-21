@@ -4,5 +4,10 @@
   "homepage": "https://github.com/kenn-io/agentsview",
   "license": "MIT",
   "url": "https://github.com/kenn-io/agentsview/releases/download/v0.32.1/AgentsView_0.32.1_x64-setup.exe",
-  "hash": "sha256:619b1c4a9f166230eab1569e6b146c1c8624fdaf13db1f0bc2e1190aa90c6108"
+  "hash": "sha256:619b1c4a9f166230eab1569e6b146c1c8624fdaf13db1f0bc2e1190aa90c6108",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
 }

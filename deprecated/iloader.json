@@ -1,0 +1,14 @@
+{
+  "version": "2.4.5",
+  "description": "User friendly sideloader",
+  "homepage": "https://github.com/nab138/iloader",
+  "license": "MIT",
+  "url": "https://github.com/nab138/iloader/releases/download/v2.4.5/iloader-windows-x64.exe#/iloader.exe",
+  "hash": "5aa357186a9dee86d3e52e876f38e1d33fd1f17add33aa4780129abdc221e833",
+  "bin": "iloader.exe",
+  "installer": {
+    "args": [
+      "/S"
+    ]
+  }
+}

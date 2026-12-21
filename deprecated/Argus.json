@@ -6,11 +6,21 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_arm64-setup.exe",
-      "hash": "sha256:484ab42f009af91e832ea0d91dd8c7fed69af8c88fb832115d1f0fcbe7350423"
+      "hash": "sha256:484ab42f009af91e832ea0d91dd8c7fed69af8c88fb832115d1f0fcbe7350423",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      }
     },
     "64bit": {
       "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_x64-setup.exe",
-      "hash": "sha256:8c77e69b1467583408d2921f0a025a4cd51c494456d05f90190c26233b3af918"
+      "hash": "sha256:8c77e69b1467583408d2921f0a025a4cd51c494456d05f90190c26233b3af918",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      }
     }
   }
 }

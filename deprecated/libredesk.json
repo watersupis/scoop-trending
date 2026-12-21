@@ -1,0 +1,7 @@
+{
+  "version": "2.10.0",
+  "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+  "homepage": "https://github.com/abhinavxd/libredesk",
+  "license": "AGPL-3.0-only",
+  "architecture": {}
+}

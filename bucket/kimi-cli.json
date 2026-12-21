@@ -1,29 +1,33 @@
 {
-    "version": "1.52.0",
-    "description": "Kimi Code CLI is your next CLI agent.",
-    "homepage": "https://github.com/MoonshotAI/kimi-cli",
-    "license": "Apache-2.0",
-    "architecture": {
-        "arm64": {
-            "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-aarch64-pc-windows-msvc-onedir.zip",
-            "hash": "cb727cafd48e1b5dc4ab80614dd95b24df46e57d2241f4f017362a53ca8b1c3a"
-        },
-        "32bit": {
-            "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-x86_64-pc-windows-msvc-onedir.zip",
-            "hash": "7c424b7ce9a2918091c1d37738c90b410d766107de7e46039922e7ffd5c3d09a"
-        }
+  "version": "1.52.0",
+  "description": "Kimi Code CLI is your next CLI agent.",
+  "homepage": "https://github.com/MoonshotAI/kimi-cli",
+  "license": "Apache-2.0",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-aarch64-pc-windows-msvc-onedir.zip",
+      "hash": "cb727cafd48e1b5dc4ab80614dd95b24df46e57d2241f4f017362a53ca8b1c3a",
+      "extract_dir": "kimi",
+      "bin": "kimi.exe"
     },
-    "checkver": {
-        "github": "https://github.com/MoonshotAI/kimi-cli"
-    },
-    "autoupdate": {
-        "architecture": {
-            "arm64": {
-                "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/$version/kimi-$version-aarch64-pc-windows-msvc-onedir.zip"
-            },
-            "32bit": {
-                "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/$version/kimi-$version-x86_64-pc-windows-msvc-onedir.zip"
-            }
-        }
+    "64bit": {
+      "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-x86_64-pc-windows-msvc-onedir.zip",
+      "hash": "7c424b7ce9a2918091c1d37738c90b410d766107de7e46039922e7ffd5c3d09a",
+      "extract_dir": "kimi",
+      "bin": "kimi.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/MoonshotAI/kimi-cli"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/$version/kimi-$version-aarch64-pc-windows-msvc-onedir.zip"
+      },
+      "64bit": {
+        "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/$version/kimi-$version-x86_64-pc-windows-msvc-onedir.zip"
+      }
+    }
+  }
 }

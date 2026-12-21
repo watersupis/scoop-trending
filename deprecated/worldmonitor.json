@@ -1,0 +1,7 @@
+{
+  "version": "2.5.23",
+  "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+  "homepage": "https://github.com/koala73/worldmonitor",
+  "license": "AGPL-3.0-only",
+  "architecture": {}
+}

@@ -1,0 +1,8 @@
+{
+  "version": "0.74.1",
+  "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+  "homepage": "https://github.com/google-gemini/gemini-cli",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.74.1/gemini-cli-bundle.zip",
+  "hash": "7d3c358a993cb526c96e18d50cbea5428f192f927dd349d5af9fde592ff3771b"
+}

@@ -10,5 +10,7 @@
   },
   "autoupdate": {
     "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/octop-$version.tar.gz"
-  }
+  },
+  "extract_dir": "octop-1.0.0",
+  "bin": "src/octop/infra/agents/experts/library/cvm-ai-doctor/skills/cvm-ai-doctor/scripts/quick_scan.ps1"
 }

@@ -1,14 +1,16 @@
 {
-    "version": "0.5.87",
-    "description": "The open source AI research agent.",
-    "homepage": "https://github.com/advaitpaliwal/feynman",
-    "license": "MIT",
-    "url": "https://github.com/advaitpaliwal/feynman/releases/download/v0.5.87/feynman-0.5.87-win32-x64.zip",
-    "hash": "aa6a0075d4577412eb4825fea2c276fa3c27b851ffa424dfdff0d7ac697d995a",
-    "checkver": {
-        "github": "https://github.com/advaitpaliwal/feynman"
-    },
-    "autoupdate": {
-        "url": "https://github.com/advaitpaliwal/feynman/releases/download/v$version/feynman-$version-win32-x64.zip"
-    }
+  "version": "0.5.87",
+  "description": "The open source AI research agent.",
+  "homepage": "https://github.com/advaitpaliwal/feynman",
+  "license": "MIT",
+  "url": "https://github.com/advaitpaliwal/feynman/releases/download/v0.5.87/feynman-0.5.87-win32-x64.zip",
+  "hash": "aa6a0075d4577412eb4825fea2c276fa3c27b851ffa424dfdff0d7ac697d995a",
+  "checkver": {
+    "github": "https://github.com/advaitpaliwal/feynman"
+  },
+  "autoupdate": {
+    "url": "https://github.com/advaitpaliwal/feynman/releases/download/v$version/feynman-$version-win32-x64.zip"
+  },
+  "extract_dir": "feynman-0.3.48-win32-x64",
+  "bin": "node/node.exe"
 }

@@ -1,31 +1,33 @@
 {
-    "version": "0.0.71",
-    "description": "A coding agent for low-cost models",
-    "homepage": "https://github.com/openinterpreter/openinterpreter",
-    "license": "Apache-2.0",
-    "architecture": {
-        "arm64": {
-            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "95482bbc8f78cc1594721b9fadc792a92dcc6efc2ef521da11e8a9cd10dc65de"
-        },
-        "32bit": {
-            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "c0abefdaa4ab59672b7e2d2a768f526e428976c1b5ed9f8b558ab17f2e809114"
-        }
+  "version": "0.0.71",
+  "description": "A coding agent for low-cost models",
+  "homepage": "https://github.com/openinterpreter/openinterpreter",
+  "license": "Apache-2.0",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz",
+      "hash": "95482bbc8f78cc1594721b9fadc792a92dcc6efc2ef521da11e8a9cd10dc65de",
+      "bin": "bin/i.exe"
     },
-    "checkver": {
-        "github": "https://api.github.com/repos/openinterpreter/openinterpreter/releases?per_page=100",
-        "jsonpath": "$[?(@.prerelease == false)].tag_name",
-        "regex": "\"rust-v([\\d.]+)\""
-    },
-    "autoupdate": {
-        "architecture": {
-            "arm64": {
-                "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v$version/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz"
-            },
-            "32bit": {
-                "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v$version/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz"
-            }
-        }
+    "64bit": {
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz",
+      "hash": "c0abefdaa4ab59672b7e2d2a768f526e428976c1b5ed9f8b558ab17f2e809114",
+      "bin": "bin/i.exe"
     }
+  },
+  "checkver": {
+    "github": "https://api.github.com/repos/openinterpreter/openinterpreter/releases?per_page=100",
+    "jsonpath": "$[?(@.prerelease == false)].tag_name",
+    "regex": "\"rust-v([\\d.]+)\""
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v$version/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz"
+      },
+      "64bit": {
+        "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v$version/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz"
+      }
+    }
+  }
 }

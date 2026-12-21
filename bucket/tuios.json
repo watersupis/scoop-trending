@@ -1,29 +1,31 @@
 {
-    "version": "0.13.3",
-    "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this rep",
-    "homepage": "https://github.com/Gaurav-Gosain/tuios",
-    "license": "MIT",
-    "architecture": {
-        "arm64": {
-            "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/sketch_0.13.3_Windows_arm64.tar.gz",
-            "hash": "ba84fd0fed01335fa8b394f771c8ba0e03654129e516aae96fffa5873665faa8"
-        },
-        "32bit": {
-            "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/sketch_0.13.3_Windows_x86_64.tar.gz",
-            "hash": "8f07794aacf4dc18caec7d080f8a5cf34488438e3bb5a3d3dc4d445fdd85b28a"
-        }
+  "version": "0.13.3",
+  "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this rep",
+  "homepage": "https://github.com/Gaurav-Gosain/tuios",
+  "license": "MIT",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/sketch_0.13.3_Windows_arm64.tar.gz",
+      "hash": "ba84fd0fed01335fa8b394f771c8ba0e03654129e516aae96fffa5873665faa8",
+      "bin": "sketch.exe"
     },
-    "checkver": {
-        "github": "https://github.com/Gaurav-Gosain/tuios"
-    },
-    "autoupdate": {
-        "architecture": {
-            "arm64": {
-                "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v$version/sketch_$version_Windows_arm64.tar.gz"
-            },
-            "32bit": {
-                "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v$version/sketch_$version_Windows_x86_64.tar.gz"
-            }
-        }
+    "64bit": {
+      "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/sketch_0.13.3_Windows_x86_64.tar.gz",
+      "hash": "8f07794aacf4dc18caec7d080f8a5cf34488438e3bb5a3d3dc4d445fdd85b28a",
+      "bin": "sketch.exe"
     }
+  },
+  "checkver": {
+    "github": "https://github.com/Gaurav-Gosain/tuios"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v$version/sketch_$version_Windows_arm64.tar.gz"
+      },
+      "64bit": {
+        "url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v$version/sketch_$version_Windows_x86_64.tar.gz"
+      }
+    }
+  }
 }

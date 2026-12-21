@@ -6,11 +6,21 @@
   "architecture": {
     "arm64": {
       "url": "https://github.com/viarotel-org/escrcpy/releases/download/v3.2.0/Escrcpy-3.2.0-win-setup-arm64.exe",
-      "hash": "sha256:7dc1ef43b7617e5f2f6de658914426344f817e76ff4e239639e894136414767e"
+      "hash": "sha256:8fe6d0c7f4319708ef0cd9c38cefabb74e57f9f56998868491b3d381e6dae7ee",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      }
     },
     "64bit": {
       "url": "https://github.com/viarotel-org/escrcpy/releases/download/v3.2.0/Escrcpy-3.2.0-win-setup-x64.exe",
-      "hash": "sha256:48c5d4229a298104930f4d32be28a7f016615ee67b1904041cb0072c2bad67a1"
+      "hash": "sha256:48c5d4229a298104930f4d32be28a7f016615ee67b1904041cb0072c2bad67a1",
+      "installer": {
+        "args": [
+          "/S"
+        ]
+      }
     }
   }
 }
