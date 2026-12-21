@@ -1,14 +1,14 @@
 {
-  "version": "0.7.6",
-  "description": "The personal finance app for everyone (by everyone)",
-  "homepage": "https://github.com/we-promise/sure",
-  "license": "AGPL-3.0-only",
-  "url": "https://github.com/we-promise/sure/releases/download/v0.7.6/sure-0.7.6.tgz",
-  "hash": "sha256:e92b9ab00b014c0b9a609270181ae79106e81c4c2805231085a77a5ed4b55538",
-  "checkver": {
-    "github": "https://github.com/we-promise/sure"
-  },
-  "autoupdate": {
-    "url": "https://github.com/we-promise/sure/releases/download/v$version/sure-$version.tgz"
-  }
+    "version": "2026.12.9",
+    "description": "The personal finance app for everyone (by everyone)",
+    "homepage": "https://github.com/we-promise/sure",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/we-promise/sure/releases/download/v2026.12.9/sure-2026.12.9.tgz",
+    "hash": "186688613280e1e36431e5b51100781e4ce49cb20f1679d255209136b12ea058",
+    "checkver": {
+        "github": "https://github.com/we-promise/sure"
+    },
+    "autoupdate": {
+        "url": "https://github.com/we-promise/sure/releases/download/v$version/sure-$version.tgz"
+    }
 }
