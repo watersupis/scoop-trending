@@ -1,14 +1,14 @@
 {
-  "version": "0.8.1",
-  "description": "High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph \u2014 average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary",
-  "homepage": "https://github.com/DeusData/codebase-memory-mcp",
-  "license": "MIT",
-  "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.8.1/codebase-memory-mcp-ui-windows-amd64.zip",
-  "hash": "sha256:3219a73ef6e7907efcfa070cef88e39d2a020b6ebd98fc6a8963f704ac7a72c7",
-  "checkver": {
-    "github": "https://github.com/DeusData/codebase-memory-mcp"
-  },
-  "autoupdate": {
-    "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v$version/codebase-memory-mcp-ui-windows-amd64.zip"
-  }
+    "version": "0.13.0",
+    "description": "High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary",
+    "homepage": "https://github.com/DeusData/codebase-memory-mcp",
+    "license": "MIT",
+    "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-ui-windows-amd64.zip",
+    "hash": "8b73424bf60e94f74ab8a87476d69f999c6285400ef9e3e42cf391e7ad5f5f1e",
+    "checkver": {
+        "github": "https://github.com/DeusData/codebase-memory-mcp"
+    },
+    "autoupdate": {
+        "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v$version/codebase-memory-mcp-ui-windows-amd64.zip"
+    }
 }
