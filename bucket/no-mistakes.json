@@ -1,29 +1,29 @@
 {
-  "version": "1.30.1",
-  "description": "git push no-mistakes",
-  "homepage": "https://github.com/kunchenguid/no-mistakes",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v1.30.1/no-mistakes-v1.30.1-windows-amd64.zip",
-      "hash": "sha256:6d324e16b1ef51c0ba8ca0073bf839e91d790566d36d40011c49199da1201694"
-    },
-    "arm64": {
-      "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v1.30.1/no-mistakes-v1.30.1-windows-arm64.zip",
-      "hash": "sha256:11ec1108dc22b4a19c01db72ef368ac56dfa16488bf0079ace3d1c0cca530579"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/kunchenguid/no-mistakes"
-  },
-  "autoupdate": {
+    "version": "1.106.1",
+    "description": "git push no-mistakes",
+    "homepage": "https://github.com/kunchenguid/no-mistakes",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v$version/no-mistakes-v$version-windows-amd64.zip"
-      },
-      "arm64": {
-        "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v$version/no-mistakes-v$version-windows-arm64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-amd64.zip",
+            "hash": "78e17f98e9d9448368ce126f34101f01ca43f55d5797e3f55f5e11aadd175bef"
+        },
+        "arm64": {
+            "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-arm64.zip",
+            "hash": "69a95132ae0140e8d15878657e9bc3ba9c555d9aa49b37c640f5115fb67af5a8"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/kunchenguid/no-mistakes"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v$version/no-mistakes-v$version-windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/kunchenguid/no-mistakes/releases/download/v$version/no-mistakes-v$version-windows-arm64.zip"
+            }
+        }
     }
-  }
 }
