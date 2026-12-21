@@ -1,36 +1,36 @@
 {
-  "version": "10.5.0",
-  "description": "Easily and securely send things from one computer to another :crocodile: :package:",
-  "homepage": "https://github.com/schollz/croc",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/schollz/croc/releases/download/v10.5.0/croc_v10.5.0_DragonFlyBSD-64bit.tar.gz",
-      "hash": "sha256:adb1fc7538ad4332e8d2d1a4fd0640d58cf2058cb2b71635bcd90f9829c31188"
-    },
-    "32bit": {
-      "url": "https://github.com/schollz/croc/releases/download/v10.5.0/croc_v10.5.0_NetBSD-32bit.tar.gz",
-      "hash": "sha256:8f7b92df6408baa12cf2e5783e8efc7ae4a55827c32e645320b61d809c6da76f"
-    },
-    "arm64": {
-      "url": "https://github.com/schollz/croc/releases/download/v10.5.0/croc_v10.5.0_NetBSD-ARM64.tar.gz",
-      "hash": "sha256:ecbc1b313227d8ec9cf00b7a5291f78160b02ed9843d8f68bd91827edf4dd496"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/schollz/croc"
-  },
-  "autoupdate": {
+    "version": "11.7.4",
+    "description": "Easily and securely send things from one computer to another :crocodile: :package:",
+    "homepage": "https://github.com/schollz/croc",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_DragonFlyBSD-64bit.tar.gz"
-      },
-      "32bit": {
-        "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_NetBSD-32bit.tar.gz"
-      },
-      "arm64": {
-        "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_NetBSD-ARM64.tar.gz"
-      }
+        "64bit": {
+            "url": "https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_DragonFlyBSD-64bit.tar.gz",
+            "hash": "40452f3241ad2f7b8d96ce1becf7e39704ca7d4c0c33c6689a0a90a2600d2620"
+        },
+        "32bit": {
+            "url": "https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_NetBSD-32bit.tar.gz",
+            "hash": "79f702476b7693e1ccc7ac557f2e8d19a0fd9e4b23843fc3e2372abdd6567a1b"
+        },
+        "arm64": {
+            "url": "https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_NetBSD-ARM64.tar.gz",
+            "hash": "9690c03d21fd322c7cd101a7b4cdfef0f2c6457e37b538f1a47fd7517acbc057"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/schollz/croc"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_DragonFlyBSD-64bit.tar.gz"
+            },
+            "32bit": {
+                "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_NetBSD-32bit.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/schollz/croc/releases/download/v$version/croc_v$version_NetBSD-ARM64.tar.gz"
+            }
+        }
     }
-  }
 }
