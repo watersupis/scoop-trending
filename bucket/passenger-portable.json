@@ -1,29 +1,29 @@
 {
-  "version": "0.5.7",
-  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia a",
-  "homepage": "https://github.com/Zaneris/passenger",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-arm64-portable.zip",
-      "hash": "sha256:a477723f591d0297d36141675236f47326ac83682f6386d28b9b933cb821e525"
-    },
-    "64bit": {
-      "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-x64-portable.zip",
-      "hash": "sha256:5c3d5a0731c4274ffc8220aab432409c628782bbeb1e345b44878ba673b740d5"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/Zaneris/passenger"
-  },
-  "autoupdate": {
+    "version": "0.5.8",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia a",
+    "homepage": "https://github.com/Zaneris/passenger",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-arm64-portable.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-x64-portable.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.8/Passenger-windows-arm64-portable.zip",
+            "hash": "bf60bf06c47bd2a70c8f485c75c366502b7d158f02f2c4025a6b396624cb676c"
+        },
+        "64bit": {
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.8/Passenger-windows-x64-portable.zip",
+            "hash": "2b9a69fb55902893e31d873b0c638e8fa3e35066e7aebfcacf7d36f677bacdd0"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Zaneris/passenger"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-arm64-portable.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-x64-portable.zip"
+            }
+        }
     }
-  }
 }
