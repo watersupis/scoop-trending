@@ -1,14 +1,14 @@
 {
-  "version": "2.10.0",
-  "description": "Any agent Skill: generate beautiful architecture diagrams with dark/light theme toggle and PNG/JPEG/WebP/SVG export",
-  "homepage": "https://github.com/tt-a1i/archify",
-  "license": "Apache-2.0",
-  "url": "https://github.com/tt-a1i/archify/releases/download/v2.10.0/archify.zip",
-  "hash": "sha256:40ba10f476067a7f0494a8cb3a254eda28c0d9bc962d8e06119850f98f72d348",
-  "checkver": {
-    "github": "https://github.com/tt-a1i/archify"
-  },
-  "autoupdate": {
-    "url": "https://github.com/tt-a1i/archify/releases/download/v$version/archify.zip"
-  }
+    "version": "3.4.0",
+    "description": "Any agent Skill: generate beautiful architecture diagrams with dark/light theme toggle and PNG/JPEG/WebP/SVG export",
+    "homepage": "https://github.com/tt-a1i/archify",
+    "license": "Apache-2.0",
+    "url": "https://github.com/tt-a1i/archify/releases/download/v3.4.0/archify.zip",
+    "hash": "559015d0ad1e863ad381d6fe42c0b7362a966a5d3ac41b161681603213dfa799",
+    "checkver": {
+        "github": "https://github.com/tt-a1i/archify"
+    },
+    "autoupdate": {
+        "url": "https://github.com/tt-a1i/archify/releases/download/v$version/archify.zip"
+    }
 }
