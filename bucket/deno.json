@@ -1,36 +1,36 @@
 {
-  "version": "2.9.4",
-  "description": "A modern runtime for JavaScript and TypeScript.",
-  "homepage": "https://github.com/denoland/deno",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.4/deno-aarch64-pc-windows-msvc.zip",
-      "hash": "sha256:7c8c94a603c7de90a4c41fa9b87d31bc9d3c91fb84af65dadacc8cdd97d365d4"
-    },
-    "32bit": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.4/deno-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:68ed08b05c56cf887e9aa509947dc3f468f7e12f47a13e5c1abd51d46d1453ef"
-    },
-    "64bit": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.4/deno_src.tar.gz",
-      "hash": "sha256:95f9d8361809f2d2f3ee2d8a6955951dcf96c2f4bbeb540c2d6fdd9363e6dc94"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/denoland/deno"
-  },
-  "autoupdate": {
+    "version": "2.9.9",
+    "description": "A modern runtime for JavaScript and TypeScript.",
+    "homepage": "https://github.com/denoland/deno",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/denoland/deno/releases/download/v$version/deno-aarch64-pc-windows-msvc.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/denoland/deno/releases/download/v$version/deno-x86_64-pc-windows-msvc.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/denoland/deno/releases/download/v$version/deno_src.tar.gz"
-      }
+        "arm64": {
+            "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-pc-windows-msvc.zip",
+            "hash": "ff26a561821d20dde72a982a69d5db2dfc70cec75abdfdf620666f4f076d9d41"
+        },
+        "32bit": {
+            "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
+            "hash": "efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade"
+        },
+        "64bit": {
+            "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz",
+            "hash": "c48174b9df60e734a2748b8c3b12d2302b26ab83675b2d1a7f1d79ac1b9edf01"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/denoland/deno"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/denoland/deno/releases/download/v$version/deno-aarch64-pc-windows-msvc.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/denoland/deno/releases/download/v$version/deno-x86_64-pc-windows-msvc.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/denoland/deno/releases/download/v$version/deno_src.tar.gz"
+            }
+        }
     }
-  }
 }
