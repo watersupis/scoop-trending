@@ -1,32 +1,32 @@
 {
-  "version": "3.7.6",
-  "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
-  "homepage": "https://github.com/akitaonrails/ai-memory",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.6/ai-memory-hooks.tar.gz",
-      "hash": "37a166617598f22a19b194c86a2ea5a1d0548382f8beff57ae2c11e8c02d89b0",
-      "extract_dir": "hooks",
-      "bin": "lib/ai-memory-hook.ps1"
-    },
-    "32bit": {
-      "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.6/ai-memory-windows-x86_64.zip",
-      "hash": "ba0868724c3dcecf2a9ae37cc24b09a47915d3b894a3d7189930e0ad200673e3",
-      "bin": "ai-memory.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/akitaonrails/ai-memory"
-  },
-  "autoupdate": {
+    "version": "3.7.6",
+    "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+    "homepage": "https://github.com/akitaonrails/ai-memory",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/akitaonrails/ai-memory/releases/download/v$version/ai-memory-hooks.tar.gz"
-      },
-      "32bit": {
-        "url": "https://github.com/akitaonrails/ai-memory/releases/download/v$version/ai-memory-windows-x86_64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.6/ai-memory-hooks.tar.gz",
+            "hash": "37a166617598f22a19b194c86a2ea5a1d0548382f8beff57ae2c11e8c02d89b0",
+            "extract_dir": "hooks",
+            "bin": "lib/ai-memory-hook.ps1"
+        },
+        "32bit": {
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.6/ai-memory-windows-x86_64.zip",
+            "hash": "ba0868724c3dcecf2a9ae37cc24b09a47915d3b894a3d7189930e0ad200673e3",
+            "bin": "ai-memory.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/akitaonrails/ai-memory"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/akitaonrails/ai-memory/releases/download/v$version/ai-memory-hooks.tar.gz"
+            },
+            "32bit": {
+                "url": "https://github.com/akitaonrails/ai-memory/releases/download/v$version/ai-memory-windows-x86_64.zip"
+            }
+        }
     }
-  }
 }

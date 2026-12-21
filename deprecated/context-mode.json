@@ -1,8 +1,8 @@
 {
-  "version": "2.2.23",
-  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-  "homepage": "https://github.com/mksglu/context-mode",
-  "license": "Elastic-2.0",
-  "url": "https://github.com/mksglu/context-mode/releases/download/v2.2.23/context-mode.tar.gz",
-  "hash": "6705040dc0309df6e4b33eec2eb60faf224071586d898f14425c2b7b73fa4279"
+    "version": "2.2.23",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+    "homepage": "https://github.com/mksglu/context-mode",
+    "license": "Elastic-2.0",
+    "url": "https://github.com/mksglu/context-mode/releases/download/v2.2.23/context-mode.tar.gz",
+    "hash": "6705040dc0309df6e4b33eec2eb60faf224071586d898f14425c2b7b73fa4279"
 }

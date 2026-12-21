@@ -1,33 +1,33 @@
 {
-  "version": "2.6.11",
-  "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
-  "homepage": "https://github.com/biomejs/biome",
-  "license": "MIT OR Apache-2.0",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-arm64.exe#/biome.exe",
-      "hash": "ff540c335813319ad8e1b6f060b29aada0868199ba3f2d4ccc8a0f348289a186",
-      "bin": "biome.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-x64.exe#/biome.exe",
-      "hash": "e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07",
-      "bin": "biome.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://api.github.com/repos/biomejs/biome/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"@biomejs/biome@([\\d.]+)\""
-  },
-  "autoupdate": {
+    "version": "2.6.11",
+    "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+    "homepage": "https://github.com/biomejs/biome",
+    "license": "MIT OR Apache-2.0",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%40$version/biome-win32-arm64.exe#/biome.exe"
-      },
-      "64bit": {
-        "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%40$version/biome-win32-x64.exe#/biome.exe"
-      }
+        "arm64": {
+            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-arm64.exe#/biome.exe",
+            "hash": "ff540c335813319ad8e1b6f060b29aada0868199ba3f2d4ccc8a0f348289a186",
+            "bin": "biome.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-x64.exe#/biome.exe",
+            "hash": "e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07",
+            "bin": "biome.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/biomejs/biome/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"@biomejs/biome@([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%40$version/biome-win32-arm64.exe#/biome.exe"
+            },
+            "64bit": {
+                "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%40$version/biome-win32-x64.exe#/biome.exe"
+            }
+        }
     }
-  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": "2.3.0",
-  "description": "The best browser for both you and your AI agents work in parallel.",
-  "homepage": "https://github.com/citrolabs/ego-lite",
-  "license": "MIT",
-  "url": "https://github.com/citrolabs/ego-lite/releases/download/v2.3.0/ego-browser-v2.3.0.zip",
-  "hash": "0f4ad8bade2472d3141d9e580ebfeda617644628ca7a4bc516351f2b27f7747a"
+    "version": "2.3.0",
+    "description": "The best browser for both you and your AI agents work in parallel.",
+    "homepage": "https://github.com/citrolabs/ego-lite",
+    "license": "MIT",
+    "url": "https://github.com/citrolabs/ego-lite/releases/download/v2.3.0/ego-browser-v2.3.0.zip",
+    "hash": "0f4ad8bade2472d3141d9e580ebfeda617644628ca7a4bc516351f2b27f7747a"
 }

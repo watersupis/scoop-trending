@@ -1,16 +1,17 @@
 {
-  "version": "0.1.15",
-  "description": " Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels",
-  "homepage": "https://github.com/tile-ai/tilelang",
-  "license": "MIT",
-  "url": "https://github.com/tile-ai/tilelang/releases/download/v0.1.15/tilelang-0.1.15.tar.gz",
-  "hash": "sha256:941f452f689a8df006446312b3dbcd23f85cc398edde3fdf57df30669f7ac5a8",
-  "checkver": {
-    "github": "https://github.com/tile-ai/tilelang"
-  },
-  "autoupdate": {
-    "url": "https://github.com/tile-ai/tilelang/releases/download/v$version/tilelang-$version.tar.gz"
-  },
-  "extract_dir": "tilelang-0.1.15",
-  "bin": "docs/make.bat"
+    "version": "0.1.15",
+    "description": " Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels",
+    "homepage": "https://github.com/tile-ai/tilelang",
+    "license": "MIT",
+    "url": "https://github.com/tile-ai/tilelang/releases/download/v0.1.15/tilelang-0.1.15.tar.gz",
+    "hash": "sha256:941f452f689a8df006446312b3dbcd23f85cc398edde3fdf57df30669f7ac5a8",
+    "checkver": {
+        "github": "https://github.com/tile-ai/tilelang"
+    },
+    "autoupdate": {
+        "url": "https://github.com/tile-ai/tilelang/releases/download/v$version/tilelang-$version.tar.gz",
+        "extract_dir": "tilelang-$version"
+    },
+    "extract_dir": "tilelang-0.1.15",
+    "bin": "docs/make.bat"
 }

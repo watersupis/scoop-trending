@@ -1,24 +1,24 @@
 {
-  "version": "0.1.17",
-  "description": "",
-  "homepage": "https://github.com/pingdotgg/t3code",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-arm64.zip",
-      "hash": "2cf1599e22c948f8c1a75cb3776fbb6b9f08c648ab62803cba1afc6e503e80b1",
-      "extract_dir": "T3 Code (Alpha).app",
-      "bin": "Contents/Resources/app.asar.unpacked/node_modules/@react-native/gradle-plugin/gradlew.bat"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/pingdotgg/t3code"
-  },
-  "autoupdate": {
+    "version": "0.1.17",
+    "description": "",
+    "homepage": "https://github.com/pingdotgg/t3code",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-arm64.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-arm64.zip",
+            "hash": "2cf1599e22c948f8c1a75cb3776fbb6b9f08c648ab62803cba1afc6e503e80b1",
+            "extract_dir": "T3 Code (Alpha).app",
+            "bin": "Contents/Resources/app.asar.unpacked/node_modules/@react-native/gradle-plugin/gradlew.bat"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/pingdotgg/t3code"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-arm64.zip"
+            }
+        }
     }
-  }
 }

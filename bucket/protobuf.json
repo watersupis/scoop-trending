@@ -1,24 +1,25 @@
 {
-  "version": "37.1",
-  "description": "Protocol Buffers - Google's data interchange format",
-  "homepage": "https://github.com/protocolbuffers/protobuf",
-  "license": "BSD-3-Clause",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protobuf-37.1.bazel.tar.gz",
-      "hash": "d2ebd05d3f24a2cd1bb6bacabbfce39661a0b850465edb8eed76d3ea612e192e",
-      "extract_dir": "protobuf-35.1",
-      "bin": "appveyor.bat"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/protocolbuffers/protobuf"
-  },
-  "autoupdate": {
+    "version": "37.1",
+    "description": "Protocol Buffers - Google's data interchange format",
+    "homepage": "https://github.com/protocolbuffers/protobuf",
+    "license": "BSD-3-Clause",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v$version/protobuf-$version.bazel.tar.gz"
-      }
+        "64bit": {
+            "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protobuf-37.1.bazel.tar.gz",
+            "hash": "d2ebd05d3f24a2cd1bb6bacabbfce39661a0b850465edb8eed76d3ea612e192e",
+            "extract_dir": "protobuf-37.1",
+            "bin": "appveyor.bat"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/protocolbuffers/protobuf"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/protocolbuffers/protobuf/releases/download/v$version/protobuf-$version.bazel.tar.gz",
+                "extract_dir": "protobuf-$version"
+            }
+        }
     }
-  }
 }

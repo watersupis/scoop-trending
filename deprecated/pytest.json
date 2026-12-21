@@ -1,9 +1,9 @@
 {
-  "version": "9.2.0",
-  "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
-  "homepage": "https://github.com/pytest-dev/pytest",
-  "license": "MIT",
-  "url": "https://github.com/pytest-dev/pytest/releases/download/9.2.0/pytest-9.2.0.tar.gz",
-  "hash": "97c4f3b1f3c7414aa36465e09b8220f1d03627993bd51b1282e193753c80557b",
-  "extract_dir": "pytest-9.1.0"
+    "version": "9.2.0",
+    "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
+    "homepage": "https://github.com/pytest-dev/pytest",
+    "license": "MIT",
+    "url": "https://github.com/pytest-dev/pytest/releases/download/9.2.0/pytest-9.2.0.tar.gz",
+    "hash": "97c4f3b1f3c7414aa36465e09b8220f1d03627993bd51b1282e193753c80557b",
+    "extract_dir": "pytest-9.1.0"
 }

@@ -1,24 +1,24 @@
 {
-  "version": "0.11.1",
-  "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
-  "homepage": "https://github.com/n8n-io/nod",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.11.1/nod-Runtime-win32-x64.tar.gz",
-      "hash": "7f72fac57c12eeaf7a53b0abb2d1c12c73b1ffdd7840b91b6221cb3ebc429a1c"
-    }
-  },
-  "checkver": {
-    "github": "https://api.github.com/repos/n8n-io/nod/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"nod-v([\\d.]+)\""
-  },
-  "autoupdate": {
+    "version": "0.11.1",
+    "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
+    "homepage": "https://github.com/n8n-io/nod",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/n8n-io/nod/releases/download/nod-v$version/nod-Runtime-win32-x64.tar.gz"
-      }
+        "64bit": {
+            "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.11.1/nod-Runtime-win32-x64.tar.gz",
+            "hash": "7f72fac57c12eeaf7a53b0abb2d1c12c73b1ffdd7840b91b6221cb3ebc429a1c"
+        }
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/n8n-io/nod/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"nod-v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/n8n-io/nod/releases/download/nod-v$version/nod-Runtime-win32-x64.tar.gz"
+            }
+        }
     }
-  }
 }

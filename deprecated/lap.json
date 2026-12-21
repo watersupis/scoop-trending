@@ -1,7 +1,7 @@
 {
-  "version": "0.4.2",
-  "description": "An offline-first photo manager for large local libraries",
-  "homepage": "https://github.com/julyx10/lap",
-  "license": "GPL-3.0-only",
-  "architecture": {}
+    "version": "0.4.2",
+    "description": "An offline-first photo manager for large local libraries",
+    "homepage": "https://github.com/julyx10/lap",
+    "license": "GPL-3.0-only",
+    "architecture": {}
 }

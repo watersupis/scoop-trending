@@ -1,16 +1,17 @@
 {
-  "version": "0.7.2",
-  "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-  "homepage": "https://github.com/BaaRai/ARTEX",
-  "license": "AGPL-3.0-only",
-  "url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.2/artex-0.7.2-windows-amd64.zip",
-  "hash": "96fcc91162468d4a1c6d53594b11dc5d17817d100e5e08bd04f6b765652dc1ef",
-  "checkver": {
-    "github": "https://github.com/BaaRai/ARTEX"
-  },
-  "autoupdate": {
-    "url": "https://github.com/BaaRai/ARTEX/releases/download/v$version/artex-$version-windows-amd64.zip"
-  },
-  "extract_dir": "artex-0.7.1-windows-amd64",
-  "bin": "artex.exe"
+    "version": "0.7.2",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "homepage": "https://github.com/BaaRai/ARTEX",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.2/artex-0.7.2-windows-amd64.zip",
+    "hash": "96fcc91162468d4a1c6d53594b11dc5d17817d100e5e08bd04f6b765652dc1ef",
+    "checkver": {
+        "github": "https://github.com/BaaRai/ARTEX"
+    },
+    "autoupdate": {
+        "url": "https://github.com/BaaRai/ARTEX/releases/download/v$version/artex-$version-windows-amd64.zip",
+        "extract_dir": "artex-$version-windows-amd64"
+    },
+    "extract_dir": "artex-0.7.2-windows-amd64",
+    "bin": "artex.exe"
 }

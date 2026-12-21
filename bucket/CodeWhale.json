@@ -1,15 +1,15 @@
 {
-  "version": "0.10.5",
-  "description": "DeepSeek + MiMo coding agent in terminal",
-  "homepage": "https://github.com/Hmbown/CodeWhale",
-  "license": "MIT",
-  "url": "https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe#/CodeWhale.exe",
-  "hash": "61045c29b3d73ae6be5d847c37bdfef1ab995eb96544016cbb312892563440bc",
-  "bin": "CodeWhale.exe",
-  "checkver": {
-    "github": "https://github.com/Hmbown/CodeWhale"
-  },
-  "autoupdate": {
-    "url": "https://github.com/Hmbown/CodeWhale/releases/download/v$version/codewhale-tui-windows-x64.exe#/CodeWhale.exe"
-  }
+    "version": "0.10.5",
+    "description": "DeepSeek + MiMo coding agent in terminal",
+    "homepage": "https://github.com/Hmbown/CodeWhale",
+    "license": "MIT",
+    "url": "https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe#/CodeWhale.exe",
+    "hash": "61045c29b3d73ae6be5d847c37bdfef1ab995eb96544016cbb312892563440bc",
+    "bin": "CodeWhale.exe",
+    "checkver": {
+        "github": "https://github.com/Hmbown/CodeWhale"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Hmbown/CodeWhale/releases/download/v$version/codewhale-tui-windows-x64.exe#/CodeWhale.exe"
+    }
 }

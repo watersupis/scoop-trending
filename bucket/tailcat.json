@@ -1,31 +1,31 @@
 {
-  "version": "0.8.0",
-  "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-  "homepage": "https://github.com/tailscale/tailcat",
-  "license": "BSD-3-Clause",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/tailscale/tailcat/releases/download/v0.8.0/tailcat_0.8.0_windows_amd64.zip",
-      "hash": "55d8c33f474fb2ecac31bc433ab9d713844e2bf80605737b1de9448ada747243",
-      "bin": "tailcat.exe"
-    },
-    "arm64": {
-      "url": "https://github.com/tailscale/tailcat/releases/download/v0.8.0/tailcat_0.8.0_windows_arm64.zip",
-      "hash": "1bb88a250ba02a12b4d07cdd372cb8465991ef7dc85f2af1b5b3f649956344eb",
-      "bin": "tailcat.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/tailscale/tailcat"
-  },
-  "autoupdate": {
+    "version": "0.8.0",
+    "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+    "homepage": "https://github.com/tailscale/tailcat",
+    "license": "BSD-3-Clause",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/tailscale/tailcat/releases/download/v$version/tailcat_$version_windows_amd64.zip"
-      },
-      "arm64": {
-        "url": "https://github.com/tailscale/tailcat/releases/download/v$version/tailcat_$version_windows_arm64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/tailscale/tailcat/releases/download/v0.8.0/tailcat_0.8.0_windows_amd64.zip",
+            "hash": "55d8c33f474fb2ecac31bc433ab9d713844e2bf80605737b1de9448ada747243",
+            "bin": "tailcat.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/tailscale/tailcat/releases/download/v0.8.0/tailcat_0.8.0_windows_arm64.zip",
+            "hash": "1bb88a250ba02a12b4d07cdd372cb8465991ef7dc85f2af1b5b3f649956344eb",
+            "bin": "tailcat.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/tailscale/tailcat"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/tailscale/tailcat/releases/download/v$version/tailcat_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/tailscale/tailcat/releases/download/v$version/tailcat_$version_windows_arm64.zip"
+            }
+        }
     }
-  }
 }

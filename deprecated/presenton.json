@@ -1,14 +1,14 @@
 {
-  "version": "0.9.13-beta",
-  "description": "Open-Source AI Presentation Generator and API (Gamma, Beautiful AI, Decktopus Alternative)",
-  "homepage": "https://github.com/presenton/presenton",
-  "license": "Apache-2.0",
-  "url": "https://github.com/presenton/presenton/releases/download/electron-v0.9.13-beta/Presenton-0.9.13-beta.exe#/presenton.exe",
-  "hash": "f7f73da7bf1b6413af7c9bcb8a42e45322ff7f0e0ff92c89faf36b0c036801aa",
-  "bin": "presenton.exe",
-  "installer": {
-    "args": [
-      "/S"
-    ]
-  }
+    "version": "0.9.13-beta",
+    "description": "Open-Source AI Presentation Generator and API (Gamma, Beautiful AI, Decktopus Alternative)",
+    "homepage": "https://github.com/presenton/presenton",
+    "license": "Apache-2.0",
+    "url": "https://github.com/presenton/presenton/releases/download/electron-v0.9.13-beta/Presenton-0.9.13-beta.exe#/presenton.exe",
+    "hash": "f7f73da7bf1b6413af7c9bcb8a42e45322ff7f0e0ff92c89faf36b0c036801aa",
+    "bin": "presenton.exe",
+    "installer": {
+        "args": [
+            "/S"
+        ]
+    }
 }

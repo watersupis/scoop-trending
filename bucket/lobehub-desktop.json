@@ -1,16 +1,17 @@
 {
-  "version": "2.3.11",
-  "description": "\ud83e\udd2f LobeHub is your Chief Agent Operator, organizing your agents into 7\u00d724 operations by hiring, scheduling, and reporting on your entire AI team.",
-  "homepage": "https://github.com/lobehub/lobehub",
-  "license": "unknown",
-  "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.11/lobehub-desktop-2.3.11.tar.gz",
-  "hash": "306adabf9089354750b7b58cca62bc71528a08d440aa5c8fcb5c778dc8b2a50b",
-  "checkver": {
-    "github": "https://github.com/lobehub/lobehub"
-  },
-  "autoupdate": {
-    "url": "https://github.com/lobehub/lobehub/releases/download/v$version/lobehub-desktop-$version.tar.gz"
-  },
-  "extract_dir": "lobehub-desktop-2.2.10",
-  "bin": "resources/app.asar.unpacked/node_modules/node-gyp/gyp/gyp.bat"
+    "version": "2.3.11",
+    "description": "🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, scheduling, and reporting on your entire AI team.",
+    "homepage": "https://github.com/lobehub/lobehub",
+    "license": "unknown",
+    "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.11/lobehub-desktop-2.3.11.tar.gz",
+    "hash": "306adabf9089354750b7b58cca62bc71528a08d440aa5c8fcb5c778dc8b2a50b",
+    "checkver": {
+        "github": "https://github.com/lobehub/lobehub"
+    },
+    "autoupdate": {
+        "url": "https://github.com/lobehub/lobehub/releases/download/v$version/lobehub-desktop-$version.tar.gz",
+        "extract_dir": "lobehub-desktop-$version"
+    },
+    "extract_dir": "lobehub-desktop-2.3.11",
+    "bin": "resources/app.asar.unpacked/node_modules/node-gyp/gyp/gyp.bat"
 }

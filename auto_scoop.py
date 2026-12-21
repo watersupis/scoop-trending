@@ -401,7 +401,7 @@ def main():
                     print(f"⏭️  {manifest_file.name} 已存在，跳过")
                     continue
                 with open(manifest_file, "w", encoding="utf-8") as f:
-                    json.dump(manifest, f, indent=2)
+                    json.dump(manifest, f, indent=4)
                     f.write("\n")
                 print(f"✅ 已生成 {manifest_file.relative_to(repo_root)}")
                 added += 1

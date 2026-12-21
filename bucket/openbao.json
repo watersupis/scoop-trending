@@ -1,24 +1,25 @@
 {
-  "version": "2.7.4",
-  "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
-  "homepage": "https://github.com/openbao/openbao",
-  "license": "MPL-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao-dist-v2.7.4.tar.xz",
-      "hash": "00a51ba802e49cda62a12529282c4347ff2e0b28332814758fa5ad473c09008b",
-      "extract_dir": "openbao-dist-v2.7.0",
-      "bin": "vendor/github.com/Azure/azure-sdk-for-go/sdk/azidentity/test-resources-post.ps1"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/openbao/openbao"
-  },
-  "autoupdate": {
+    "version": "2.7.4",
+    "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
+    "homepage": "https://github.com/openbao/openbao",
+    "license": "MPL-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/openbao/openbao/releases/download/v$version/openbao-dist-v$version.tar.xz"
-      }
+        "64bit": {
+            "url": "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao-dist-v2.7.4.tar.xz",
+            "hash": "00a51ba802e49cda62a12529282c4347ff2e0b28332814758fa5ad473c09008b",
+            "extract_dir": "openbao-dist-v2.7.4",
+            "bin": "vendor/github.com/Azure/azure-sdk-for-go/sdk/azidentity/test-resources-post.ps1"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/openbao/openbao"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/openbao/openbao/releases/download/v$version/openbao-dist-v$version.tar.xz",
+                "extract_dir": "openbao-dist-v$version"
+            }
+        }
     }
-  }
 }

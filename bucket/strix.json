@@ -1,15 +1,15 @@
 {
-  "version": "1.8.1",
-  "description": "Open-source AI hackers to find and fix your app\u2019s vulnerabilities.",
-  "homepage": "https://github.com/usestrix/strix",
-  "license": "Apache-2.0",
-  "url": "https://github.com/usestrix/strix/releases/download/v1.8.1/strix-1.8.1-windows-x86_64.zip",
-  "hash": "31bc1e10863d31a3bf469b6eff49ce80bc1bda9250d95d7582ce3cffddf929d0",
-  "checkver": {
-    "github": "https://github.com/usestrix/strix"
-  },
-  "autoupdate": {
-    "url": "https://github.com/usestrix/strix/releases/download/v$version/strix-$version-windows-x86_64.zip"
-  },
-  "bin": "strix-1.0.4-windows-x86_64.exe"
+    "version": "1.8.1",
+    "description": "Open-source AI hackers to find and fix your app’s vulnerabilities.",
+    "homepage": "https://github.com/usestrix/strix",
+    "license": "Apache-2.0",
+    "url": "https://github.com/usestrix/strix/releases/download/v1.8.1/strix-1.8.1-windows-x86_64.zip",
+    "hash": "31bc1e10863d31a3bf469b6eff49ce80bc1bda9250d95d7582ce3cffddf929d0",
+    "checkver": {
+        "github": "https://github.com/usestrix/strix"
+    },
+    "autoupdate": {
+        "url": "https://github.com/usestrix/strix/releases/download/v$version/strix-$version-windows-x86_64.zip"
+    },
+    "bin": "strix-1.0.4-windows-x86_64.exe"
 }

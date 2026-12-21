@@ -1,9 +1,9 @@
 {
-  "version": "0.2.2",
-  "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
-  "homepage": "https://github.com/ConardLi/garden-skills",
-  "license": "MIT",
-  "url": "https://github.com/ConardLi/garden-skills/releases/download/motion-showreel-v0.2.2/motion-showreel-0.2.2.zip",
-  "hash": "2d38460101513a013ea8e0cdc7cb2a196e3f9b8cd1b9ad0342345759e4c08386",
-  "extract_dir": "motion-showreel"
+    "version": "0.2.2",
+    "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+    "homepage": "https://github.com/ConardLi/garden-skills",
+    "license": "MIT",
+    "url": "https://github.com/ConardLi/garden-skills/releases/download/motion-showreel-v0.2.2/motion-showreel-0.2.2.zip",
+    "hash": "2d38460101513a013ea8e0cdc7cb2a196e3f9b8cd1b9ad0342345759e4c08386",
+    "extract_dir": "motion-showreel"
 }

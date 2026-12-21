@@ -1,9 +1,9 @@
 {
-  "version": "0.8.0",
-  "description": "Graph-Native Infrastructure for Context and Accountable AI Systems",
-  "homepage": "https://github.com/semantica-agi/semantica",
-  "license": "MIT",
-  "url": "https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0.tar.gz",
-  "hash": "539514c085bb4cf6ec7fdf420294d043e4fddcbf3f2fee8e42a2c28156dddfc2",
-  "extract_dir": "semantica-0.6.0"
+    "version": "0.8.0",
+    "description": "Graph-Native Infrastructure for Context and Accountable AI Systems",
+    "homepage": "https://github.com/semantica-agi/semantica",
+    "license": "MIT",
+    "url": "https://github.com/semantica-agi/semantica/releases/download/v0.8.0/semantica-0.8.0.tar.gz",
+    "hash": "539514c085bb4cf6ec7fdf420294d043e4fddcbf3f2fee8e42a2c28156dddfc2",
+    "extract_dir": "semantica-0.6.0"
 }

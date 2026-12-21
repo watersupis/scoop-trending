@@ -1,9 +1,9 @@
 {
-  "version": "1.6.2",
-  "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
-  "homepage": "https://github.com/Panniantong/Agent-Reach",
-  "license": "MIT",
-  "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip",
-  "hash": "f68440550018764d935317437e404c091fa54db789d5b87c0ea80968393edd92",
-  "extract_dir": "agent-reach"
+    "version": "1.6.2",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "homepage": "https://github.com/Panniantong/Agent-Reach",
+    "license": "MIT",
+    "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip",
+    "hash": "f68440550018764d935317437e404c091fa54db789d5b87c0ea80968393edd92",
+    "extract_dir": "agent-reach"
 }

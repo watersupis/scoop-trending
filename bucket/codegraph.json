@@ -1,33 +1,33 @@
 {
-  "version": "1.6.7",
-  "description": "Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
-  "homepage": "https://github.com/colbymchenry/codegraph",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-arm64.zip",
-      "hash": "dedf14412c1c19827bbc75391c2f1f522410b9bab4596d2139c5a94b1f11e68f",
-      "extract_dir": "codegraph-win32-arm64",
-      "bin": "node.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-x64.zip",
-      "hash": "b2c7c9d71ecb7616103f50b9592e15cbc21877667d3c4f530a48ed354060ad2c",
-      "extract_dir": "codegraph-win32-x64",
-      "bin": "node.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/colbymchenry/codegraph"
-  },
-  "autoupdate": {
+    "version": "1.6.7",
+    "description": "Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+    "homepage": "https://github.com/colbymchenry/codegraph",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/colbymchenry/codegraph/releases/download/v$version/codegraph-win32-arm64.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/colbymchenry/codegraph/releases/download/v$version/codegraph-win32-x64.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-arm64.zip",
+            "hash": "dedf14412c1c19827bbc75391c2f1f522410b9bab4596d2139c5a94b1f11e68f",
+            "extract_dir": "codegraph-win32-arm64",
+            "bin": "node.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-x64.zip",
+            "hash": "b2c7c9d71ecb7616103f50b9592e15cbc21877667d3c4f530a48ed354060ad2c",
+            "extract_dir": "codegraph-win32-x64",
+            "bin": "node.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/colbymchenry/codegraph"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/colbymchenry/codegraph/releases/download/v$version/codegraph-win32-arm64.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/colbymchenry/codegraph/releases/download/v$version/codegraph-win32-x64.zip"
+            }
+        }
     }
-  }
 }

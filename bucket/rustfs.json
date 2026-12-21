@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
-  "homepage": "https://github.com/rustfs/rustfs",
-  "license": "Apache-2.0",
-  "url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-windows-x86_64-latest.zip",
-  "hash": "4252b25f06682cd08de9b4a97ed5aed95dad3fa0c8cb0cf46b7f08a7276ac664",
-  "checkver": {
-    "github": "https://github.com/rustfs/rustfs"
-  },
-  "autoupdate": {
-    "url": "https://github.com/rustfs/rustfs/releases/download/$version/rustfs-windows-x86_64-latest.zip"
-  },
-  "bin": "rustfs.exe"
+    "version": "1.1.0",
+    "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
+    "homepage": "https://github.com/rustfs/rustfs",
+    "license": "Apache-2.0",
+    "url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-windows-x86_64-latest.zip",
+    "hash": "4252b25f06682cd08de9b4a97ed5aed95dad3fa0c8cb0cf46b7f08a7276ac664",
+    "checkver": {
+        "github": "https://github.com/rustfs/rustfs"
+    },
+    "autoupdate": {
+        "url": "https://github.com/rustfs/rustfs/releases/download/$version/rustfs-windows-x86_64-latest.zip"
+    },
+    "bin": "rustfs.exe"
 }
