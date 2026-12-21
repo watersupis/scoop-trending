@@ -1,31 +1,31 @@
 {
-  "version": "0.26.4",
-  "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
-  "homepage": "https://github.com/infiniflow/ragflow",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/infiniflow/ragflow/releases/download/v0.26.4/ragflow-cli-v0.26.4-windows-amd64.exe#/ragflow.exe",
-      "hash": "sha256:639d67416f53effd2ace524d1eb751b58d822c45c67d6c9172db7d855e24c94c",
-      "bin": "ragflow.exe"
-    },
-    "arm64": {
-      "url": "https://github.com/infiniflow/ragflow/releases/download/v0.26.4/ragflow-cli-v0.26.4-windows-arm64.exe#/ragflow.exe",
-      "hash": "sha256:0bd2a179c72abc42953d91e89873e77e31a8808255bd2e3172708df83871cb4e",
-      "bin": "ragflow.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/infiniflow/ragflow"
-  },
-  "autoupdate": {
+    "version": "1.1.0",
+    "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+    "homepage": "https://github.com/infiniflow/ragflow",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/infiniflow/ragflow/releases/download/v$version/ragflow-cli-v$version-windows-amd64.exe#/ragflow.exe"
-      },
-      "arm64": {
-        "url": "https://github.com/infiniflow/ragflow/releases/download/v$version/ragflow-cli-v$version-windows-arm64.exe#/ragflow.exe"
-      }
+        "64bit": {
+            "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-windows-amd64.exe#/ragflow.exe",
+            "hash": "ce525e15b53c2e24b1711cd0e5672439b457efd45aa4ab3551bbbd5cf034a0fe",
+            "bin": "ragflow.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-windows-arm64.exe#/ragflow.exe",
+            "hash": "2a659e9757711b37b4d5e8b45e378466b014250272cddd64d6c23cb8f470672a",
+            "bin": "ragflow.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/infiniflow/ragflow"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/infiniflow/ragflow/releases/download/v$version/ragflow-cli-v$version-windows-amd64.exe#/ragflow.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/infiniflow/ragflow/releases/download/v$version/ragflow-cli-v$version-windows-arm64.exe#/ragflow.exe"
+            }
+        }
     }
-  }
 }
