@@ -1,17 +1,17 @@
 {
-  "version": "main",
-  "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 3000+ sites",
-  "homepage": "https://github.com/soxoj/maigret",
-  "license": "MIT",
-  "url": "https://github.com/soxoj/maigret/releases/download/main/maigret_standalone.exe#/maigret.exe",
-  "hash": "sha256:0b13aa1135c20e305a1984a5b70ce0f65ea0e85a3ae0c435204b36f64bad0a7a",
-  "bin": "maigret.exe",
-  "checkver": {
-    "github": "https://api.github.com/repos/soxoj/maigret/releases?per_page=100",
-    "jsonpath": "$[?(@.prerelease == false)].tag_name",
-    "regex": "\"v([\\d.]+)\""
-  },
-  "autoupdate": {
-    "url": "https://github.com/soxoj/maigret/releases/download/v$version/maigret_standalone.exe#/maigret.exe"
-  }
+    "version": "0.6.7",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 3000+ sites",
+    "homepage": "https://github.com/soxoj/maigret",
+    "license": "MIT",
+    "url": "https://github.com/soxoj/maigret/releases/download/v0.6.7/maigret_standalone.exe#/maigret.exe",
+    "hash": "1bd421a6b15404c6d8b7c442dd379b7b241ef1dbe90a7c3660b541d9749bf6a8",
+    "bin": "maigret.exe",
+    "checkver": {
+        "github": "https://api.github.com/repos/soxoj/maigret/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "url": "https://github.com/soxoj/maigret/releases/download/v$version/maigret_standalone.exe#/maigret.exe"
+    }
 }
