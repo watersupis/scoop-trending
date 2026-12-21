@@ -1,10 +1,10 @@
 {
-    "version": "26.8.3",
+    "version": "26.8.4",
     "description": "Open Source Identity and Access Management For Modern Applications and Services",
     "homepage": "https://github.com/keycloak/keycloak",
     "license": "Apache-2.0",
-    "url": "https://github.com/keycloak/keycloak/releases/download/26.8.3/keycloak-26.8.3.tar.gz",
-    "hash": "93c1f35fe34d210332c54f16ce7feb6e01b4da456baa5d6700d18125b98e2641",
+    "url": "https://github.com/keycloak/keycloak/releases/download/26.8.4/keycloak-26.8.4.tar.gz",
+    "hash": "2668ac3b86df262d3ee1356ab90610606d2648ef7f0cce7b718d62be52e9f9cd",
     "checkver": {
         "github": "https://github.com/keycloak/keycloak"
     },
@@ -12,6 +12,6 @@
         "url": "https://github.com/keycloak/keycloak/releases/download/$version/keycloak-$version.tar.gz",
         "extract_dir": "keycloak-$version"
     },
-    "extract_dir": "keycloak-26.8.3",
+    "extract_dir": "keycloak-26.8.4",
     "bin": "bin/kc.bat"
 }
