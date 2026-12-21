@@ -1,14 +1,14 @@
 {
-  "version": "2.12.1",
-  "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-  "homepage": "https://github.com/pytorch/pytorch",
-  "license": "BSD-2-Clause",
-  "url": "https://github.com/pytorch/pytorch/releases/download/v2.12.1/pytorch-v2.12.1.tar.gz",
-  "hash": "sha256:757145cfd55c7c8c01f58c959f76230641cc67fdd1d8b6a130f93ad1bc116f5f",
-  "checkver": {
-    "github": "https://github.com/pytorch/pytorch"
-  },
-  "autoupdate": {
-    "url": "https://github.com/pytorch/pytorch/releases/download/v$version/pytorch-v$version.tar.gz"
-  }
+    "version": "2.16.0",
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+    "homepage": "https://github.com/pytorch/pytorch",
+    "license": "BSD-2-Clause",
+    "url": "https://github.com/pytorch/pytorch/releases/download/v2.16.0/pytorch-v2.16.0.tar.gz",
+    "hash": "946cc8ab1c15a156f9721e0e6a627fce099284cce883aefe8d152706dccbb098",
+    "checkver": {
+        "github": "https://github.com/pytorch/pytorch"
+    },
+    "autoupdate": {
+        "url": "https://github.com/pytorch/pytorch/releases/download/v$version/pytorch-v$version.tar.gz"
+    }
 }
