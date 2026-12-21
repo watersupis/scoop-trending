@@ -1,31 +1,31 @@
 {
-  "version": "1.27.0",
-  "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-  "homepage": "https://github.com/zed-industries/zed",
-  "license": "Apache-2.0",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/zed-industries/zed/releases/download/v1.27.0/Zed-aarch64.exe#/zed.exe",
-      "hash": "sha256:2d0a4e690560f67bb86836f599a8bec5eefc7fc6e8741d89c23740344bda761a",
-      "bin": "zed.exe"
-    },
-    "32bit": {
-      "url": "https://github.com/zed-industries/zed/releases/download/v1.27.0/Zed-x86_64.exe#/zed.exe",
-      "hash": "sha256:6a39f9a78a6aac805f5aedcf03384b4b49349e9282903f27ebafcb18dde538ca",
-      "bin": "zed.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/zed-industries/zed"
-  },
-  "autoupdate": {
+    "version": "1.33.0",
+    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "homepage": "https://github.com/zed-industries/zed",
+    "license": "Apache-2.0",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/zed-industries/zed/releases/download/v$version/Zed-aarch64.exe#/zed.exe"
-      },
-      "32bit": {
-        "url": "https://github.com/zed-industries/zed/releases/download/v$version/Zed-x86_64.exe#/zed.exe"
-      }
+        "arm64": {
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.exe#/zed.exe",
+            "hash": "915776739206037ecffbf46d1c4c12dc570a8543dabb4392381035897e7578bc",
+            "bin": "zed.exe"
+        },
+        "32bit": {
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe#/zed.exe",
+            "hash": "24dc5959b4b39de3e547176bd09c0fb8a2705e0cc66625f56eff54d775f395d5",
+            "bin": "zed.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/zed-industries/zed"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/zed-industries/zed/releases/download/v$version/Zed-aarch64.exe#/zed.exe"
+            },
+            "32bit": {
+                "url": "https://github.com/zed-industries/zed/releases/download/v$version/Zed-x86_64.exe#/zed.exe"
+            }
+        }
     }
-  }
 }
