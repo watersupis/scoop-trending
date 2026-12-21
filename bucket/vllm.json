@@ -1,14 +1,14 @@
 {
-  "version": "0.32.0",
-  "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-  "homepage": "https://github.com/vllm-project/vllm",
-  "license": "Apache-2.0",
-  "url": "https://github.com/vllm-project/vllm/releases/download/v0.32.0/vllm-0.32.0.tar.gz",
-  "hash": "sha256:d2c957d5eee3d0985012151315ddc62cbe0cd368fc96a5fc3510438d9dddf2ad",
-  "checkver": {
-    "github": "https://github.com/vllm-project/vllm"
-  },
-  "autoupdate": {
-    "url": "https://github.com/vllm-project/vllm/releases/download/v$version/vllm-$version.tar.gz"
-  }
+    "version": "0.35.0",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "homepage": "https://github.com/vllm-project/vllm",
+    "license": "Apache-2.0",
+    "url": "https://github.com/vllm-project/vllm/releases/download/v0.35.0/vllm-0.35.0.tar.gz",
+    "hash": "758a8282ddf63ef398bed8a94f4721f7030c97b87a9224ff3fae7039d83a538a",
+    "checkver": {
+        "github": "https://github.com/vllm-project/vllm"
+    },
+    "autoupdate": {
+        "url": "https://github.com/vllm-project/vllm/releases/download/v$version/vllm-$version.tar.gz"
+    }
 }
