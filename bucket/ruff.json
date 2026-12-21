@@ -1,36 +1,36 @@
 {
-  "version": "0.17.4",
-  "description": "An extremely fast Python linter and code formatter, written in Rust.",
-  "homepage": "https://github.com/astral-sh/ruff",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.4/ruff-aarch64-pc-windows-msvc.zip",
-      "hash": "sha256:44f5ca139d81e85fdc92c03ce759c30af834f6afaea22be449683b9e638e6b86"
-    },
-    "32bit": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.4/ruff-i686-pc-windows-msvc.zip",
-      "hash": "sha256:90f9b6100d66a064a34f064c65aae4bef0ad94883a56cc4b286af88cf91d18ab"
-    },
-    "64bit": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.4/source.tar.gz",
-      "hash": "sha256:f8dcb8612f1ce95bc0ce806752c11a675688f299fa940445ba3edbe7cb2fff83"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/astral-sh/ruff"
-  },
-  "autoupdate": {
+    "version": "0.17.8",
+    "description": "An extremely fast Python linter and code formatter, written in Rust.",
+    "homepage": "https://github.com/astral-sh/ruff",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/astral-sh/ruff/releases/download/$version/ruff-aarch64-pc-windows-msvc.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/astral-sh/ruff/releases/download/$version/ruff-i686-pc-windows-msvc.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/astral-sh/ruff/releases/download/$version/source.tar.gz"
-      }
+        "arm64": {
+            "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-pc-windows-msvc.zip",
+            "hash": "fddc23e264ebc264a3cb9bd756de5790aebf207537a21c29b135e8895dedf6b3"
+        },
+        "32bit": {
+            "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-i686-pc-windows-msvc.zip",
+            "hash": "2683c47a63884575880caa724caa4f7392f50bdcb9f27bfac17f773ff2772649"
+        },
+        "64bit": {
+            "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/source.tar.gz",
+            "hash": "82306349ee9bd3229e85bc2f9f506a4ddb792da614584b84e0d8b28663b3157e"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/astral-sh/ruff"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/astral-sh/ruff/releases/download/$version/ruff-aarch64-pc-windows-msvc.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/astral-sh/ruff/releases/download/$version/ruff-i686-pc-windows-msvc.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/astral-sh/ruff/releases/download/$version/source.tar.gz"
+            }
+        }
     }
-  }
 }
