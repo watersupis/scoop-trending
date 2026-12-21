@@ -1,36 +1,36 @@
 {
-  "version": "2026.9.7",
-  "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-  "homepage": "https://github.com/openclaw/openclaw",
-  "license": "MIT",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/openclaw/openclaw/releases/download/v2026.9.7/OpenClaw-2026.9.7-arm64.dSYM.zip",
-      "hash": "sha256:306706926fd2acd06f82e0c77bfbb907d470f66180bdc5578d0cdd1898b97b68"
-    },
-    "64bit": {
-      "url": "https://github.com/openclaw/openclaw/releases/download/v2026.9.7/openclaw-2026.9.7-dependency-evidence.zip",
-      "hash": "sha256:491b24de2011ca7bc76b30a97a300e978e7f54151032a186d0f26471a5884487"
-    },
-    "32bit": {
-      "url": "https://github.com/openclaw/openclaw/releases/download/v2026.9.7/OpenClaw-2026.9.7-x86_64.dSYM.zip",
-      "hash": "sha256:af957a63377f0866ba2efb326d9133ab34a9ab07293e82569343dffd4e65c989"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/openclaw/openclaw"
-  },
-  "autoupdate": {
+    "version": "2026.12.16",
+    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "homepage": "https://github.com/openclaw/openclaw",
+    "license": "MIT",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/openclaw/openclaw/releases/download/v$version/OpenClaw-$version-arm64.dSYM.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/openclaw/openclaw/releases/download/v$version/openclaw-$version-dependency-evidence.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/openclaw/openclaw/releases/download/v$version/OpenClaw-$version-x86_64.dSYM.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.16/OpenClaw-2026.12.16-arm64.dSYM.zip",
+            "hash": "294bc156be2f6cded1337e4bc6a06efbd4aebe2bbcd23bfc102edcf4cb925727"
+        },
+        "64bit": {
+            "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.16/openclaw-2026.12.16-dependency-evidence.zip",
+            "hash": "37a9c6c3d1469f2e45c36e1d03844f6a55483b3939f65018dc2c7481c2f6a9e6"
+        },
+        "32bit": {
+            "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.16/OpenClaw-2026.12.16-x86_64.dSYM.zip",
+            "hash": "74fcaf20d3e04e2798e3d114bdd397fae4d3bb7d1d0b5272a93692e24cce8dd9"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/openclaw/openclaw"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/openclaw/openclaw/releases/download/v$version/OpenClaw-$version-arm64.dSYM.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/openclaw/openclaw/releases/download/v$version/openclaw-$version-dependency-evidence.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/openclaw/openclaw/releases/download/v$version/OpenClaw-$version-x86_64.dSYM.zip"
+            }
+        }
     }
-  }
 }
