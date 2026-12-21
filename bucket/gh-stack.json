@@ -1,39 +1,39 @@
 {
-  "version": "0.1.0",
-  "description": "GitHub Stacked PRs",
-  "homepage": "https://github.com/github/gh-stack",
-  "license": "MIT",
-  "architecture": {
-    "32bit": {
-      "url": "https://github.com/github/gh-stack/releases/download/v0.1.0/windows-386.exe#/gh-stack.exe",
-      "hash": "sha256:d5f2aa8e54b463603b33aac498844580f997351100bcadec8af9bf7f1e22fced",
-      "bin": "gh-stack.exe"
-    },
-    "64bit": {
-      "url": "https://github.com/github/gh-stack/releases/download/v0.1.0/windows-amd64.exe#/gh-stack.exe",
-      "hash": "sha256:6ddbb230c9467d7bcca8a2175244ddeee7951c00365d2d557d44dd797f362304",
-      "bin": "gh-stack.exe"
-    },
-    "arm64": {
-      "url": "https://github.com/github/gh-stack/releases/download/v0.1.0/windows-arm64.exe#/gh-stack.exe",
-      "hash": "sha256:5ffdf8c0b69ae330ccc747497ad9658b70e723d63d6ec8d0928727c3725dde8d",
-      "bin": "gh-stack.exe"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/github/gh-stack"
-  },
-  "autoupdate": {
+    "version": "0.3.0",
+    "description": "GitHub Stacked PRs",
+    "homepage": "https://github.com/github/gh-stack",
+    "license": "MIT",
     "architecture": {
-      "32bit": {
-        "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-386.exe#/gh-stack.exe"
-      },
-      "64bit": {
-        "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-amd64.exe#/gh-stack.exe"
-      },
-      "arm64": {
-        "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-arm64.exe#/gh-stack.exe"
-      }
+        "32bit": {
+            "url": "https://github.com/github/gh-stack/releases/download/v0.3.0/windows-386.exe#/gh-stack.exe",
+            "hash": "2421864f27c3b6b59d6113d723bf674730490f7a6580865342db7b2921672256",
+            "bin": "gh-stack.exe"
+        },
+        "64bit": {
+            "url": "https://github.com/github/gh-stack/releases/download/v0.3.0/windows-amd64.exe#/gh-stack.exe",
+            "hash": "54b89068a1773d0e8d5a6a134aa152aedc3672f7f55888e50e448e6eeab9565f",
+            "bin": "gh-stack.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/github/gh-stack/releases/download/v0.3.0/windows-arm64.exe#/gh-stack.exe",
+            "hash": "4eb495831abdb338e441e40b09fb8d652362b5fd2938d1b8503a7ecd08ce77a7",
+            "bin": "gh-stack.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/github/gh-stack"
+    },
+    "autoupdate": {
+        "architecture": {
+            "32bit": {
+                "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-386.exe#/gh-stack.exe"
+            },
+            "64bit": {
+                "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-amd64.exe#/gh-stack.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/github/gh-stack/releases/download/v$version/windows-arm64.exe#/gh-stack.exe"
+            }
+        }
     }
-  }
 }
