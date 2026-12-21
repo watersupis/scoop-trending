@@ -1,29 +1,29 @@
 {
-  "version": "0.5.43",
-  "description": "15MB, lightweight, cross-platform database client. Supports MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, ClickHouse, SQL Server and more.15MB\uff0c\u8f7b\u91cf\u7ea7\u8de8\u5e73\u53f0\u6570\u636e\u5e93\u5ba2\u6237\u7aef\u3001\u6570\u636e\u5e93\u7ba1\u7406\u5de5\u5177\u3002\u652f\u6301 MySQL\u3001PostgreSQL\u3001SQLite\u3001Redi",
-  "homepage": "https://github.com/t8y2/dbx",
-  "license": "Apache-2.0",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/t8y2/dbx/releases/download/v0.5.43/DBX_0.5.43_arm64-portable.zip",
-      "hash": "sha256:f1a5f81a9c46974fd4a36fced9cc1a43dcfbf930b0ec5975653644dbce53aaec"
-    },
-    "64bit": {
-      "url": "https://github.com/t8y2/dbx/releases/download/v0.5.43/DBX_0.5.43_x64-portable.zip",
-      "hash": "sha256:9653cbadcd7351026e8e935d7c0f485dba40a022c40d6a82537f93ec3ad898f0"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/t8y2/dbx"
-  },
-  "autoupdate": {
+    "version": "0.6.83",
+    "description": "15MB, lightweight, cross-platform database client. Supports MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, ClickHouse, SQL Server and more.15MB，轻量级跨平台数据库客户端、数据库管理工具。支持 MySQL、PostgreSQL、SQLite、Redi",
+    "homepage": "https://github.com/t8y2/dbx",
+    "license": "Apache-2.0",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_arm64-portable.zip"
-      },
-      "64bit": {
-        "url": "https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_x64-portable.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.83/DBX_0.6.83_arm64-portable.zip",
+            "hash": "bf8f5e607522d3e0484d7b2167b570898279dbdd72bf55f1d20362925afbd761"
+        },
+        "64bit": {
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.83/DBX_0.6.83_x64-portable.zip",
+            "hash": "a48b1079969aa39b7fda7d16b30cabaf3b8799a3d3979f44afdcc4f371c3ae38"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/t8y2/dbx"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_arm64-portable.zip"
+            },
+            "64bit": {
+                "url": "https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_x64-portable.zip"
+            }
+        }
     }
-  }
 }
