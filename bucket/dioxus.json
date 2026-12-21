@@ -1,29 +1,29 @@
 {
-  "version": "0.7.9",
-  "description": "Fullstack app framework for web, desktop, and mobile.",
-  "homepage": "https://github.com/DioxusLabs/dioxus",
-  "license": "Apache-2.0",
-  "architecture": {
-    "arm64": {
-      "url": "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.9/dx-aarch64-pc-windows-msvc.zip",
-      "hash": "sha256:1c64a31208b0f6b8f9072a92268e1c18b86f290ced64fec9e32e9e7a5ec4e59d"
-    },
-    "32bit": {
-      "url": "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.9/dx-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:0423b94dd36372d09936a9a288c4a6e7903a9f1bddd193b60bba9659890c87c4"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/DioxusLabs/dioxus"
-  },
-  "autoupdate": {
+    "version": "0.7.12",
+    "description": "Fullstack app framework for web, desktop, and mobile.",
+    "homepage": "https://github.com/DioxusLabs/dioxus",
+    "license": "Apache-2.0",
     "architecture": {
-      "arm64": {
-        "url": "https://github.com/DioxusLabs/dioxus/releases/download/v$version/dx-aarch64-pc-windows-msvc.zip"
-      },
-      "32bit": {
-        "url": "https://github.com/DioxusLabs/dioxus/releases/download/v$version/dx-x86_64-pc-windows-msvc.zip"
-      }
+        "arm64": {
+            "url": "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-aarch64-pc-windows-msvc.zip",
+            "hash": "39ccc00f383be099434aec2b349895afad9e1772e2563b3d01b9c67d9d01a7d0"
+        },
+        "32bit": {
+            "url": "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-x86_64-pc-windows-msvc.zip",
+            "hash": "62a57606ada63ede602ff42261f0912e55c02a6c48139e77f9bdac1921b33716"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/DioxusLabs/dioxus"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/DioxusLabs/dioxus/releases/download/v$version/dx-aarch64-pc-windows-msvc.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/DioxusLabs/dioxus/releases/download/v$version/dx-x86_64-pc-windows-msvc.zip"
+            }
+        }
     }
-  }
 }
