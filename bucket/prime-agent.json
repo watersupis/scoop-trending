@@ -1,14 +1,14 @@
 {
-  "version": "0.7.1",
-  "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
-  "homepage": "https://github.com/PrimeIntellect-ai/prime-agent",
-  "license": "MIT",
-  "url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.7.1/prime-agent-0.7.1.tgz",
-  "hash": "sha256:d68612c83239caafab72cc76c55ac572bfd07a059ea8fbd2a3ddbe1f2b55dcdb",
-  "checkver": {
-    "github": "https://github.com/PrimeIntellect-ai/prime-agent"
-  },
-  "autoupdate": {
-    "url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v$version/prime-agent-$version.tgz"
-  }
+    "version": "0.10.10",
+    "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
+    "homepage": "https://github.com/PrimeIntellect-ai/prime-agent",
+    "license": "MIT",
+    "url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10.tgz",
+    "hash": "aba2918bd4ceb7184d4423ecb7d6b6411a318b350dd47c36ccc479ff8d260cbf",
+    "checkver": {
+        "github": "https://github.com/PrimeIntellect-ai/prime-agent"
+    },
+    "autoupdate": {
+        "url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v$version/prime-agent-$version.tgz"
+    }
 }
