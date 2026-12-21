@@ -1,29 +1,29 @@
 {
-  "version": "0.77.0",
-  "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-  "homepage": "https://github.com/max-sixty/worktrunk",
-  "license": "MIT OR Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.77.0/source.tar.gz",
-      "hash": "sha256:f72fc99ae7bad8ea5b1c7fa994dc23c058f7f45c2115f3874d7dd045684eda05"
-    },
-    "32bit": {
-      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.77.0/worktrunk-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:9335ff5913d39f68bf276a6715a97bf6068c29db7ca774432340522241878e15"
-    }
-  },
-  "checkver": {
-    "github": "https://github.com/max-sixty/worktrunk"
-  },
-  "autoupdate": {
+    "version": "0.85.1",
+    "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+    "homepage": "https://github.com/max-sixty/worktrunk",
+    "license": "MIT OR Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/max-sixty/worktrunk/releases/download/v$version/source.tar.gz"
-      },
-      "32bit": {
-        "url": "https://github.com/max-sixty/worktrunk/releases/download/v$version/worktrunk-x86_64-pc-windows-msvc.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/source.tar.gz",
+            "hash": "91f7f9858d2c97881cbdc49babd5bab4de71df8c17fd5949590ef886a748063a"
+        },
+        "32bit": {
+            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip",
+            "hash": "eca646c420de77942c64680aeb66a361ef70304530bf853ae573f7ba5a46c893"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/max-sixty/worktrunk"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/max-sixty/worktrunk/releases/download/v$version/source.tar.gz"
+            },
+            "32bit": {
+                "url": "https://github.com/max-sixty/worktrunk/releases/download/v$version/worktrunk-x86_64-pc-windows-msvc.zip"
+            }
+        }
     }
-  }
 }
