@@ -1,10 +1,10 @@
 {
-    "version": "0.2.31",
+    "version": "0.2.32",
     "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
     "homepage": "https://github.com/Wei-Shaw/sub2api",
     "license": "LGPL-3.0-only",
-    "url": "https://github.com/Wei-Shaw/sub2api/releases/download/v0.2.31/sub2api_0.2.31_windows_amd64.zip",
-    "hash": "b8990ef952f67c40646888a3c04c260db8ec7434b9ac54884bb262f011a2ef69",
+    "url": "https://github.com/Wei-Shaw/sub2api/releases/download/v0.2.32/sub2api_0.2.32_windows_amd64.zip",
+    "hash": "57fa6542680f65ec1d27b8696fce1a7014b8a921fae6961f26a469d6bf6b5eae",
     "checkver": {
         "github": "https://github.com/Wei-Shaw/sub2api"
     },
