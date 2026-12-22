@@ -1,18 +1,18 @@
 {
-    "version": "3.7.7",
+    "version": "3.7.8",
     "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
     "homepage": "https://github.com/akitaonrails/ai-memory",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.7/ai-memory-hooks.tar.gz",
-            "hash": "bf17af16ad48860c8423c550fd78f3d4afce3bf895226e457af5d465b5817dac",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.8/ai-memory-hooks.tar.gz",
+            "hash": "18c87a0d717fed86550c17ad5df26dda3c00096dd10a00c7ef56cf20dfd8a5f8",
             "extract_dir": "hooks",
             "bin": "lib/ai-memory-hook.ps1"
         },
         "32bit": {
-            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.7/ai-memory-windows-x86_64.zip",
-            "hash": "19ea9d6dedf932751f8e5f5493a62095d21c1bdbe68b52823546e0f9d51739e3",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.8/ai-memory-windows-x86_64.zip",
+            "hash": "4a7c63cbf73a516924f3974bbacb6cbeca7265e77e075f90ff55aba569c28b12",
             "bin": "ai-memory.exe"
         }
     },
