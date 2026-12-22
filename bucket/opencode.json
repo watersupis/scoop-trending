@@ -1,17 +1,17 @@
 {
-    "version": "2.6.6",
+    "version": "2.6.7",
     "description": "The open source coding agent.",
     "homepage": "https://github.com/anomalyco/opencode",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-windows-arm64.zip",
-            "hash": "e8bab42cbbb97230f08eb6cb62929037c15d41286f12b82a0b2efae314f61bbf",
+            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-arm64.zip",
+            "hash": "bef0125416678332c391f9ef3f806b4b83961350572017f8639c6ded2660c385",
             "bin": "opencode.exe"
         },
         "64bit": {
-            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-windows-x64-baseline.zip",
-            "hash": "54bb4740b05b2be103e7dfaea15add8069a36eeffd4c3fbb940a69c2f1a0fa15",
+            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64-baseline.zip",
+            "hash": "3c983d26dba540fd984ba5c49af219ac5dc59067ee45ed3b293e500b6dbd3ea6",
             "bin": "opencode.exe"
         }
     },
