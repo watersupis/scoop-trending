@@ -1,9 +1,9 @@
 {
-    "version": "1282",
+    "version": "1288",
     "description": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,...) inference in pure C/C++",
     "homepage": "https://github.com/leejet/stable-diffusion.cpp",
     "license": "MIT",
-    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1282-96eeca1/cudart-sd-bin-win-cu12-x64.zip",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1288-addada6/cudart-sd-bin-win-cu12-x64.zip",
     "hash": "fe20366827d357c00797eebb58244dddab7fd9a348d70090c3871004c320f38d",
     "checkver": {
         "github": "https://api.github.com/repos/leejet/stable-diffusion.cpp/releases?per_page=100",
