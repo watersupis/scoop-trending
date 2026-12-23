@@ -1,12 +1,13 @@
 {
     "version": "1.6.86",
-    "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-t",
+    "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
     "homepage": "https://github.com/HuskerMinion/techo5",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HuskerMinion/techo5/releases/download/v1.6.86/lk2nd-23.1-techo5-thinksmart-v1.6.86-source.tar.gz",
-            "hash": "sha256:359788ad19f12cc9bd1ac051d2cdc709a883a61c8463efd9710dcb61573e1ead"
+            "url": "https://github.com/HuskerMinion/techo5/releases/download/v1.6.86/techo5-deck-windows-amd64.exe#/techo5.exe",
+            "hash": "sha256:9b7326470283b0657744d35838a40a4397d2ab7c9d7afffea1e171ea14098c24",
+            "bin": "techo5.exe"
         },
         "arm64": {
             "url": "https://github.com/HuskerMinion/techo5/releases/download/v1.6.86/techo5-deck-windows-arm64.exe#/techo5.exe",
@@ -20,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/HuskerMinion/techo5/releases/download/v$version/lk2nd-23.1-techo5-thinksmart-v$version-source.tar.gz"
+                "url": "https://github.com/HuskerMinion/techo5/releases/download/v$version/techo5-deck-windows-amd64.exe#/techo5.exe"
             },
             "arm64": {
                 "url": "https://github.com/HuskerMinion/techo5/releases/download/v$version/techo5-deck-windows-arm64.exe#/techo5.exe"
