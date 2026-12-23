@@ -1,12 +1,12 @@
 {
-    "version": "2.39.7",
+    "version": "2.39.8",
     "description": "Secure environments for developers and their agents",
     "homepage": "https://github.com/coder/coder",
     "license": "AGPL-3.0-only",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/coder/coder/releases/download/v2.39.7/coder_2.39.7_windows_arm64.zip",
-            "hash": "c8b2731b464b31b065a381371eed6e5ced6e095862f67b8cc20a97865c00ef4a",
+            "url": "https://github.com/coder/coder/releases/download/v2.39.8/coder_2.39.8_windows_arm64.zip",
+            "hash": "187d84ea34233576e54c60b2c7d4272951010ecc3f3996ef8a238a3387b0f2f8",
             "bin": "coder.exe"
         }
     },
