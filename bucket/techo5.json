@@ -1,0 +1,31 @@
+{
+    "version": "1.6.86",
+    "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+    "homepage": "https://github.com/HuskerMinion/techo5",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/HuskerMinion/techo5/releases/download/v1.6.86/techo5-deck-windows-amd64.exe#/techo5.exe",
+            "hash": "sha256:9b7326470283b0657744d35838a40a4397d2ab7c9d7afffea1e171ea14098c24",
+            "bin": "techo5.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/HuskerMinion/techo5/releases/download/v1.6.86/techo5-deck-windows-arm64.exe#/techo5.exe",
+            "hash": "sha256:a4dcf4de2137f11781382ca1b0fc7ef0724a7248d5c841c03c4cc156a89efc03",
+            "bin": "techo5.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/HuskerMinion/techo5"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/HuskerMinion/techo5/releases/download/v$version/techo5-deck-windows-amd64.exe#/techo5.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/HuskerMinion/techo5/releases/download/v$version/techo5-deck-windows-arm64.exe#/techo5.exe"
+            }
+        }
+    }
+}

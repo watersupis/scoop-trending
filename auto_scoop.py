@@ -113,6 +113,10 @@ def get_latest_release(owner, repo, token):
 
 def is_windows_asset(name):
     name_lower = name.lower()
+    # 源码包不是 Windows 应用（如 techo5 的 *-source.tar.gz 被误判为 64bit，
+    # 盖过了真正的 windows-amd64.exe）；resource/sourcery 之类不误伤
+    if re.search(r"(^|[-_.])sources?([-_.]|$)", name_lower):
+        return False
     for term in NON_WINDOWS_TERMS:
         if term in name_lower:
             return False
