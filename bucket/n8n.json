@@ -1,0 +1,8 @@
+{
+    "version": "n8n@3.7.5",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "homepage": "https://github.com/n8n-io/n8n",
+    "license": "unknown",
+    "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.7.5/n8n-assistant-3.7.5.tar.gz",
+    "hash": "sha256:c3b4f71aaaf44360fcb6255ff2e73fe8d9d36529632fa5dce23680f9ba172906"
+}
