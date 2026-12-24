@@ -1,0 +1,14 @@
+{
+    "version": "5.3.9",
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "homepage": "https://github.com/twbs/bootstrap",
+    "license": "MIT",
+    "url": "https://github.com/twbs/bootstrap/releases/download/v5.3.9/bootstrap-5.3.9-dist.zip",
+    "hash": "sha256:13f7bb777406d87cfd4f34cf285aa586db085db526e1669594d0954c4b119259",
+    "checkver": {
+        "github": "https://github.com/twbs/bootstrap"
+    },
+    "autoupdate": {
+        "url": "https://github.com/twbs/bootstrap/releases/download/v$version/bootstrap-$version-dist.zip"
+    }
+}

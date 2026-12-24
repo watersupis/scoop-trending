@@ -9,8 +9,10 @@ import re
 import json
 import hashlib
 import sys
+import tarfile
 import tempfile
 import time
+import zipfile
 from collections import defaultdict
 from pathlib import Path
 
@@ -169,19 +171,38 @@ def extract_hash_map_from_assets(assets):
     return hash_map
 
 
+def archive_has_windows_exe(path, filename):
+    """压缩包内是否有 Windows 可执行文件。True/False 可判定，None 无法判定（如 7z）。
+    仅凭 .zip/.tar.gz 扩展名不能证明是 Windows 应用：bootstrap 的 CSS/JS dist 包、
+    NOCA 的 skill/文档 tar 包都曾因此被误收（2026-12-24 PR #165 审核）。"""
+    lower = filename.lower()
+    try:
+        if lower.endswith(".exe"):
+            return True
+        if lower.endswith(".zip"):
+            with zipfile.ZipFile(path) as zf:
+                names = zf.namelist()
+        elif lower.endswith((".tar.gz", ".tar.xz", ".tgz")):
+            with tarfile.open(path) as tf:
+                names = tf.getnames()
+        else:
+            return None
+    except Exception as e:
+        print(f"    ⚠️ 无法列出压缩包内容 ({e})，按未知处理: {filename}")
+        return None
+    return any(n.lower().endswith((".exe", ".bat", ".cmd")) for n in names)
+
+
 def get_sha256(url, filename, hash_map):
-    filename_lower = filename.lower()
-    if filename_lower in hash_map:
-        h = hash_map[filename_lower]
-        print(f"  ✅ 使用已有哈希: {h}")
-        return h
-    print(f"  ⬇️ 下载计算哈希: {url}")
+    """下载资产，返回 (sha256, 包内有无 Windows exe)；下载失败返回 (None, None)。
+    即使已有哈希文件也要下载验包内容，否则无 exe 的 dist/文档包会被误收。"""
+    print(f"  ⬇️ 下载计算哈希并验包: {url}")
     try:
         resp = requests.get(url, stream=True, timeout=60)
         resp.raise_for_status()
     except Exception as e:
         print(f"    ❌ 下载失败: {e}")
-        return None
+        return None, None
     hasher = hashlib.sha256()
     fd, tmp_path = tempfile.mkstemp()
     try:
@@ -189,12 +210,18 @@ def get_sha256(url, filename, hash_map):
             for chunk in resp.iter_content(chunk_size=8192):
                 f.write(chunk)
                 hasher.update(chunk)
+        sha = hasher.hexdigest()
+        expected = hash_map.get(filename.lower())
+        if expected and expected != sha:
+            print(f"    ❌ 哈希与上游哈希文件不一致，跳过: {filename}")
+            return None, None
+        return sha, archive_has_windows_exe(tmp_path, filename)
     except Exception as e:
         print(f"    ❌ 处理下载内容失败: {e}")
-        os.unlink(tmp_path)
-        return None
-    os.unlink(tmp_path)
-    return hasher.hexdigest()
+        return None, None
+    finally:
+        if os.path.exists(tmp_path):
+            os.unlink(tmp_path)
 
 
 def decide_manifest_name(repo, asset_name):
@@ -385,7 +412,10 @@ def main():
                     best = choose_best_asset_for_arch(asset_list)
                     if best is None:
                         continue
-                    sha = get_sha256(best["browser_download_url"], best["name"], hash_map)
+                    sha, has_exe = get_sha256(best["browser_download_url"], best["name"], hash_map)
+                    if has_exe is False:
+                        print(f"    🚫 包内无 Windows 可执行文件，不收: {best['name']}")
+                        continue
                     if sha is None:
                         print(f"    ⚠️ 无法获取哈希，跳过架构 {arch} 的 {best['name']}")
                         continue

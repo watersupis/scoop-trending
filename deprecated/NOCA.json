@@ -1,0 +1,14 @@
+{
+    "version": "0.0.1",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "homepage": "https://github.com/NVIDIA/NOCA",
+    "license": "Apache-2.0",
+    "url": "https://github.com/NVIDIA/NOCA/releases/download/v0.0.1/noca-cli.tar.gz",
+    "hash": "sha256:9938d882302e043b5f33a65302f9a72fb193367d4a7c4a576f97745937cf4a17",
+    "checkver": {
+        "github": "https://github.com/NVIDIA/NOCA"
+    },
+    "autoupdate": {
+        "url": "https://github.com/NVIDIA/NOCA/releases/download/v$version/noca-cli.tar.gz"
+    }
+}
