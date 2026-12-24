@@ -1,10 +1,10 @@
 {
-    "version": "0.16.0",
+    "version": "0.17.0",
     "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
     "homepage": "https://github.com/openai/codex-security",
     "license": "Apache-2.0",
-    "url": "https://github.com/openai/codex-security/releases/download/npm-v0.16.0/openai-codex-security-0.16.0.tgz",
-    "hash": "7d57776169a05d4ff49ea855d5536416f6f94a035abe22062624e317c3b6d704",
+    "url": "https://github.com/openai/codex-security/releases/download/npm-v0.17.0/openai-codex-security-0.17.0.tgz",
+    "hash": "398d6242810346076c9d5a8d5e177445bad698a6220afdb8aa6cb7ad8b0196cd",
     "checkver": {
         "github": "https://api.github.com/repos/openai/codex-security/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == false)].tag_name",
