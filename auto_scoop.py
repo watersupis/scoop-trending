@@ -115,9 +115,10 @@ def get_latest_release(owner, repo, token):
 
 def is_windows_asset(name):
     name_lower = name.lower()
-    # 源码包不是 Windows 应用（如 techo5 的 *-source.tar.gz 被误判为 64bit，
-    # 盖过了真正的 windows-amd64.exe）；resource/sourcery 之类不误伤
-    if re.search(r"(^|[-_.])sources?([-_.]|$)", name_lower):
+    # 源码包不是 Windows 应用（如 techo5 的 *-source.tar.gz、xgboost 的
+    # *-src-*.tar.gz 被误判为 64bit，盖过了真正的 windows-amd64.exe）；
+    # resource/sourcery 之类不误伤
+    if re.search(r"(^|[-_.])(sources?|src)([-_.]|$)", name_lower):
         return False
     for term in NON_WINDOWS_TERMS:
         if term in name_lower:
@@ -190,7 +191,30 @@ def archive_has_windows_exe(path, filename):
     except Exception as e:
         print(f"    ⚠️ 无法列出压缩包内容 ({e})，按未知处理: {filename}")
         return None
-    return any(n.lower().endswith((".exe", ".bat", ".cmd")) for n in names)
+    return any(_is_plausible_windows_exe(n) for n in names)
+
+
+# 包内深处第三方/测试目录里的 exe/bat 不能证明这是 Windows 应用：
+# n8n-assistant tar 包只有 node_modules/ssh2/util/pagent.exe，
+# xgboost-src 源码包只有 dmlc-core/tracker/yarn/build.bat（2026-12-25 PR #166）。
+_JUNK_DIRS = {"node_modules", ".git", ".github", "__pycache__",
+              "test", "tests", "example", "examples",
+              "vendor", "third_party", "third-party", "deps"}
+
+
+def _is_plausible_windows_exe(name):
+    parts = [p for p in name.replace("\\", "/").split("/") if p not in ("", ".")]
+    if not parts:
+        return False
+    if any(p.lower() in _JUNK_DIRS for p in parts[:-1]):
+        return False
+    lower = parts[-1].lower()
+    if lower.endswith(".exe"):
+        return True
+    # .bat/.cmd 只认根目录或应用顶层目录下的启动脚本，深处的多半是构建脚本
+    if lower.endswith((".bat", ".cmd")):
+        return len(parts) <= 2
+    return False
 
 
 def get_sha256(url, filename, hash_map):
@@ -281,10 +305,12 @@ def generate_manifest(app_name, version, assets_info, description, homepage, tag
             entry["bin"] = f"{app_name}.exe"
         return entry
 
-    if len(assets_info) == 1:
+    if len(assets_info) == 1 and next(iter(assets_info)) == "64bit":
         arch, (asset, sha) = next(iter(assets_info.items()))
         manifest.update(make_entry(asset, sha))
     else:
+        # 单个 arm64/32bit 资产也必须写 architecture，否则 Scoop 会把
+        # arm64 二进制当默认架构装到 x64 机器上（如 hugo 2026-12-25 PR #166）
         manifest["architecture"] = {
             arch: make_entry(asset, sha)
             for arch, (asset, sha) in assets_info.items()
@@ -435,7 +461,7 @@ def main():
                     print(f"⏭️  {manifest_file.name} 已存在，跳过")
                     continue
                 with open(manifest_file, "w", encoding="utf-8") as f:
-                    json.dump(manifest, f, indent=4)
+                    json.dump(manifest, f, indent=4, ensure_ascii=False)
                     f.write("\n")
                 print(f"✅ 已生成 {manifest_file.relative_to(repo_root)}")
                 added += 1

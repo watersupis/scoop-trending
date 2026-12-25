@@ -1,0 +1,14 @@
+{
+    "version": "3.5.0",
+    "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "homepage": "https://github.com/dmlc/xgboost",
+    "license": "Apache-2.0",
+    "url": "https://github.com/dmlc/xgboost/releases/download/v3.5.0/xgboost-src-3.5.0.tar.gz",
+    "hash": "sha256:f49f05cfdc90b35fcce43fc9ad5447cdff5e46dc732800ab4b07a0bfe7352e6d",
+    "checkver": {
+        "github": "https://github.com/dmlc/xgboost"
+    },
+    "autoupdate": {
+        "url": "https://github.com/dmlc/xgboost/releases/download/v$version/xgboost-src-$version.tar.gz"
+    }
+}
