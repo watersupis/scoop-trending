@@ -1,22 +1,22 @@
 {
-    "version": "0.5.9",
+    "version": "0.5.10",
     "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia a",
     "homepage": "https://github.com/Zaneris/passenger",
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.9/Passenger-debugger-win-x86.zip",
-            "hash": "9481a66382b7c5c0adb1a46dec51f49fac2eeae37fded21bd47bde6e055e0681",
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-debugger-win-x86.zip",
+            "hash": "6ec6740786cc3d17cee3e4d753dc451da70cbc6994dde342256d67280dd6de4c",
             "bin": "passenger-helper.exe"
         },
         "arm64": {
-            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.9/Passenger-windows-arm64.exe#/passenger.exe",
-            "hash": "1074d5749f750978c48a4a406a55b2bf6e67c21d409d86ab7fce44beb4befd4a",
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-windows-arm64.exe#/passenger.exe",
+            "hash": "e8b7ed6ed1783343d7d1a5d07f63616d7ddb219c0b198d1755b864cd284c6a34",
             "bin": "passenger.exe"
         },
         "64bit": {
-            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.9/Passenger-windows-x64.exe#/passenger.exe",
-            "hash": "f8b813899002b6857db38643e0eff9369cf45f21824796448ee5575238119d03",
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-windows-x64.exe#/passenger.exe",
+            "hash": "15c6e614773233dd2c9ae89466198b0d59553457232873d0a0a15fc5576e5396",
             "bin": "passenger.exe"
         }
     },
