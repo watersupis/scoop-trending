@@ -1,14 +1,31 @@
 {
     "version": "0.173.0",
-    "description": "The world\u2019s fastest framework for building websites.",
+    "description": "The world’s fastest framework for building websites.",
     "homepage": "https://github.com/gohugoio/hugo",
     "license": "Apache-2.0",
-    "url": "https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_windows-arm64.zip",
-    "hash": "sha256:51956a1a76ec7ffbff89eae2489bed95332afabc88defbdc6b966462f999605a",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_windows-amd64.zip",
+            "hash": "sha256:4c5d4d2a1d86af4ab9a7797e975e9ef91e321108c75f2df3cba9d616065c5040",
+            "bin": "hugo.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_windows-arm64.zip",
+            "hash": "sha256:51956a1a76ec7ffbff89eae2489bed95332afabc88defbdc6b966462f999605a",
+            "bin": "hugo.exe"
+        }
+    },
     "checkver": {
         "github": "https://github.com/gohugoio/hugo"
     },
     "autoupdate": {
-        "url": "https://github.com/gohugoio/hugo/releases/download/v$version/hugo_$version_windows-arm64.zip"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/gohugoio/hugo/releases/download/v$version/hugo_$version_windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/gohugoio/hugo/releases/download/v$version/hugo_$version_windows-arm64.zip"
+            }
+        }
     }
 }
