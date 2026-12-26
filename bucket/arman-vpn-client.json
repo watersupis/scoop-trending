@@ -1,0 +1,14 @@
+{
+    "version": "1.0.24",
+    "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "homepage": "https://github.com/armanlife/arman-vpn-client",
+    "license": "GPL-3.0",
+    "url": "https://github.com/armanlife/arman-vpn-client/releases/download/v1.0.24/Arman-VPN-Windows-x64.zip",
+    "hash": "sha256:480de46c7aa07eb5075235f23be8ffe5f199ee5d2c1726a6f8db50eb1e1fb890",
+    "checkver": {
+        "github": "https://github.com/armanlife/arman-vpn-client"
+    },
+    "autoupdate": {
+        "url": "https://github.com/armanlife/arman-vpn-client/releases/download/v$version/Arman-VPN-Windows-x64.zip"
+    }
+}
