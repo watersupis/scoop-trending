@@ -1,0 +1,14 @@
+{
+    "version": "0.21.4",
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "homepage": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "license": "MIT",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.21.4/dsh-tui-setup.zip",
+    "hash": "sha256:4bae12f2d358f3b023b1328bc87555f4ced961d7777adfe205f0f5966ed2b2d4",
+    "checkver": {
+        "github": "https://github.com/ccch1mneyyy/dsh-TUI"
+    },
+    "autoupdate": {
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v$version/dsh-tui-setup.zip"
+    }
+}
