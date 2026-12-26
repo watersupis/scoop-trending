@@ -1,17 +1,17 @@
 {
-    "version": "0.27.4",
+    "version": "0.27.5",
     "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r",
     "homepage": "https://github.com/toeverything/AFFiNE",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-arm64.exe#/AFFiNE.exe",
-            "hash": "sha256:25464eaaab6f23e88a98e6713383a2c28f97bb32474736978e20bf9e58cbf998",
+            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-windows-arm64.exe#/AFFiNE.exe",
+            "hash": "2ef4e9818109c9b32f54a107ed7449b039db40c95a41ed4bbb966752a76f38a6",
             "bin": "AFFiNE.exe"
         },
         "64bit": {
-            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-x64.exe#/AFFiNE.exe",
-            "hash": "sha256:b9719c96a92062abe4eddf4340a0f9c68997754d338f6c713b33af631f23983d",
+            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-windows-x64.exe#/AFFiNE.exe",
+            "hash": "0088f1d5598f397e610d46c82b742c01388dd26bf734267fed78c3a410ab7b9f",
             "bin": "AFFiNE.exe"
         }
     },
