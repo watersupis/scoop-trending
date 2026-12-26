@@ -1,12 +1,12 @@
 {
-    "version": "0.1.17",
+    "version": "0.1.18",
     "description": "",
     "homepage": "https://github.com/pingdotgg/t3code",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-arm64.zip",
-            "hash": "2cf1599e22c948f8c1a75cb3776fbb6b9f08c648ab62803cba1afc6e503e80b1",
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.zip",
+            "hash": "6258ec9b50e7e7cff76aabff9ac3cc2213391f757f06f541cd3331b7b860142d",
             "extract_dir": "T3 Code (Alpha).app",
             "bin": "Contents/Resources/app.asar.unpacked/node_modules/@react-native/gradle-plugin/gradlew.bat"
         }
