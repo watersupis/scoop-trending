@@ -1,12 +1,12 @@
 {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "description": "Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ sites, no terminal. Free open-source desktop app for Windows, macOS and Linux, with a built-in course player, PDF/EPUB read",
     "homepage": "https://github.com/tonhowtf/omniget",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.4/omniget-cli-1.0.4-x86_64-pc-windows-msvc.zip",
-            "hash": "80d16b4ba7de3d3ec621fd37fdbc811130c8df2f0ae7f3ed5c450e7eaed14400",
+            "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.5/omniget-cli-1.0.5-x86_64-pc-windows-msvc.zip",
+            "hash": "6bf7ca94d3b64729b86cced005daf67f7f1758a17fc3d7d241dd99de548a84ce",
             "bin": "omniget-cli.exe"
         }
     },
