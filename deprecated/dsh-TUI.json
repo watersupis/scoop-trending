@@ -5,6 +5,7 @@
     "license": "MIT",
     "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.21.4/dsh-tui-setup.zip",
     "hash": "sha256:4bae12f2d358f3b023b1328bc87555f4ced961d7777adfe205f0f5966ed2b2d4",
+    "notes": "Deprecated 2026-12-27: the release zip contains only install scripts (install.bat/install.ps1) that install via npm outside Scoop; there is no Windows executable to shim.",
     "checkver": {
         "github": "https://github.com/ccch1mneyyy/dsh-TUI"
     },
