@@ -1,0 +1,14 @@
+{
+    "version": "9.15",
+    "description": "Google's Operations Research tools:",
+    "homepage": "https://github.com/google/or-tools",
+    "license": "Apache-2.0",
+    "url": "https://github.com/google/or-tools/releases/download/v9.15/or-tools-9.15.tar.gz",
+    "hash": "sha256:599c870319bb127441d92c452d8f79bca46ca6fd295c1deb8031ed303a361311",
+    "checkver": {
+        "github": "https://github.com/google/or-tools"
+    },
+    "autoupdate": {
+        "url": "https://github.com/google/or-tools/releases/download/v$version/or-tools-$version.tar.gz"
+    }
+}
