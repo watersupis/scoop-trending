@@ -1,10 +1,10 @@
 {
-    "version": "3.15.0",
+    "version": "3.16.0",
     "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
     "homepage": "https://github.com/opengeos/GeoLibre",
     "license": "MIT",
-    "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.15.0/geolibre-desktop-3.15.0-x64-portable.zip",
-    "hash": "547040a9ade12be9aaaf934d0fe15e286cccdc598c6c54458c5f2a1890f30d25",
+    "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/geolibre-desktop-3.16.0-x64-portable.zip",
+    "hash": "6a558a54def95e9bb1649148d92bf1590aa223e4f8df59ad8b41effadb905b42",
     "checkver": {
         "github": "https://github.com/opengeos/GeoLibre"
     },
@@ -12,6 +12,6 @@
         "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/geolibre-desktop-$version-x64-portable.zip",
         "extract_dir": "geolibre-desktop-$version-x64"
     },
-    "extract_dir": "geolibre-desktop-3.15.0-x64",
+    "extract_dir": "geolibre-desktop-3.16.0-x64",
     "bin": "geolibre-desktop.exe"
 }
