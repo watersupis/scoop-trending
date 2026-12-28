@@ -1,17 +1,17 @@
 {
-    "version": "2026.12.20",
+    "version": "2026.12.21",
     "description": "dev tools, env vars, task runner",
     "homepage": "https://github.com/jdx/mise",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.20/mise-v2026.12.20-windows-arm64.exe#/mise.exe",
-            "hash": "61acbc2c8041ae16ea2e7273d6129ae0746a389758c308a1b340e41d29426308",
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-arm64.exe#/mise.exe",
+            "hash": "9fe971f9d90e96a62ee5758b3019473cc297277c2649d5c72b5199d23965d5ea",
             "bin": "mise.exe"
         },
         "64bit": {
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.20/mise-v2026.12.20-windows-x64.exe#/mise.exe",
-            "hash": "0ead36f0956edb2f9a8fe593aa6eac4d1ceccf893ac3028c09848c5f20629238",
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-x64.exe#/mise.exe",
+            "hash": "85acf2115dfca30f053c76468a428c97cabfeaf202b5148a3d65dbc212de18c8",
             "bin": "mise.exe"
         }
     },
