@@ -13,6 +13,19 @@
             "hash": "sha256:3c971880bb20c0491667d234e2853415522ad9d1f68653ff86f7e960aef7b245"
         }
     },
+    "extract_dir": "Pi Web",
+    "bin": [
+        [
+            "Pi Web.exe",
+            "pi-web"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Pi Web.exe",
+            "Pi Web"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/agegr/pi-web"
     },

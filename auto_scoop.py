@@ -196,9 +196,10 @@ def archive_has_windows_exe(path, filename):
 
 # 包内深处第三方/测试目录里的 exe/bat 不能证明这是 Windows 应用：
 # n8n-assistant tar 包只有 node_modules/ssh2/util/pagent.exe，
-# xgboost-src 源码包只有 dmlc-core/tracker/yarn/build.bat（2026-12-25 PR #166）。
+# xgboost-src 源码包只有 dmlc-core/tracker/yarn/build.bat（2026-12-25 PR #166），
+# or-tools 源码包只有 tools/make.exe 与 tools/win/*.exe 辅助工具（2026-12-28 PR #168）。
 _JUNK_DIRS = {"node_modules", ".git", ".github", "__pycache__",
-              "test", "tests", "example", "examples",
+              "test", "tests", "example", "examples", "tools",
               "vendor", "third_party", "third-party", "deps"}
 
 
@@ -210,7 +211,9 @@ def _is_plausible_windows_exe(name):
         return False
     lower = parts[-1].lower()
     if lower.endswith(".exe"):
-        return True
+        # 只认根目录/应用顶层/其 bin 子目录（深度<=3）的 exe，
+        # 深处的多半是源码树里的辅助工具或第三方组件
+        return len(parts) <= 3
     # .bat/.cmd 只认根目录或应用顶层目录下的启动脚本，深处的多半是构建脚本
     if lower.endswith((".bat", ".cmd")):
         return len(parts) <= 2
