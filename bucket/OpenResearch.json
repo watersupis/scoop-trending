@@ -19,5 +19,6 @@
                 "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v$version/openresearch-cli-x86_64-pc-windows-msvc.zip"
             }
         }
-    }
+    },
+    "notes": "CLI only (orx); desktop app is a separate OpenResearch-Setup.exe. Official builds send opt-out usage analytics - disable with 'orx telemetry off'."
 }
