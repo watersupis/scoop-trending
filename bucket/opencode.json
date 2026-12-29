@@ -10,8 +10,8 @@
             "bin": "opencode.exe"
         },
         "64bit": {
-            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64-baseline.zip",
-            "hash": "3c983d26dba540fd984ba5c49af219ac5dc59067ee45ed3b293e500b6dbd3ea6",
+            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64.zip",
+            "hash": "f0714eb89b2dc8390b75f1a739f7ac6bd1a873b046db6673672dd9d8d939f1c2",
             "bin": "opencode.exe"
         }
     },
@@ -24,9 +24,9 @@
                 "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-arm64.zip"
             },
             "64bit": {
-                "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-x64-baseline.zip"
+                "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-x64.zip"
             }
         }
     },
-    "notes": "64bit uses the x64-baseline build (no AVX2 requirement, runs on older CPUs). Config and sessions live under ~/.config/opencode and ~/.local/share/opencode. The desktop app is a separate upstream asset."
+    "notes": "64bit uses the standard x64 build (requires AVX2; most modern CPUs). Upstream also publishes opencode-windows-x64-baseline.zip for older CPUs without AVX2 - not used here. Config and sessions live under ~/.config/opencode and ~/.local/share/opencode. The desktop app is a separate upstream asset."
 }
