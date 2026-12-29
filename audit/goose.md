@@ -1,0 +1,41 @@
+# goose
+
+Upstream: [aaif-goose/goose](https://github.com/aaif-goose/goose)
+
+## 2026-12-29
+
+- Version: 1.64.0
+- Assets:
+  - `Goose-win32-x64.zip` (64bit, 237395743 bytes, sha256 `59e7e5483018217b337b8ecae84fce885b258c4c5a4886634e824ad1a1e39831`, hash_source: asset_digest)
+- File listing (top level / bin level, truncated; total_files=96):
+  - `dist-windows/`
+  - `dist-windows/Goose.exe`
+  - `dist-windows/LICENSE`
+  - `dist-windows/LICENSES.chromium.html`
+  - `dist-windows/chrome_100_percent.pak`
+  - `dist-windows/chrome_200_percent.pak`
+  - `dist-windows/d3dcompiler_47.dll`
+  - `dist-windows/dxcompiler.dll`
+  - `dist-windows/electron_wer.dll`
+  - `dist-windows/ffmpeg.dll`
+  - `dist-windows/icudtl.dat`
+  - `dist-windows/locales`
+  - `dist-windows/resources`
+  - `dist-windows/resources.pak`
+  - `dist-windows/snapshot_blob.bin`
+  - `dist-windows/v8_context_snapshot.bin`
+  - `dist-windows/version`
+  - `dist-windows/vk_swiftshader.dll`
+  - `dist-windows/vk_swiftshader_icd.json`
+  - `dist-windows/vulkan-1.dll`
+  - `-- executables: dist-windows/Goose.exe`
+  - `-- executables: dist-windows/resources/bin/goose.exe`
+  - `-- executables: dist-windows/resources/bin/jbang.cmd`
+  - `-- executables: dist-windows/resources/bin/npx.cmd`
+  - `-- executables: dist-windows/resources/bin/uv.exe`
+  - `-- executables: dist-windows/resources/bin/uvx.exe`
+- bin: `{"64bit": [["Goose.exe", "Goose"], ["resources/bin/goose.exe", "goose"]]}`
+- extract_dir: `{"64bit": "dist-windows"}`
+- Official install: Official: desktop app download (setup.exe on Windows) or CLI install script; Goose-win32-x64.zip is the portable desktop build.
+- Install script notes: Desktop zip: dist-windows/Goose.exe (Electron) + resources/bin/goose.exe CLI + uv/jbang/npx helpers. The -cuda variant bundles CUDA local-model runtime (410MB vs 237MB).
+- Conclusion: **fixed** - Switched from Goose-win32-x64-cuda.zip to the standard Goose-win32-x64.zip; bin adds goose CLI alias; added shortcut + notes.
