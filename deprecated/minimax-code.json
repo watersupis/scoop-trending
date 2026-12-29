@@ -1,0 +1,16 @@
+{
+    "version": "0.8.5",
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "homepage": "https://github.com/MiniMax-AI/minimax-code",
+    "license": "MIT",
+    "url": "https://github.com/MiniMax-AI/minimax-code/releases/download/v0.8.5/minimax-code-0.8.5.tar.gz",
+    "hash": "sha256:d3704f09973bfb3504c6272a6f9370cf61bf22d1086e9500f2b20fcba8594e4f",
+    "notes": "Deprecated 2026-12-29: upstream release v0.8.5 publishes only minimax-code-0.8.5.tar.gz (npm-style package); no Windows binary. Official install is the platform installer script from code.minimax.io (prepares its own Node.js runtime) or npm install -g @minimax-ai/code; desktop app is a separate download. The old bin was a vendored arm64 srt-win.exe inside the package, not the product.",
+    "checkver": {
+        "github": "https://github.com/MiniMax-AI/minimax-code"
+    },
+    "autoupdate": {
+        "url": "https://github.com/MiniMax-AI/minimax-code/releases/download/v$version/minimax-code-$version.tar.gz"
+    },
+    "extract_dir": "package"
+}
