@@ -3,14 +3,21 @@
     "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
     "homepage": "https://github.com/HKUDS/DeepTutor",
     "license": "Apache-2.0",
+    "notes": "Desktop app bundling Python, Node.js and the full workspace (531 MB zip; hash verified against the GitHub asset digest, contents listed via the zip central directory). Windows preview builds are unsigned and may show a SmartScreen warning. You need to configure an LLM provider in the app.",
     "url": "https://github.com/HKUDS/DeepTutor/releases/download/v1.7.7/Open-DeepTutor-Windows-v1.7.7-Portable.zip",
     "hash": "cb4248cc166f7343df235ec7dfb8512c98e6c91adf05b9a929e295fa01d02cb0",
+    "extract_dir": "Open DeepTutor-win32-x64",
+    "bin": "Open DeepTutor.exe",
+    "shortcuts": [
+        [
+            "Open DeepTutor.exe",
+            "Open DeepTutor"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/HKUDS/DeepTutor"
     },
     "autoupdate": {
         "url": "https://github.com/HKUDS/DeepTutor/releases/download/v$version/Open-DeepTutor-Windows-v$version-Portable.zip"
-    },
-    "extract_dir": "Open DeepTutor-win32-x64",
-    "bin": "Open DeepTutor.exe"
+    }
 }
