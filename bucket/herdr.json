@@ -5,11 +5,12 @@
     "license": "Apache-2.0",
     "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-windows-x86_64.zip",
     "hash": "sha256:d2c6c9c971c43a0bfdde8c692a9a1a7a45c3e4807cd01ae45662b4734fac1cbf",
+    "bin": "herdr.exe",
+    "notes": "Official irm|iex installer keeps versioned releases under ~/.herdr with a visible bin in %LOCALAPPDATA%\\Programs\\Herdr\\bin and edits user PATH; Scoop shim replaces that. Zip bundles conpty/ helpers next to herdr.exe.",
     "checkver": {
         "github": "https://github.com/herdrdev/herdr"
     },
     "autoupdate": {
         "url": "https://github.com/herdrdev/herdr/releases/download/v$version/herdr-windows-x86_64.zip"
-    },
-    "bin": "herdr.exe"
+    }
 }
