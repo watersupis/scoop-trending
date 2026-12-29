@@ -5,17 +5,17 @@
     "license": "Apache-2.0",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-pc-windows-msvc.exe#/codex.exe",
-            "hash": "f2e2da1d579b6e5793345761d3344b82fabd907974ce3bc8e5764f2c80ea6e8b",
-            "bin": "codex.exe"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "9cffd269f31e71f7910ce3f1517a272a931cd9a57fedc087a6e31dbae67130bd",
+            "bin": "bin\\codex.exe"
         },
         "64bit": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-pc-windows-msvc.exe#/codex.exe",
-            "hash": "1ced3037c27ab68bd7e53e7ef5801293fea743ec7474b6318d2788c8d0bbf9a2",
-            "bin": "codex.exe"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "d2a45511115ca306fe7827d55e202af3ac25a200962a6ac4cdbb35a621dcfa8b",
+            "bin": "bin\\codex.exe"
         }
     },
-    "notes": "Single-binary install. The official irm|iex installer ships a package layout (%LOCALAPPDATA%\\Programs\\OpenAI\\Codex) with helper binaries (code-mode-host, command-runner, windows-sandbox-setup, rg); features needing those helpers may require the official installer. Config/auth under ~/.codex (CODEX_HOME).",
+    "notes": "Official codex-package layout (same as the irm|iex installer): bin\\codex.exe plus helpers code-mode-host, codex-exec-server, codex-path\\rg.exe, codex-resources\\codex-command-runner.exe and codex-windows-sandbox-setup.exe. Config/auth under ~/.codex (CODEX_HOME).",
     "checkver": {
         "github": "https://api.github.com/repos/openai/codex/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == false)].tag_name",
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-aarch64-pc-windows-msvc.exe#/codex.exe"
+                "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-package-aarch64-pc-windows-msvc.tar.gz"
             },
             "64bit": {
-                "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-x86_64-pc-windows-msvc.exe#/codex.exe"
+                "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-package-x86_64-pc-windows-msvc.tar.gz"
             }
         }
     }
