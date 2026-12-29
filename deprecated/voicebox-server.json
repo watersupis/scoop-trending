@@ -1,0 +1,15 @@
+{
+    "version": "0.5.0",
+    "description": "The open-source AI voice studio. Clone, dictate, create.",
+    "homepage": "https://github.com/jamiepine/voicebox",
+    "license": "MIT",
+    "url": "https://github.com/jamiepine/voicebox/releases/download/v0.5.0/voicebox-server-cuda.tar.gz",
+    "hash": "976b99e0e818ecd620b4a9a421cc6b8fced6153902d0e41f6dd254f6e5d94db4",
+    "notes": "Deprecated 2026-12-29: voicebox-server is the CUDA backend component that the Voicebox desktop app downloads automatically from within the app (Windows NVIDIA); it is not a standalone install and duplicates the voicebox package. The asset was also renamed (voicebox-server-cuda-windows-x86_64.tar.gz, ~1 GB) so checkver/autoupdate no longer resolve. Install the desktop app (voicebox) instead.",
+    "checkver": {
+        "github": "https://github.com/jamiepine/voicebox"
+    },
+    "autoupdate": {
+        "url": "https://github.com/jamiepine/voicebox/releases/download/v$version/voicebox-server-cuda.tar.gz"
+    }
+}
