@@ -5,11 +5,18 @@
     "license": "Apache-2.0",
     "url": "https://github.com/JustVugg/colibri/releases/download/v2.5.0/colibri-v2.5.0-windows-x86_64.zip",
     "hash": "6e3b0e85705fb52a4ddbd2990878342f44674d02e2f43e543e6d7664c74c88d1",
+    "bin": "colibri.exe",
+    "shortcuts": [
+        [
+            "colibri-desktop.exe",
+            "Colibri"
+        ]
+    ],
+    "notes": "Official install.ps1 installs under %LOCALAPPDATA%\\colibri with PATH + Start-menu entries; Scoop shim/shortcut replace those. The engine package for your GPU/CPU and the model are downloaded on first launch.",
     "checkver": {
         "github": "https://github.com/JustVugg/colibri"
     },
     "autoupdate": {
         "url": "https://github.com/JustVugg/colibri/releases/download/v$version/colibri-v$version-windows-x86_64.zip"
-    },
-    "bin": "colibri.exe"
+    }
 }
