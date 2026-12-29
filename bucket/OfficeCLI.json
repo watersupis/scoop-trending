@@ -3,17 +3,25 @@
     "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation requir",
     "homepage": "https://github.com/iOfficeAI/OfficeCLI",
     "license": "Apache-2.0",
+    "notes": "Single self-contained binary (.NET runtime embedded, no Office needed). OFFICECLI_SKIP_UPDATE=1 is set so it does not self-update outside Scoop; do not run 'officecli install' (it copies itself to %LOCALAPPDATA%\\OfficeCLI and edits PATH). Config lives in ~/.officecli/config.json. The official irm|iex installer does the same LOCALAPPDATA+PATH install and also drops an agent skill into detected agent config dirs.",
     "architecture": {
         "arm64": {
             "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.167/officecli-win-arm64.exe#/OfficeCLI.exe",
-            "hash": "f4803f60f05b2c5859c40e9d158cd0878a4a80d44921e473383aa6290c2e2241",
-            "bin": "OfficeCLI.exe"
+            "hash": "f4803f60f05b2c5859c40e9d158cd0878a4a80d44921e473383aa6290c2e2241"
         },
         "64bit": {
             "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.167/officecli-win-x64.exe#/OfficeCLI.exe",
-            "hash": "438f2b8ea82b5da25e1633b9d2cceb148b8f98179925a9cd89d6c889942f9b9f",
-            "bin": "OfficeCLI.exe"
+            "hash": "438f2b8ea82b5da25e1633b9d2cceb148b8f98179925a9cd89d6c889942f9b9f"
         }
+    },
+    "bin": [
+        [
+            "OfficeCLI.exe",
+            "officecli"
+        ]
+    ],
+    "env_set": {
+        "OFFICECLI_SKIP_UPDATE": "1"
     },
     "checkver": {
         "github": "https://github.com/iOfficeAI/OfficeCLI"
