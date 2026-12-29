@@ -5,9 +5,8 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.28/strata-control-0.1.75.0-windows-x86_64.zip",
-            "hash": "sha256:5cb7fcb867f56db78270b020a4fb3d8930136a409e28a42063ba752b0f38fa52",
-            "bin": "python/python.exe"
+            "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.28/Strata-0.2.28-windows-x64-setup.exe#/dl.7z",
+            "hash": "826fa7ee7ecf63f3fcde7a8555f033670ab85bc429a9f28d20b2f3e6e6ccf4b1"
         }
     },
     "checkver": {
@@ -16,8 +15,17 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Niko1221/Strata/releases/download/v$version/strata-control-0.1.75.0-windows-x86_64.zip"
+                "url": "https://github.com/Niko1221/Strata/releases/download/v$version/Strata-$version-windows-x64-setup.exe#/dl.7z"
             }
         }
-    }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "bin": "Strata.exe",
+    "shortcuts": [
+        [
+            "Strata.exe",
+            "Strata"
+        ]
+    ],
+    "notes": "Desktop app (Tauri NSIS installer extracted portably; per-user, no admin). On first start it downloads the GPU engine and model. Requires Windows x64 with NVIDIA/AMD GPU and WebView2 runtime. Terminal alternative: upstream install.ps1 (strata launch). Do not use the in-app updater inside the Scoop install; use 'scoop update Strata'."
 }
