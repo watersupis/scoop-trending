@@ -2,8 +2,14 @@
     "version": "0.24.6",
     "description": "Effortlessly compose, extend, and observe every service in real-time for the first time ever.",
     "homepage": "https://github.com/iii-hq/iii",
-    "license": "unknown",
+    "license": "Elastic-2.0",
+    "notes": "Console component of iii. Newer iii releases (e.g. v0.28.2) ship no iii-console asset, so this package stays at the last release that contains it.",
     "architecture": {
+        "64bit": {
+            "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-x86_64-pc-windows-msvc.zip",
+            "hash": "c5679f4b1e749d2b0691c02c02cfb83e0bed397dd99fbfd2db0e52040143d189",
+            "bin": "iii-console.exe"
+        },
         "arm64": {
             "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-aarch64-pc-windows-msvc.zip",
             "hash": "8eca5e083abd2f62fbc00ec04524f882b63bd6f993d7e309cb2db1761a06cd3d",
@@ -23,6 +29,9 @@
     },
     "autoupdate": {
         "architecture": {
+            "64bit": {
+                "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-console-x86_64-pc-windows-msvc.zip"
+            },
             "arm64": {
                 "url": "https://github.com/iii-hq/iii/releases/download/iii/v$version/iii-console-aarch64-pc-windows-msvc.zip"
             },
