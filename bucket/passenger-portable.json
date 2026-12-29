@@ -8,13 +8,19 @@
             "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-windows-arm64-portable.zip",
             "hash": "babaa6574834cf6955d38b20f6ce5a8fd3b1d678e9d5dcfcd9dcac46ef5a9e51",
             "extract_dir": "Passenger",
-            "bin": "Passenger.exe"
+            "bin": [
+                "Passenger.exe",
+                "bin/passenger-ide.exe"
+            ]
         },
         "64bit": {
             "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-windows-x64-portable.zip",
             "hash": "73b46eb3ea99f5789d03a610434d68f06e26ec82d26b3291ebe453c582edf020",
             "extract_dir": "Passenger",
-            "bin": "Passenger.exe"
+            "bin": [
+                "Passenger.exe",
+                "bin/passenger-ide.exe"
+            ]
         }
     },
     "checkver": {
@@ -29,5 +35,16 @@
                 "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-x64-portable.zip"
             }
         }
-    }
+    },
+    "shortcuts": [
+        [
+            "Passenger.exe",
+            "Passenger"
+        ]
+    ],
+    "persist": "data",
+    "suggest": {
+        ".NET SDK": "dotnet-sdk"
+    },
+    "notes": "Portable IDE; the persisted data folder keeps settings/layout/history in the install dir (official portable mode). Building C#/.NET projects needs a .NET SDK. The installer build is available via winget install PassengerIDE.Passenger."
 }
