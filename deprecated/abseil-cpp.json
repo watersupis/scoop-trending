@@ -1,0 +1,17 @@
+{
+    "version": "20260817.0",
+    "description": "Abseil Common Libraries (C++)",
+    "homepage": "https://github.com/abseil/abseil-cpp",
+    "license": "Apache-2.0",
+    "url": "https://github.com/abseil/abseil-cpp/releases/download/20260817.0/abseil-cpp-20260817.0.tar.gz",
+    "hash": "f7e05179df39c45434cad433f5783840bb3788ef322976f9138bc6b72b3a107d",
+    "checkver": {
+        "github": "https://github.com/abseil/abseil-cpp"
+    },
+    "autoupdate": {
+        "url": "https://github.com/abseil/abseil-cpp/releases/download/$version/abseil-cpp-$version.tar.gz",
+        "extract_dir": "abseil-cpp-$version"
+    },
+    "extract_dir": "abseil-cpp-20260817.0",
+    "notes": "Deprecated 2026-12-29: upstream publishes only the abseil-cpp source tarball (a C++ library, verified by download: 1677 source files, no .exe); bin pointed at ci/windows_clangcl_bazel.bat. Official use is via CMake/Bazel FetchContent or a package manager (vcpkg/conan), not a Scoop-shimmable program."
+}
