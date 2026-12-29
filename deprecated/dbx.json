@@ -22,5 +22,6 @@
                 ]
             }
         }
-    }
+    },
+    "notes": "Deprecated: installer (setup exe) variant; use dbx-portable in this bucket (official portable zip, data persisted). Official install: setup exe / winget t8y2.dbx / upstream Scoop bucket t8y2/scoop-bucket."
 }
