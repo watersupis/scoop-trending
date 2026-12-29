@@ -41,5 +41,6 @@
                 "extract_dir": "scrcpy-winarm64-v$version"
             }
         }
-    }
+    },
+    "notes": "adb.exe is bundled in the official zip, so no separate adb package is needed. Enable USB debugging on the Android device (Android 5.0+; audio forwarding needs Android 11+)."
 }
