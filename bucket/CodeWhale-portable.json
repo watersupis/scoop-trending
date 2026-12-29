@@ -1,16 +1,38 @@
 {
     "version": "0.10.5",
     "description": "DeepSeek + MiMo coding agent in terminal",
-    "homepage": "https://github.com/Hmbown/CodeWhale",
+    "homepage": "https://github.com/codewhale-hq/Codewhale",
     "license": "MIT",
-    "url": "https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-windows-x64-portable.zip",
-    "hash": "f54a5d88ec3cedbe91131aaf1106db2b0f1e3b547859349cd0dcb87a7449b2ec",
+    "notes": "Official portable archive (codewhale.exe + codew.exe + notices). Terminal coding agent; run 'codewhale' in a git repo and use /connect to choose a model provider (API key required for cloud providers). Config/state lives in ~/.codewhale. Update via Scoop, not 'codewhale update'.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-x64-portable.zip",
+            "hash": "f54a5d88ec3cedbe91131aaf1106db2b0f1e3b547859349cd0dcb87a7449b2ec",
+            "extract_dir": "codewhale-windows-x64-portable"
+        },
+        "arm64": {
+            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-arm64-portable.zip",
+            "hash": "54c78b0c8f613bcff69295d41ac4253ecd83fff33ad927dfead5b4425c509942",
+            "extract_dir": "codewhale-windows-arm64-portable"
+        }
+    },
+    "bin": [
+        "codewhale.exe",
+        "codew.exe"
+    ],
     "checkver": {
-        "github": "https://github.com/Hmbown/CodeWhale"
+        "github": "https://github.com/codewhale-hq/Codewhale"
     },
     "autoupdate": {
-        "url": "https://github.com/Hmbown/CodeWhale/releases/download/v$version/codewhale-windows-x64-portable.zip"
-    },
-    "extract_dir": "codewhale-windows-x64-portable",
-    "bin": "codewhale.exe"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v$version/codewhale-windows-x64-portable.zip",
+                "extract_dir": "codewhale-windows-x64-portable"
+            },
+            "arm64": {
+                "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v$version/codewhale-windows-arm64-portable.zip",
+                "extract_dir": "codewhale-windows-arm64-portable"
+            }
+        }
+    }
 }
