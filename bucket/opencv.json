@@ -3,24 +3,49 @@
     "description": "Open Source Computer Vision Library",
     "homepage": "https://github.com/opencv/opencv",
     "license": "Apache-2.0",
-    "url": "https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows.exe#/opencv.7z",
-    "hash": "7f3365154dcc3543eb75855e9dd1e144e94c7f666be16ed2e563faa5d93b0b7b",
-    "bin": [
-        "build/x64/vc16/bin/opencv_version.exe",
-        "build/x64/vc16/bin/opencv_interactive-calibration.exe",
-        "build/x64/vc16/bin/opencv_model_diagnostics.exe",
-        "build/x64/vc16/bin/opencv_camera_enumerate.exe"
-    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows.exe#/opencv.7z",
+            "hash": "7f3365154dcc3543eb75855e9dd1e144e94c7f666be16ed2e563faa5d93b0b7b",
+            "extract_dir": "opencv",
+            "bin": [
+                "build/x64/vc16/bin/opencv_version.exe",
+                "build/x64/vc16/bin/opencv_interactive-calibration.exe",
+                "build/x64/vc16/bin/opencv_model_diagnostics.exe",
+                "build/x64/vc16/bin/opencv_camera_enumerate.exe"
+            ],
+            "env_set": {
+                "OPENCV_DIR": "$dir\\build"
+            },
+            "env_add_path": "build\\x64\\vc16\\bin"
+        },
+        "arm64": {
+            "url": "https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows-arm64.exe#/opencv.7z",
+            "hash": "171f06fbb234da354811088651bfc350b11081d581c03512aee53d6ff0935eff",
+            "bin": [
+                "ARM64/vc17/bin/opencv_version.exe",
+                "ARM64/vc17/bin/opencv_interactive-calibration.exe",
+                "ARM64/vc17/bin/opencv_model_diagnostics.exe",
+                "ARM64/vc17/bin/opencv_camera_enumerate.exe"
+            ],
+            "env_set": {
+                "OPENCV_DIR": "$dir"
+            },
+            "env_add_path": "ARM64\\vc17\\bin"
+        }
+    },
     "checkver": {
         "github": "https://github.com/opencv/opencv"
     },
     "autoupdate": {
-        "url": "https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows.exe#/opencv.7z"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows.exe#/opencv.7z"
+            },
+            "arm64": {
+                "url": "https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows-arm64.exe#/opencv.7z"
+            }
+        }
     },
-    "extract_dir": "opencv",
-    "env_set": {
-        "OPENCV_DIR": "$dir\\build"
-    },
-    "env_add_path": "build\\x64\\vc16\\bin",
-    "notes": "Prebuilt C++ library tree (headers/libs/DLLs under build\\), not an end-user app; OPENCV_DIR points at build for CMake. Python users should use pip install opencv-python instead. Upstream also publishes a windows-arm64 archive, not included here."
+    "notes": "Prebuilt C++ library tree (headers/libs/DLLs), not an end-user app; OPENCV_DIR points at the CMake config root (build\\ on x64, package root on arm64). Python users should use pip install opencv-python instead."
 }
