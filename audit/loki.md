@@ -4,6 +4,15 @@ Upstream: https://github.com/grafana/loki
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/grafana/loki/releases/tag/v3.7.11
+- Windows 安装说明: https://grafana.com/docs/loki/latest/installation/
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/grafana/loki/releases/download/v3.7.11/loki-windows-amd64.exe.zip
+  - https://github.com/grafana/loki/releases/download/v3.7.11/logcli-windows-amd64.exe.zip
+
 - Version: 3.7.11
 - Conclusion: fixed
 - Changes: Main asset changed logcli -> loki server zip, logcli kept as second url/bin with aliases; notes added.

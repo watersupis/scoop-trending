@@ -4,6 +4,15 @@ Upstream: https://github.com/magnitudedev/magnitude
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.58
+- Windows 安装说明: https://magnitude.dev/download
+- 安装脚本: https://magnitude.dev/install.ps1
+- 资产直链:
+  - https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.58/magnitude-cli-windows-x64-msvc.tar.gz
+  - https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.58/magnitude-cli-windows-arm64-msvc.tar.gz
+
 - Version: 0.3.58
 - Conclusion: fixed
 - Changes: Asset acn component -> magnitude-cli tar.gz (64bit + arm64 added); bin bin/magnitude-cli.exe alias magnitude from verified contents.

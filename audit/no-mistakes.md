@@ -4,6 +4,15 @@ Upstream: https://github.com/kunchenguid/no-mistakes
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/kunchenguid/no-mistakes/releases/tag/v1.106.1
+- Windows 安装说明: https://kunchenguid.github.io/no-mistakes/start-here/installation/
+- 安装脚本: https://github.com/kunchenguid/no-mistakes/blob/HEAD/docs/install.sh
+- 资产直链:
+  - https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-amd64.zip
+  - https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-arm64.zip
+
 - Version: 1.106.1
 - Conclusion: ok
 - Changes: No manifest change; both arch assets, hashes and bin verified.

@@ -4,6 +4,15 @@ Upstream: https://github.com/MoonshotAI/kimi-code
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.11.1
+- Windows 安装说明: https://github.com/MoonshotAI/kimi-code#install
+- 安装脚本: https://code.kimi.com/kimi-code/install.ps1
+- 资产直链:
+  - https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai/kimi-code%402.11.1/kimi-code-win32-x64.zip
+  - https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai/kimi-code%402.11.1/kimi-code-win32-arm64.zip
+
 - Version: 2.11.1
 - Conclusion: fixed
 - Changes: Added suggest git (Git Bash requirement) and notes; assets/hashes/bin verified.

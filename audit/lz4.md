@@ -4,6 +4,15 @@ Upstream: https://github.com/lz4/lz4
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/lz4/lz4/releases/tag/v1.11.0
+- Windows 安装说明: https://github.com/lz4/lz4#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/lz4/lz4/releases/download/v1.11.0/lz4_win64_v1_11_0.zip
+  - https://github.com/lz4/lz4/releases/download/v1.11.0/lz4_win32_v1_11_0.zip
+
 - Version: 1.11.0
 - Conclusion: fixed
 - Changes: 64bit asset source tarball -> lz4_win64 zip; bin lz4.exe both arches; autoupdate uses $underscoreVersion.

@@ -4,6 +4,14 @@ Upstream: https://github.com/Kong/insomnia
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Kong/insomnia/releases/tag/core%4013.5.0
+- Windows 安装说明: https://github.com/Kong/insomnia#get-started-for-free
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-nsis-13.5.0.exe
+
 - Version: 13.5.0
 - Conclusion: fixed
 - Changes: URL changed from Squirrel installer shimmed as the app to NSIS installer extracted portably (#/dl.7z + nested app-64.7z expand); bin/shortcuts Insomnia.exe; hash from asset digest (>500MB).

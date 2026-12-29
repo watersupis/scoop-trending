@@ -4,6 +4,14 @@ Upstream: https://github.com/logto-io/logto
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/logto-io/logto/releases/tag/v1.47.0
+- Windows 安装说明: 上游无 Windows 安装说明
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/logto-io/logto/releases/download/v1.47.0/logto.tar.gz
+
 - Version: 1.47.0
 - Conclusion: deprecated
 - Changes: Moved to deprecated/ with notes giving Docker/npm+PostgreSQL official routes.

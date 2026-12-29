@@ -4,6 +4,15 @@ Upstream: https://github.com/jdx/mise
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/jdx/mise/releases/tag/v2026.12.21
+- Windows 安装说明: https://mise.jdx.dev/installing-mise.html
+- 安装脚本: https://mise.run/powershell
+- 资产直链:
+  - https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-x64.zip
+  - https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-arm64.zip
+
 - Version: 2026.12.21
 - Conclusion: fixed
 - Changes: Asset bare exe -> release zip (mise.exe + mise-shim.exe), extract_dir mise/bin; notes on shell activation.

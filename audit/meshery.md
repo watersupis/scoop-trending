@@ -4,6 +4,14 @@ Upstream: https://github.com/meshery/meshery
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/meshery/meshery/releases/tag/v1.0.88
+- Windows 安装说明: https://docs.meshery.io/installation/mesheryctl/windows
+- 安装脚本: https://meshery.io/install
+- 资产直链:
+  - https://github.com/meshery/meshery/releases/download/v1.0.88/mesheryctl_1.0.88_Windows_x86_64.zip
+
 - Version: 1.0.88
 - Conclusion: fixed
 - Changes: Added notes (mesheryctl only; server needs Docker/Kubernetes); asset/hash/bin verified.

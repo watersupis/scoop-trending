@@ -4,6 +4,15 @@ Upstream: https://github.com/majd/ipatool
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/majd/ipatool/releases/tag/v2.8.3
+- Windows 安装说明: https://github.com/majd/ipatool#linux-and-windows
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-amd64.tar.gz
+  - https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz
+
 - Version: 2.8.3
 - Conclusion: fixed
 - Changes: bin corrected to ipatool-2.8.3-windows-<arch>.exe with ipatool alias; autoupdate bin templated with $version.

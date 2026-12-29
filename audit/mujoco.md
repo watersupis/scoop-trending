@@ -4,6 +4,14 @@ Upstream: https://github.com/google-deepmind/mujoco
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/google-deepmind/mujoco/releases/tag/4.2.0
+- Windows 安装说明: https://github.com/google-deepmind/mujoco#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/google-deepmind/mujoco/releases/download/4.2.0/mujoco-4.2.0-windows-x86_64.zip
+
 - Version: 4.2.0
 - Conclusion: fixed
 - Changes: bin expanded from verified contents (studio + simulate), env_add_path bin, notes added.

@@ -4,6 +4,15 @@ Upstream: https://github.com/MoonshotAI/kimi-cli
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/MoonshotAI/kimi-cli/releases/tag/1.52.0
+- Windows 安装说明: https://moonshotai.github.io/kimi-cli/en/guides/getting-started.html
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-x86_64-pc-windows-msvc-onedir.zip
+  - https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-aarch64-pc-windows-msvc-onedir.zip
+
 - Version: 1.52.0
 - Conclusion: fixed
 - Changes: Added notes: archived upstream, migrate to kimi-code, kimi shim conflict.

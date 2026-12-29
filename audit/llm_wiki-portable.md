@@ -4,6 +4,14 @@ Upstream: https://github.com/nashsu/llm_wiki
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/nashsu/llm_wiki/releases/tag/v0.6.13
+- Windows 安装说明: https://github.com/nashsu/llm_wiki#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/nashsu/llm_wiki/releases/download/v0.6.13/LLM-Wiki-0.6.13-windows-x64-portable.zip
+
 - Version: 0.6.13
 - Conclusion: fixed
 - Changes: Added shortcuts; bin/asset/hash verified.

@@ -4,6 +4,15 @@ Upstream: https://github.com/superradcompany/microsandbox
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/superradcompany/microsandbox/releases/tag/v0.8.7
+- Windows 安装说明: https://github.com/superradcompany/microsandbox#install-the-cli
+- 安装脚本: https://install.microsandbox.dev/windows
+- 资产直链:
+  - https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-windows-x86_64.zip
+  - https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-windows-aarch64.zip
+
 - Version: 0.8.7
 - Conclusion: fixed
 - Changes: Asset msb-metrics exe -> microsandbox-windows bundle zip (msb.exe + libkrunfw.dll); bin msb with microsandbox alias; notes WHP requirement.

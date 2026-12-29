@@ -4,6 +4,14 @@ Upstream: https://github.com/mvanhorn/last30days-skill
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2
+- Windows 安装说明: https://github.com/mvanhorn/last30days-skill#install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-windows-amd64.exe
+
 - Version: 5.1.2
 - Conclusion: deprecated
 - Changes: Moved to deprecated/ with notes giving the official skill/plugin install routes.

@@ -4,6 +4,15 @@ Upstream: https://github.com/localsend/localsend
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/localsend/localsend/releases/tag/v1.19.1
+- Windows 安装说明: https://github.com/localsend/localsend#download
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.zip
+  - https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-arm-64.zip
+
 - Version: 1.19.1
 - Conclusion: fixed
 - Changes: Replaced arm64-only CLI exe with GUI portable zips (64bit + arm64); bin localsend_app.exe/shortcuts/persist settings.json set from verified contents.

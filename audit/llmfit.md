@@ -4,6 +4,15 @@ Upstream: https://github.com/AlexsJones/llmfit
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/AlexsJones/llmfit/releases/tag/v1.1.28
+- Windows 安装说明: https://github.com/AlexsJones/llmfit#windows
+- 安装脚本: https://llmfit.axjns.dev/install.sh
+- 资产直链:
+  - https://github.com/AlexsJones/llmfit/releases/download/v1.1.28/llmfit-v1.1.28-x86_64-pc-windows-msvc.zip
+  - https://github.com/AlexsJones/llmfit/releases/download/v1.1.28/llmfit-v1.1.28-aarch64-pc-windows-msvc.zip
+
 - Version: 1.1.28
 - Conclusion: ok
 - Changes: No manifest change; both arch assets, hashes, extract_dir and bin verified.

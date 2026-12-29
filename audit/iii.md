@@ -4,6 +4,16 @@ Upstream: https://github.com/iii-hq/iii
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/iii-hq/iii/releases/tag/iii/v0.28.2
+- Windows 安装说明: https://iii.dev/docs/install
+- 安装脚本: https://iii.dev/registry/install/iii/latest.ps1
+- 资产直链:
+  - https://github.com/iii-hq/iii/releases/download/iii/v0.28.2/iii-x86_64-pc-windows-msvc.zip
+  - https://github.com/iii-hq/iii/releases/download/iii/v0.28.2/iii-aarch64-pc-windows-msvc.zip
+  - https://github.com/iii-hq/iii/releases/download/iii/v0.28.2/iii-i686-pc-windows-msvc.zip
+
 - Version: 0.28.2
 - Conclusion: fixed
 - Changes: Added missing 64bit (x86_64-pc-windows-msvc) architecture; license unknown -> Elastic-2.0 (engine/CLI per README).

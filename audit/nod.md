@@ -4,6 +4,14 @@ Upstream: https://github.com/n8n-io/nod
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4
+- Windows 安装说明: https://nod.n8n.io/docs/get-started/install-desktop/
+- 安装脚本: https://github.com/n8n-io/nod/releases/download/nod-v0.11.4/nod-install.ps1
+- 资产直链:
+  - https://github.com/n8n-io/nod/releases/download/nod-v0.11.4/nod-Runtime-win32-x64.tar.gz
+
 - Version: 0.11.4
 - Conclusion: deprecated
 - Changes: Moved to deprecated/ with notes: use the official Setup/bootstrapper (runtime bundle + WSL setup not expressible in Scoop).

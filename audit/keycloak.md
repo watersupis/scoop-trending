@@ -4,6 +4,14 @@ Upstream: https://github.com/keycloak/keycloak
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/keycloak/keycloak/releases/tag/26.8.4
+- Windows 安装说明: https://www.keycloak.org/downloads.html
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/keycloak/keycloak/releases/download/26.8.4/keycloak-26.8.4.zip
+
 - Version: 26.8.4
 - Conclusion: fixed
 - Changes: Switched tar.gz -> zip distribution; added suggest JDK, notes (kc.bat start-dev, JAVA_HOME) and persist conf/data.

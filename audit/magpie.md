@@ -4,6 +4,15 @@ Upstream: https://github.com/yetone/magpie
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/yetone/magpie/releases/tag/v0.1.7946
+- Windows 安装说明: https://github.com/yetone/magpie#quick-start
+- 安装脚本: https://usemagpie.ai/install.sh
+- 资产直链:
+  - https://github.com/yetone/magpie/releases/download/v0.1.7946/magpie-cli-windows-amd64.exe
+  - https://github.com/yetone/magpie/releases/download/v0.1.7946/magpie-cli-windows-arm64.exe
+
 - Version: 0.1.7946
 - Conclusion: fixed
 - Changes: Added notes (terminal/CLI build vs desktop exe, config location); assets/hashes/bin verified.

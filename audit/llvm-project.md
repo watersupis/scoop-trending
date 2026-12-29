@@ -4,6 +4,15 @@ Upstream: https://github.com/llvm/llvm-project
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.7
+- Windows 安装说明: 上游无 Windows 安装说明
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/clang%2Bllvm-23.1.7-x86_64-pc-windows-msvc.tar.xz
+  - https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/clang%2Bllvm-23.1.7-aarch64-pc-windows-msvc.tar.xz
+
 - Version: 23.1.7
 - Conclusion: fixed
 - Changes: Added per-arch extract_dir (clang+llvm-<version>-<arch>-pc-windows-msvc), env_add_path bin, bin shims for clang/clang++/lld-link/llvm-config and notes; autoupdate extract_dir templated.

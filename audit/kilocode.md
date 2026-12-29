@@ -4,6 +4,15 @@ Upstream: https://github.com/Kilo-Org/kilocode
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Kilo-Org/kilocode/releases/tag/v7.2.1
+- Windows 安装说明: https://github.com/Kilo-Org/kilocode#installation
+- 安装脚本: https://kilo.ai/cli/install
+- 资产直链:
+  - https://github.com/Kilo-Org/kilocode/releases/download/v7.2.1/kilo-windows-x64.zip
+  - https://github.com/Kilo-Org/kilocode/releases/download/v7.2.1/kilo-windows-arm64.zip
+
 - Version: 7.2.1
 - Conclusion: fixed
 - Changes: 64bit asset changed kilo-windows-x64-baseline.zip -> kilo-windows-x64.zip (hash updated); arm64 unchanged.

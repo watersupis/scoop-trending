@@ -4,6 +4,14 @@ Upstream: https://github.com/n0-computer/iroh
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/n0-computer/iroh/releases/tag/v1.7.0
+- Windows 安装说明: 上游无 Windows 安装说明
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-dns-server-v1.7.0-x86_64-pc-windows-msvc.zip
+
 - Version: 1.7.0
 - Conclusion: fixed
 - Changes: Added notes clarifying dns-server component; asset/hash/bin verified.

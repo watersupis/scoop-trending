@@ -4,6 +4,15 @@ Upstream: https://github.com/1jehuang/jcode
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/1jehuang/jcode/releases/tag/v1.12.0
+- Windows 安装说明: https://github.com/1jehuang/jcode#installation
+- 安装脚本: https://jcode.sh/install.ps1
+- 资产直链:
+  - https://github.com/1jehuang/jcode/releases/download/v1.12.0/jcode-windows-x86_64.exe
+  - https://github.com/1jehuang/jcode/releases/download/v1.12.0/jcode-windows-aarch64.exe
+
 - Version: 1.12.0
 - Conclusion: ok
 - Changes: No manifest change; both arch assets, hashes and bin verified.

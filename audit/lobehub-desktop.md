@@ -4,6 +4,14 @@ Upstream: https://github.com/lobehub/lobehub
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/lobehub/lobehub/releases/tag/v2.3.12
+- Windows 安装说明: https://lobehub.com/docs/usage/getting-started/get-lobehub
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-setup.exe
+
 - Version: 2.3.12
 - Conclusion: fixed
 - Changes: Asset changed to LobeHub setup.exe (#/dl.7z portable extract); bin/shortcuts/pre_install set from verified NSIS contents; license corrected.

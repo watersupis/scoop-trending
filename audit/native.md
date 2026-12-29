@@ -4,6 +4,15 @@ Upstream: https://github.com/vercel-labs/native
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/vercel-labs/native/releases/tag/v0.11.1
+- Windows 安装说明: https://native-sdk.dev/docs/quick-start
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/vercel-labs/native/releases/download/v0.11.1/native-sdk-win32-x64.exe
+  - https://github.com/vercel-labs/native/releases/download/v0.11.1/native-sdk-win32-arm64.exe
+
 - Version: 0.11.1
 - Conclusion: fixed
 - Changes: Added suggest (Node.js 24+, Zig) and notes; assets/hashes/bin verified.
