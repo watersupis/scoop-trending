@@ -4,6 +4,15 @@ Upstream: https://github.com/horizon-rust/horizon
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/horizon-rust/horizon/releases/tag/v0.2.97
+- Windows 安装说明: https://playhorizon.dev/docs/install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/horizon-rust/horizon/releases/download/v0.2.97/horizon-windows-x64.zip
+
+
 - Version: 0.2.97
 - Conclusion: fixed
 - Changes: Added notes (Minecraft Java Edition requirement), shortcuts, and horizon-server/horizon-ctl bins (all verified in zip).

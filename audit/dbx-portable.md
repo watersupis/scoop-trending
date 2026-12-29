@@ -4,6 +4,16 @@ Upstream: [t8y2/dbx](https://github.com/t8y2/dbx)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/t8y2/dbx/releases/tag/v0.6.85
+- Windows 安装说明: https://github.com/t8y2/dbx#install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/t8y2/dbx/releases/download/v0.6.85/DBX_0.6.85_arm64-portable.zip
+  - https://github.com/t8y2/dbx/releases/download/v0.6.85/DBX_0.6.85_x64-portable.zip
+
+
 - Version: 0.6.85
 - Assets:
   - `DBX_0.6.85_arm64-portable.zip` (arm64, 46550860 bytes, sha256 `ad312edaa887f3786da7d081e701bac2fb65ce59b38daccbcc3315b398ee1d36`, hash_source: asset_digest)

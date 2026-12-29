@@ -4,6 +4,15 @@ Upstream: [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Companion-Inc/feynman/releases/tag/v0.5.92
+- Windows 安装说明: https://github.com/Companion-Inc/feynman#install
+- 安装脚本: https://feynman.is/install.ps1
+- 资产直链:
+  - https://github.com/advaitpaliwal/feynman/releases/download/v0.5.92/feynman-0.5.92-win32-x64.zip
+
+
 - Version: 0.5.92
 - Assets:
   - `feynman-0.5.92-win32-x64.zip` (-, 128825024 bytes, sha256 `55721aeb73096578acc946e7b486d138d5c293e3d5b37f4657c0d56cc70414ff`, hash_source: asset_digest)

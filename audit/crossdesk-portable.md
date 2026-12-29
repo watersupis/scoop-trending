@@ -4,6 +4,16 @@ Upstream: [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-1-20261228
+- Windows 安装说明: https://github.com/kunkundi/crossdesk#download-and-platform-support
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/kunkundi/crossdesk/releases/download/v1.7.14-1-20261228/crossdesk-win-x64-portable-v1.7.14-1-20261228.zip
+  - https://github.com/kunkundi/crossdesk/releases/download/v1.7.14-1-20261228/crossdesk-win-x86-portable-v1.7.14-1-20261228.zip
+
+
 - Version: 1.7.14-1-20261228
 - Assets:
   - `crossdesk-win-x64-portable-v1.7.14-1-20261228.zip` (64bit, 32840784 bytes, sha256 `ebabf4bc61725a518bd7a47155e6c267def57ce3258258f8f0f334754d399fc6`, hash_source: asset_digest)

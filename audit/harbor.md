@@ -4,6 +4,15 @@ Upstream: [goharbor/harbor](https://github.com/goharbor/harbor)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/goharbor/harbor/releases/tag/v2.15.5
+- Windows 安装说明: 上游无 Windows 安装说明
+- 安装脚本: https://github.com/goharbor/harbor/blob/HEAD/make/install.sh
+- 资产直链:
+  - https://github.com/goharbor/harbor/releases/download/v2.15.5/harbor-offline-installer-v2.15.5.tgz
+
+
 - Version: 2.15.5
 - Assets:
   - `harbor-offline-installer-v2.15.5.tgz` (-, 783838458 bytes, sha256 `18f9d4c47ad603743591e814b6c32136532ba7670132a94f4d9661f0fe46882c`, hash_source: asset_digest)

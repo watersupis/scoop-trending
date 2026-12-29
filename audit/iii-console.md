@@ -4,6 +4,17 @@ Upstream: https://github.com/iii-hq/iii
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/iii-hq/iii/releases/tag/iii/v0.24.6
+- Windows 安装说明: https://github.com/iii-hq/iii#install
+- 安装脚本: https://iii.dev/registry/install/iii/latest.ps1
+- 资产直链:
+  - https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-x86_64-pc-windows-msvc.zip
+  - https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-aarch64-pc-windows-msvc.zip
+  - https://github.com/iii-hq/iii/releases/download/iii/v0.24.6/iii-console-i686-pc-windows-msvc.zip
+
+
 - Version: 0.24.6
 - Conclusion: fixed
 - Changes: Added missing 64bit architecture; license unknown -> Elastic-2.0; notes on version lag.

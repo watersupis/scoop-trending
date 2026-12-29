@@ -4,6 +4,15 @@ Upstream: [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAge
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build
+- Windows 安装说明: https://github.com/NationalSecurityAgency/ghidra#install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip
+
+
 - Version: 12.2
 - Assets:
   - `ghidra_12.2_PUBLIC_20261016.zip` (-, 569712708 bytes, sha256 `2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67`, hash_source: asset_digest)

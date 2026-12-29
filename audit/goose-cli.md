@@ -4,6 +4,15 @@ Upstream: [aaif-goose/goose](https://github.com/aaif-goose/goose)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/aaif-goose/goose/releases/tag/v1.64.0
+- Windows 安装说明: https://github.com/aaif-goose/goose#use-goose
+- 安装脚本: https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh
+- 资产直链:
+  - https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose-x86_64-pc-windows-msvc.zip
+
+
 - Version: 1.64.0
 - Assets:
   - `goose-x86_64-pc-windows-msvc.zip` (64bit, 54034204 bytes, sha256 `a02da1200886369806c601bc0772acfdd8da6814d20b936a6ff3928b6537ba60`, hash_source: download)

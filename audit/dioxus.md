@@ -4,6 +4,16 @@ Upstream: [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/DioxusLabs/dioxus/releases/tag/v0.7.12
+- Windows 安装说明: https://dioxuslabs.com/learn/0.7/getting_started/#windows
+- 安装脚本: https://dioxuslabs.com/install.sh
+- 资产直链:
+  - https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-aarch64-pc-windows-msvc.zip
+  - https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-x86_64-pc-windows-msvc.zip
+
+
 - Version: 0.7.12
 - Assets:
   - `dx-aarch64-pc-windows-msvc.zip` (arm64, 28169862 bytes, sha256 `39ccc00f383be099434aec2b349895afad9e1772e2563b3d01b9c67d9d01a7d0`, hash_source: asset_digest)

@@ -4,6 +4,16 @@ Upstream: https://github.com/gohugoio/hugo
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/gohugoio/hugo/releases/tag/v0.173.2
+- Windows 安装说明: https://github.com/gohugoio/hugo#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/gohugoio/hugo/releases/download/v0.173.2/hugo_0.173.2_windows-amd64.zip
+  - https://github.com/gohugoio/hugo/releases/download/v0.173.2/hugo_0.173.2_windows-arm64.zip
+
+
 - Version: 0.173.2
 - Conclusion: ok
 - Changes: No manifest change; both architecture assets, hashes and bin re-verified.

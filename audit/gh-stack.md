@@ -4,6 +4,17 @@ Upstream: [github/gh-stack](https://github.com/github/gh-stack)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/github/gh-stack/releases/tag/v0.3.0
+- Windows 安装说明: https://github.com/github/gh-stack#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/github/gh-stack/releases/download/v0.3.0/windows-386.exe
+  - https://github.com/github/gh-stack/releases/download/v0.3.0/windows-amd64.exe
+  - https://github.com/github/gh-stack/releases/download/v0.3.0/windows-arm64.exe
+
+
 - Version: 0.3.0
 - Assets:
   - `windows-386.exe` (32bit, 26206720 bytes, sha256 `2421864f27c3b6b59d6113d723bf674730490f7a6580865342db7b2921672256`, hash_source: asset_digest)

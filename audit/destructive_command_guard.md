@@ -4,6 +4,16 @@ Upstream: [Dicklesworthstone/destructive_command_guard](https://github.com/Dickl
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Dicklesworthstone/destructive_command_guard/releases/tag/v0.18.1
+- Windows 安装说明: https://github.com/Dicklesworthstone/destructive_command_guard/blob/HEAD/docs/windows.md#verified-release-installation
+- 安装脚本: https://github.com/Dicklesworthstone/destructive_command_guard/blob/HEAD/install.ps1
+- 资产直链:
+  - https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.18.1/dcg-aarch64-pc-windows-msvc.zip
+  - https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.18.1/dcg-x86_64-pc-windows-msvc.zip
+
+
 - Version: 0.18.1
 - Assets:
   - `dcg-aarch64-pc-windows-msvc.zip` (arm64, 9767003 bytes, sha256 `9c0dfc8182b0ede3f73378c0d371cf0206a22c495e79d7673419ebe8ae8d849f`, hash_source: asset_digest)

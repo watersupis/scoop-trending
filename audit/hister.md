@@ -4,6 +4,15 @@ Upstream: https://github.com/asciimoo/hister
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/asciimoo/nogon/releases/tag/v0.18.0
+- Windows 安装说明: https://github.com/asciimoo/nogon#quickstart
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/asciimoo/hister/releases/download/v0.18.0/hister_0.18.0_windows_amd64.exe
+
+
 - Version: 0.18.0
 - Conclusion: ok
 - Changes: No manifest change; asset, hash and bin verified.

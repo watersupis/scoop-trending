@@ -4,6 +4,16 @@ Upstream: [trycua/cua](https://github.com/trycua/cua)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/trycua/cua/releases/tag/cua-sdk-v0.36.8
+- Windows 安装说明: https://github.com/trycua/cua#cua-sdk-and-cli
+- 安装脚本: https://cua.ai/install.ps1
+- 资产直链:
+  - https://github.com/trycua/cua/releases/download/cua-sdk-v0.36.8/cua-cli-0.36.8-windows-x64.zip
+  - https://github.com/trycua/cua/releases/download/cua-sdk-v0.36.8/cua-cli-0.36.8-windows-arm64.zip
+
+
 - Version: 0.36.8
 - Assets:
   - `cua-cli-0.36.8-windows-x64.zip` (64bit, 105698897 bytes, sha256 `7b45734aff9c435d1cefe6f3f93da2c125bdfedc6e84dac93347f0c711f54bdc`, hash_source: asset_digest)

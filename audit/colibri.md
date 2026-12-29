@@ -4,6 +4,15 @@ Upstream: [JustVugg/colibri](https://github.com/JustVugg/colibri)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/JustVugg/colibri/releases/tag/v2.5.0
+- Windows 安装说明: https://github.com/JustVugg/colibri#install
+- 安装脚本: https://github.com/JustVugg/colibri/blob/HEAD/install.ps1
+- 资产直链:
+  - https://github.com/JustVugg/colibri/releases/download/v2.5.0/colibri-v2.5.0-windows-x86_64.zip
+
+
 - Version: 2.5.0
 - Assets:
   - `colibri-v2.5.0-windows-x86_64.zip` (-, 27779268 bytes, sha256 `6e3b0e85705fb52a4ddbd2990878342f44674d02e2f43e543e6d7664c74c88d1`, hash_source: asset_digest)

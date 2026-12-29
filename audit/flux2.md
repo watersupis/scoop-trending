@@ -4,6 +4,17 @@ Upstream: [fluxcd/flux2](https://github.com/fluxcd/flux2)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/fluxcd/flux2/releases/tag/v2.10.2
+- Windows 安装说明: https://fluxcd.io/flux/installation/
+- 安装脚本: https://github.com/fluxcd/flux2/blob/HEAD/install/flux.sh
+- 资产直链:
+  - https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_amd64.zip
+  - https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_386.zip
+  - https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_arm64.zip
+
+
 - Version: 2.10.2
 - Assets:
   - `flux_2.10.2_windows_amd64.zip` (64bit, 26880143 bytes, sha256 `8e2fdf1fa83045fc0fda14ea0cbb22f335c56ef42713c147b45ee8e76817775f`, hash_source: asset_digest)

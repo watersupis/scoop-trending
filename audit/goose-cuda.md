@@ -4,6 +4,15 @@ Upstream: [aaif-goose/goose](https://github.com/aaif-goose/goose)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/aaif-goose/goose/releases/tag/v1.64.0
+- Windows 安装说明: https://github.com/aaif-goose/goose#use-goose
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-win32-x64-cuda.zip
+
+
 - Version: 1.64.0
 - Assets:
   - `Goose-win32-x64-cuda.zip` (64bit, 410082641 bytes, sha256 `5a0333bc9c87ef6df3720a5a4c30639f525d1982849e6abf417ac499762b8b43`, hash_source: download)

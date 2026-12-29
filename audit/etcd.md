@@ -4,6 +4,15 @@ Upstream: [etcd-io/etcd](https://github.com/etcd-io/etcd)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/etcd-io/etcd/releases/tag/v3.7.5
+- Windows 安装说明: https://github.com/etcd-io/etcd#getting-etcd
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-windows-amd64.zip
+
+
 - Version: 3.7.5
 - Assets:
   - `etcd-v3.7.5-windows-amd64.zip` (-, 24518734 bytes, sha256 `48c4cf4a13823cef7715c13de14e1709c555476c3eb5d47944fcb942ee926b4b`, hash_source: asset_digest)
