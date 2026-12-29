@@ -27,5 +27,9 @@
                 "url": "https://github.com/earendil-works/pi/releases/download/v$version/pi-windows-x64.zip"
             }
         }
-    }
+    },
+    "suggest": {
+        "Node.js": "nodejs-lts"
+    },
+    "notes": "Requires Node.js >= 22.19 (official installer can install it). Config and sessions live in ~/.pi. Run pi update only for installer/npm installs; Scoop updates via scoop update."
 }
