@@ -20,6 +20,11 @@
             "bin": "gh-stack.exe"
         }
     },
+    "suggest": {
+        "GitHub CLI": "gh",
+        "Git": "git"
+    },
+    "notes": "Official install is `gh extension install github/gh-stack` (gh v2.0+, Git 2.36+), which runs as `gh stack`. This package provides the same binary as the `gh-stack` command via Scoop shim.",
     "checkver": {
         "github": "https://github.com/github/gh-stack"
     },
