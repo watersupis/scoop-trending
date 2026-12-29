@@ -8,15 +8,26 @@
             "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-arm64.zip",
             "hash": "dedf14412c1c19827bbc75391c2f1f522410b9bab4596d2139c5a94b1f11e68f",
             "extract_dir": "codegraph-win32-arm64",
-            "bin": "node.exe"
+            "bin": [
+                [
+                    "bin/codegraph.cmd",
+                    "codegraph"
+                ]
+            ]
         },
         "64bit": {
             "url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-x64.zip",
             "hash": "b2c7c9d71ecb7616103f50b9592e15cbc21877667d3c4f530a48ed354060ad2c",
             "extract_dir": "codegraph-win32-x64",
-            "bin": "node.exe"
+            "bin": [
+                [
+                    "bin/codegraph.cmd",
+                    "codegraph"
+                ]
+            ]
         }
     },
+    "notes": "Official irm|iex installer unpacks to %LOCALAPPDATA%\\codegraph and adds its bin to user PATH; bundle includes its own Node runtime (no Node required). After install run `codegraph install` to wire up your coding agents.",
     "checkver": {
         "github": "https://github.com/colbymchenry/codegraph"
     },
