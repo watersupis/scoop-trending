@@ -2,16 +2,22 @@
     "version": "2.3.12",
     "description": "🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, scheduling, and reporting on your entire AI team.",
     "homepage": "https://github.com/lobehub/lobehub",
-    "license": "unknown",
-    "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/lobehub-desktop-2.3.12.tar.gz",
-    "hash": "832e16097933c79a3c4c0f64495afa1aeaa7e874021a61127aa0c8d4d3309a10",
+    "license": "LicenseRef-LobeHub-Community",
+    "notes": "NSIS installer extracted portably (no registry/PATH changes). User data is stored in %APPDATA% outside the install dir.",
+    "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-setup.exe#/dl.7z",
+    "hash": "d43c3590d5f145f53d79de512932e86a55c3612f2fc4c040f9e1a0caa8c3a7c0",
+    "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"; Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "bin": "LobeHub.exe",
+    "shortcuts": [
+        [
+            "LobeHub.exe",
+            "LobeHub"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/lobehub/lobehub"
     },
     "autoupdate": {
-        "url": "https://github.com/lobehub/lobehub/releases/download/v$version/lobehub-desktop-$version.tar.gz",
-        "extract_dir": "lobehub-desktop-$version"
-    },
-    "extract_dir": "lobehub-desktop-2.3.12",
-    "bin": "resources/app.asar.unpacked/node_modules/node-gyp/gyp/gyp.bat"
+        "url": "https://github.com/lobehub/lobehub/releases/download/v$version/LobeHub-$version-setup.exe#/dl.7z"
+    }
 }
