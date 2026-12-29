@@ -3,28 +3,37 @@
     "description": "🧱 easy fast local-first microVM runtime and library",
     "homepage": "https://github.com/superradcompany/microsandbox",
     "license": "Apache-2.0",
+    "notes": "Requires Windows Hypervisor Platform (WHP) enabled. Bundle includes libkrunfw.dll, which must stay next to msb.exe. Beta software upstream.",
     "architecture": {
-        "arm64": {
-            "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-metrics-windows-aarch64.exe#/microsandbox.exe",
-            "hash": "17bb13a4a19bb42f3e81063ce9e05ed13d89f4e1b81d772914a3ef034f9937f1",
-            "bin": "microsandbox.exe"
-        },
         "64bit": {
-            "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-metrics-windows-x86_64.exe#/microsandbox.exe",
-            "hash": "7dde8535def2861123ed93fb4baae0fb764093a982ae805d10cdf0705fdf61df",
-            "bin": "microsandbox.exe"
+            "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-windows-x86_64.zip",
+            "hash": "a16f3ad6a822a856a26a56d9f061db26dbe66fdfa5b9418670af3d11c4a9d249"
+        },
+        "arm64": {
+            "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-windows-aarch64.zip",
+            "hash": "e9c4cda3309e2250fc2104fb10284546d55e1df2565df484cc3371c52137450d"
         }
     },
+    "bin": [
+        [
+            "msb.exe",
+            "msb"
+        ],
+        [
+            "msb.exe",
+            "microsandbox"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/superradcompany/microsandbox"
     },
     "autoupdate": {
         "architecture": {
-            "arm64": {
-                "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/msb-metrics-windows-aarch64.exe#/microsandbox.exe"
-            },
             "64bit": {
-                "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/msb-metrics-windows-x86_64.exe#/microsandbox.exe"
+                "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/microsandbox-windows-x86_64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/superradcompany/microsandbox/releases/download/v$version/microsandbox-windows-aarch64.zip"
             }
         }
     }
