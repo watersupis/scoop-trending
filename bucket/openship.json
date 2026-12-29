@@ -19,5 +19,12 @@
                 "url": "https://github.com/oblien/openship/releases/download/v$version/Openship-win32-x64.zip"
             }
         }
-    }
+    },
+    "shortcuts": [
+        [
+            "openship.exe",
+            "Openship"
+        ]
+    ],
+    "notes": "Desktop app: the Openship control plane runs on this machine only while the app is open; apps deploy to a server you connect over SSH or Openship Cloud. Bundles cloudflared under resources. App data in %APPDATA%."
 }
