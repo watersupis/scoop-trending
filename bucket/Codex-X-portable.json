@@ -3,13 +3,20 @@
     "description": "OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。",
     "homepage": "https://github.com/yynxxxxx/Codex-X",
     "license": "MIT",
+    "notes": "Portable edition (keep Codex-X.portable beside the exe; manual updates instead of in-app installation). Requires Microsoft Edge WebView2 Runtime (usually preinstalled on Windows 10/11). Its database defaults to ~/.codexx/codexx.db.",
     "url": "https://github.com/yynxxxxx/Codex-X/releases/download/v0.3.38/Codex-X-0.3.38-windows-x64-portable.zip",
     "hash": "13b659f383a295146d0c1f9d0620871ead1a7f4703151f572c58c98323a9c225",
+    "bin": "Codex-X.exe",
+    "shortcuts": [
+        [
+            "Codex-X.exe",
+            "Codex-X"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/yynxxxxx/Codex-X"
     },
     "autoupdate": {
         "url": "https://github.com/yynxxxxx/Codex-X/releases/download/v$version/Codex-X-$version-windows-x64-portable.zip"
-    },
-    "bin": "Codex-X.exe"
+    }
 }
