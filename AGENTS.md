@@ -8,7 +8,7 @@ lint/CI 通过只证明 JSON 合法，不证明装出来能用。2026-12-29 教�
 
 ## 每日审核（auto PR）
 
-1. 下载 PR 里每个新增/更新 manifest 的资产（≤500MB），实际解包验证，验证后删除下载。
+1. 下载 PR 里每个新增/更新 manifest 的资产（≤2GB，与生成器 auto_scoop.py 上限一致），实际解包验证，验证后删除下载。生成器已在 audit/<app>.md 草稿里记录文件列表/hash/证据链接的，版本与 hash 未变可据草稿核对、不必重新下载；对不上或需深查再下。
 2. **bin 必须是主程序本身**：解包后 bin 路径真实存在，且是该项目的 Windows 可执行文件
    （通常 .exe）。bin 是 `.ps1`/`.sh`/`.bat` 脚本、或指向仓库源码里的文件
    （`scripts/`、`doc/`、`tests/`、`templates/`、`vendor/` 下的脚本）→ 不合格。
