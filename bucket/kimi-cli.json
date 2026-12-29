@@ -3,6 +3,7 @@
     "description": "Kimi Code CLI is your next CLI agent.",
     "homepage": "https://github.com/MoonshotAI/kimi-cli",
     "license": "Apache-2.0",
+    "notes": "Upstream archived: the Python Kimi CLI is superseded by Kimi Code CLI (scoop install kimi-code) and old installs will stop working. Both packages shim `kimi`, so do not install them side by side.",
     "architecture": {
         "arm64": {
             "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-aarch64-pc-windows-msvc-onedir.zip",
