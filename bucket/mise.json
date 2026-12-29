@@ -3,15 +3,18 @@
     "description": "dev tools, env vars, task runner",
     "homepage": "https://github.com/jdx/mise",
     "license": "MIT",
+    "notes": "Zip build so mise-shim.exe stays next to mise.exe (required for shims). Activate mise in your shell profile after install: mise activate pwsh | Out-String | Invoke-Expression (see mise.jdx.dev).",
     "architecture": {
-        "arm64": {
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-arm64.exe#/mise.exe",
-            "hash": "9fe971f9d90e96a62ee5758b3019473cc297277c2649d5c72b5199d23965d5ea",
+        "64bit": {
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-x64.zip",
+            "hash": "cd61eee8a286b7f211de6b9da6359cb4b143fd95356f5807f1242240217e4004",
+            "extract_dir": "mise/bin",
             "bin": "mise.exe"
         },
-        "64bit": {
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-x64.exe#/mise.exe",
-            "hash": "85acf2115dfca30f053c76468a428c97cabfeaf202b5148a3d65dbc212de18c8",
+        "arm64": {
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-arm64.zip",
+            "hash": "e5ff5800118c0d9c3a8a131bdd8c95b9f3278a05bc9c4080d2a5fe0096531f92",
+            "extract_dir": "mise/bin",
             "bin": "mise.exe"
         }
     },
@@ -20,11 +23,11 @@
     },
     "autoupdate": {
         "architecture": {
-            "arm64": {
-                "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-arm64.exe#/mise.exe"
-            },
             "64bit": {
-                "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-x64.exe#/mise.exe"
+                "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-x64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/jdx/mise/releases/download/v$version/mise-v$version-windows-arm64.zip"
             }
         }
     }
