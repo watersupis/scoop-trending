@@ -1,0 +1,25 @@
+{
+    "version": "1.64.0",
+    "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM (CLI only)",
+    "homepage": "https://github.com/aaif-goose/goose",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose-x86_64-pc-windows-msvc.zip",
+            "hash": "a02da1200886369806c601bc0772acfdd8da6814d20b936a6ff3928b6537ba60",
+            "extract_dir": "goose-package",
+            "bin": "goose.exe"
+        }
+    },
+    "notes": "CLI-only build (no desktop app, no CUDA local-model runtime). For the desktop app use goose; for the desktop app with bundled CUDA local-model runtime use goose-cuda. Do not install alongside goose/goose-cuda: all shim the goose command.",
+    "checkver": {
+        "github": "https://github.com/aaif-goose/goose"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/aaif-goose/goose/releases/download/v$version/goose-x86_64-pc-windows-msvc.zip"
+            }
+        }
+    }
+}
