@@ -13,5 +13,12 @@
     },
     "autoupdate": {
         "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_$version/VeraCrypt.Portable.$version.exe#/VeraCrypt-portable.exe"
-    }
+    },
+    "shortcuts": [
+        [
+            "VeraCrypt-portable.exe",
+            "VeraCrypt (Portable)"
+        ]
+    ],
+    "notes": "Official portable build: runs without installation but still needs administrator rights to load the VeraCrypt driver for mounting volumes. For system-drive encryption use the full Setup/MSI installer instead."
 }
