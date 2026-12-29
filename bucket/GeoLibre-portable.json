@@ -3,15 +3,39 @@
     "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
     "homepage": "https://github.com/opengeos/GeoLibre",
     "license": "MIT",
-    "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/geolibre-desktop-3.16.0-x64-portable.zip",
-    "hash": "6a558a54def95e9bb1649148d92bf1590aa223e4f8df59ad8b41effadb905b42",
+    "notes": "Complete portable package: geolibre-desktop.exe + portable.marker + backend/ geoprocessing server. Needs Microsoft Edge WebView2 Runtime (usually preinstalled on Windows 10/11).",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/geolibre-desktop-3.16.0-x64-portable.zip",
+            "hash": "6a558a54def95e9bb1649148d92bf1590aa223e4f8df59ad8b41effadb905b42",
+            "extract_dir": "geolibre-desktop-3.16.0-x64"
+        },
+        "arm64": {
+            "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/geolibre-desktop-3.16.0-arm64-portable.zip",
+            "hash": "385f2e47f70e2cbe237b06427a87d0f24a78c68f067c37a995a7e5d22b80f92a",
+            "extract_dir": "geolibre-desktop-3.16.0-arm64"
+        }
+    },
+    "bin": "geolibre-desktop.exe",
+    "shortcuts": [
+        [
+            "geolibre-desktop.exe",
+            "GeoLibre"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/opengeos/GeoLibre"
     },
     "autoupdate": {
-        "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/geolibre-desktop-$version-x64-portable.zip",
-        "extract_dir": "geolibre-desktop-$version-x64"
-    },
-    "extract_dir": "geolibre-desktop-3.16.0-x64",
-    "bin": "geolibre-desktop.exe"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/geolibre-desktop-$version-x64-portable.zip",
+                "extract_dir": "geolibre-desktop-$version-x64"
+            },
+            "arm64": {
+                "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/geolibre-desktop-$version-arm64-portable.zip",
+                "extract_dir": "geolibre-desktop-$version-arm64"
+            }
+        }
+    }
 }
