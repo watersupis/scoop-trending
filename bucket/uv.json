@@ -5,20 +5,31 @@
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/source.tar.gz",
-            "hash": "19b0137ea0cd936d640eb62ea5c1666515bba457eb234f5777e6f5c86b05ca5a",
-            "extract_dir": "uv-0.14.0",
-            "bin": "test/packages/fake-uv/scripts/uv.exe"
+            "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
+            "hash": "4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f",
+            "bin": [
+                "uv.exe",
+                "uvx.exe",
+                "uvw.exe"
+            ]
         },
         "arm64": {
             "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-pc-windows-msvc.zip",
             "hash": "8499027486706f43a068b484e8ff22cc2eafe84d9207da46de848832544ff404",
-            "bin": "uv.exe"
+            "bin": [
+                "uv.exe",
+                "uvx.exe",
+                "uvw.exe"
+            ]
         },
         "32bit": {
             "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-pc-windows-msvc.zip",
             "hash": "47fc25bc672b9c1616e00fb3503ea22187c0d7503d1aab2d9b8d5c8db835844a",
-            "bin": "uv.exe"
+            "bin": [
+                "uv.exe",
+                "uvx.exe",
+                "uvw.exe"
+            ]
         }
     },
     "checkver": {
@@ -27,8 +38,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/astral-sh/uv/releases/download/$version/source.tar.gz",
-                "extract_dir": "uv-$version"
+                "url": "https://github.com/astral-sh/uv/releases/download/$version/uv-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
                 "url": "https://github.com/astral-sh/uv/releases/download/$version/uv-aarch64-pc-windows-msvc.zip"
