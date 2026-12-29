@@ -1,17 +1,17 @@
 {
-    "version": "0.3.58",
+    "version": "0.3.59",
     "description": "Open source inference engine optimized for consumer hardware. Profiles your machine, recommends the best models for it, then downloads, tunes, and runs them. Works on Apple Silicon, NVIDIA, AMD, or no",
     "homepage": "https://github.com/magnitudedev/magnitude",
     "license": "Apache-2.0",
     "notes": "CLI-only build (upstream also publishes a desktop installer). Models are downloaded on first use and stored outside the install dir.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.58/magnitude-cli-windows-x64-msvc.tar.gz",
-            "hash": "3df9de8a7e4c69afc4e1ac1477711a053cfe94381a79549fe92743906b4b72b8"
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.59/magnitude-cli-windows-x64-msvc.tar.gz",
+            "hash": "62dd5a30f2436860ac76b25bed8adb4bab48a14bad6b12be0e34801e1d252ed8"
         },
         "arm64": {
-            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.58/magnitude-cli-windows-arm64-msvc.tar.gz",
-            "hash": "fd290b10771994fd9534f95554ea6602d265ceab53930abc8e9d1c4d3d461178"
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.59/magnitude-cli-windows-arm64-msvc.tar.gz",
+            "hash": "6594ce7bd5d77d4ab18bbc17b26fa9738f83a0eb0ae8c2dcaea81cc157a66e5e"
         }
     },
     "bin": [
