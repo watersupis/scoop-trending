@@ -3,13 +3,24 @@
     "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
     "homepage": "https://github.com/opengeos/GeoLibre",
     "license": "MIT",
+    "notes": "Raw Tauri desktop binary (needs Microsoft Edge WebView2 Runtime, usually preinstalled). It does not include the backend/ geoprocessing server files that the portable zip bundles - install GeoLibre-portable for the complete package. Official installers (NSIS setup/MSI/MSIX, Microsoft Store) are also on the release/downloads page.",
     "architecture": {
         "64bit": {
             "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/geolibre-desktop_windows_x64.exe#/GeoLibre.exe",
-            "hash": "b1525a077ca7d778d7e5d7a93746d210eb1320436a47c103498ce5ce9a945511",
-            "bin": "GeoLibre.exe"
+            "hash": "b1525a077ca7d778d7e5d7a93746d210eb1320436a47c103498ce5ce9a945511"
+        },
+        "arm64": {
+            "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/geolibre-desktop_windows_arm64.exe#/GeoLibre.exe",
+            "hash": "435103355c06f4bd6083d741f986d09ff4c730a4ed40a2a12c0e562a2ad95a68"
         }
     },
+    "bin": "GeoLibre.exe",
+    "shortcuts": [
+        [
+            "GeoLibre.exe",
+            "GeoLibre"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/opengeos/GeoLibre"
     },
@@ -17,6 +28,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/geolibre-desktop_windows_x64.exe#/GeoLibre.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/opengeos/GeoLibre/releases/download/v$version/geolibre-desktop_windows_arm64.exe#/GeoLibre.exe"
             }
         }
     }
