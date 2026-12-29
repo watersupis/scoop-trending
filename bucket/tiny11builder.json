@@ -3,6 +3,7 @@
     "description": "WinUI app for building smaller, customized Windows 11 images.",
     "homepage": "https://github.com/ntdevlabs/tiny11builder",
     "license": "unknown",
+    "notes": "GUI app; requires administrator approval on launch and a Windows 11 (22H2+) ISO/image. .NET runtime is bundled in the zip.",
     "architecture": {
         "arm64": {
             "url": "https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v0.2.0/Tiny11Builder-0.2.0-win-arm64.zip",
@@ -17,6 +18,12 @@
             "bin": "Tiny11Builder.exe"
         }
     },
+    "shortcuts": [
+        [
+            "Tiny11Builder.exe",
+            "Tiny11 Builder"
+        ]
+    ],
     "checkver": {
         "github": "https://api.github.com/repos/ntdevlabs/tiny11builder/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == false)].tag_name",
