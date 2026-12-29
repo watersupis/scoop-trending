@@ -169,6 +169,9 @@ jobs:
           sys.exit(1 if m.scan(Path(sys.argv[1])) else 0)" "$f"; then
                 echo "Dropping $f"
                 rm -f "$f"
+                # drop the generator audit draft too, unless it pre-existed in git
+                af="audit/$(basename "$f" .json).md"
+                git ls-files --error-unmatch "$af" >/dev/null 2>&1 || rm -f "$af"
               fi
             done
             python3 bin/scan-manifests.py bucket
@@ -177,8 +180,8 @@ jobs:
       - name: Commit generated manifests
         id: branch_status
         run: |
-          if [ -n "$(git status --porcelain bucket/)" ]; then
-            git add bucket/
+          if [ -n "$(git status --porcelain bucket/ audit/)" ]; then
+            git add bucket/ audit/
             git commit -m "🤖 Add new apps on $(date -u +%F)"
           fi
 
