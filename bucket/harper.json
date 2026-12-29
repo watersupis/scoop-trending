@@ -10,6 +10,7 @@
             "bin": "harper-cli.exe"
         }
     },
+    "notes": "harper-cli grammar checker. The harper-ls language server is a separate upstream asset and is not included.",
     "checkver": {
         "github": "https://github.com/Automattic/harper"
     },
