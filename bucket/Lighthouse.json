@@ -1,15 +1,30 @@
 {
     "version": "1.0.1",
-    "description": "",
+    "description": "A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in randomizer.",
     "homepage": "https://github.com/HarbourMasters/Lighthouse",
     "license": "CC0-1.0",
+    "notes": "No copyrighted assets included: you must provide your own supported Banjo-Kazooie ROM dump (.z64); on first run Lighthouse.exe asks for it and generates bk.o2r (persisted). Release asset names contain a changing codename (e.g. Split-Rock-Bravo), captured by checkver.",
     "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.1/Lighthouse-Split-Rock-Bravo-Win64.zip",
     "hash": "sha256:f9ff1f6a001f2994f170ec0e532ac2dae97ff2a8d4c5d41752b9983b16e6f0c0",
+    "bin": "Lighthouse.exe",
+    "persist": [
+        "bk.o2r",
+        "lighthouse.cfg.json",
+        "mods"
+    ],
+    "shortcuts": [
+        [
+            "Lighthouse.exe",
+            "Lighthouse"
+        ]
+    ],
     "checkver": {
-        "github": "https://github.com/HarbourMasters/Lighthouse"
+        "github": "https://api.github.com/repos/HarbourMasters/Lighthouse/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+        "regex": "download/(?<version>[\\d.]+)/Lighthouse-(?<codename>[A-Za-z-]+)-Win64\\.zip",
+        "replace": "${version}"
     },
     "autoupdate": {
-        "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/$version/Lighthouse-Split-Rock-Bravo-Win64.zip"
-    },
-    "bin": "Lighthouse.exe"
+        "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/$version/Lighthouse-$matchCodename-Win64.zip"
+    }
 }
