@@ -1,5 +1,22 @@
 # codex
 
+## 2026-12-29 (package switch)
+
+- Version: 0.180.0
+- Conclusion: **fixed** - switched from single exe to official codex-package tar.gz (user decision) so all helpers ship; bin now `bin\codex.exe`.
+- Assets (downloaded, sha256 measured):
+  - `codex-package-x86_64-pc-windows-msvc.tar.gz` (64bit, 209374184 bytes, sha256 `d2a45511115ca306fe7827d55e202af3ac25a200962a6ac4cdbb35a621dcfa8b`, hash_source: download)
+  - `codex-package-aarch64-pc-windows-msvc.tar.gz` (arm64, 193367123 bytes, sha256 `9cffd269f31e71f7910ce3f1517a272a931cd9a57fedc087a6e31dbae67130bd`, hash_source: download)
+- File listing (52 entries, no wrapper dir; top/bin layer):
+  - `bin/codex.exe`, `bin/codex-code-mode-host.exe`, `bin/codex-exec-server.exe`
+  - `codex-package.json` (layoutVersion 1, entrypoint bin/codex.exe)
+  - `codex-path/rg.exe`
+  - `codex-resources/codex-command-runner.exe`, `codex-resources/codex-windows-sandbox-setup.exe`
+  - `codex-resources/voice/` (codex-voice-host.exe + GStreamer DLLs, licenses, manifests)
+- bin: `bin\codex.exe` (both arch); extract_dir: none (package root is install root)
+- Official install: irm https://chatgpt.com/codex/install.ps1 | iex installs this same package layout under %LOCALAPPDATA%\Programs\OpenAI\Codex and edits user PATH; Scoop shim replaces PATH edit. Config/auth under ~/.codex (CODEX_HOME).
+- autoupdate templates updated to codex-package-<arch>-pc-windows-msvc.tar.gz; checkver unchanged (rust-v<version>).
+
 Upstream: [openai/codex](https://github.com/openai/codex)
 
 ## 2026-12-29
