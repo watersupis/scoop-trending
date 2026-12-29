@@ -1,30 +1,40 @@
 {
     "version": "0.27.5",
-    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r",
+    "description": "There can be more than Notion and Miro. AFFiNE (pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
     "homepage": "https://github.com/toeverything/AFFiNE",
     "license": "MIT",
+    "notes": "Official Windows builds are Squirrel (plain .exe) and NSIS (.nsis.exe) installers; Scoop extracts the Squirrel package's embedded nupkg portably instead of running the installer (no registry/PATH writes; same approach as Scoop Extras). App data lives in %APPDATA%\\AFFiNE.",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-windows-arm64.exe#/AFFiNE.exe",
-            "hash": "2ef4e9818109c9b32f54a107ed7449b039db40c95a41ed4bbb966752a76f38a6",
-            "bin": "AFFiNE.exe"
+            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-windows-arm64.exe#/dl.7z",
+            "hash": "2ef4e9818109c9b32f54a107ed7449b039db40c95a41ed4bbb966752a76f38a6"
         },
         "64bit": {
-            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-windows-x64.exe#/AFFiNE.exe",
-            "hash": "0088f1d5598f397e610d46c82b742c01388dd26bf734267fed78c3a410ab7b9f",
-            "bin": "AFFiNE.exe"
+            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-windows-x64.exe#/dl.7z",
+            "hash": "0088f1d5598f397e610d46c82b742c01388dd26bf734267fed78c3a410ab7b9f"
         }
     },
+    "pre_install": [
+        "Expand-7zipArchive \"$dir\\AFFiNE-*-full.nupkg\" -ExtractDir 'lib\\net45' -Removal",
+        "Remove-Item \"$dir\\lib\""
+    ],
+    "bin": "AFFiNE.exe",
+    "shortcuts": [
+        [
+            "AFFiNE.exe",
+            "AFFiNE"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/toeverything/AFFiNE"
     },
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://github.com/toeverything/AFFiNE/releases/download/v$version/affine-$version-stable-windows-arm64.exe#/AFFiNE.exe"
+                "url": "https://github.com/toeverything/AFFiNE/releases/download/v$version/affine-$version-stable-windows-arm64.exe#/dl.7z"
             },
             "64bit": {
-                "url": "https://github.com/toeverything/AFFiNE/releases/download/v$version/affine-$version-stable-windows-x64.exe#/AFFiNE.exe"
+                "url": "https://github.com/toeverything/AFFiNE/releases/download/v$version/affine-$version-stable-windows-x64.exe#/dl.7z"
             }
         }
     }
