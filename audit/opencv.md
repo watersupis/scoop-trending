@@ -1,6 +1,21 @@
 # opencv
 
 上游仓库：https://github.com/opencv/opencv
+## 2026-12-29 — arm64 added
+
+- Version: 5.1.0
+- 新增资产: `opencv-5.1.0-windows-arm64.exe` size=17876773 sha256=`171f06fbb234da354811088651bfc350b11081d581c03512aee53d6ff0935eff` hash_source=download (matches GitHub asset digest)
+- 解包文件列表（arm64, 345 files, 75 folders）:
+  - `ARM64/vc17/bin/opencv_version.exe` (+ interactive-calibration / model_diagnostics / camera_enumerate, opencv_world510.dll)
+  - `ARM64/vc17/lib/opencv_world510.lib`, `ARM64/vc17/lib/OpenCVConfig.cmake`
+  - `include/opencv2/`, `OpenCVConfig.cmake` (package root), `etc/licenses/`
+- 与 64bit 差异: arm64 包无 `opencv/` 外层、无 `build/` 层，布局为 `ARM64/vc17/{bin,lib}` + 根目录 include；故 arm64 无 extract_dir，bin=`ARM64/vc17/bin/*.exe`（四工具齐全），env_add_path=`ARM64\vc17\bin`，OPENCV_DIR=`$dir`（根目录有 OpenCVConfig.cmake）；64bit 保持 extract_dir=opencv、OPENCV_DIR=`$dir\build`。env_set/env_add_path/bin/extract_dir 全部下沉到 architecture 内。
+- 结论: fixed。arm64 架构已加，autoupdate 双架构模板。
+- 证据链接:
+  - Release: https://github.com/opencv/opencv/releases/tag/5.1.0
+  - Windows 安装说明: https://docs.opencv.org/5.1.0/d3/d52/tutorial_windows_install.html
+  - 安装脚本: 无（7z 自解压包）
+  - 资产直链: https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows.exe ; https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows-arm64.exe
 
 ## 2026-12-29 审核
 
