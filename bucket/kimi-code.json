@@ -3,6 +3,10 @@
     "description": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents",
     "homepage": "https://github.com/MoonshotAI/kimi-code",
     "license": "MIT",
+    "notes": "Install Git for Windows before first launch - Kimi Code uses the bundled Git Bash as its shell environment (set KIMI_SHELL_PATH if bash.exe is in a custom location). Shims `kimi`, conflicting with the legacy kimi-cli package.",
+    "suggest": {
+        "Git for Windows (Git Bash shell)": "git"
+    },
     "architecture": {
         "arm64": {
             "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai/kimi-code%402.11.1/kimi-code-win32-arm64.zip",
