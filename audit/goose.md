@@ -2,6 +2,11 @@
 
 Upstream: [aaif-goose/goose](https://github.com/aaif-goose/goose)
 
+## 2026-12-29 (variant split)
+
+- Version: 1.64.0 (unchanged)
+- Conclusion: **ok** - Split into three variants at user request: goose (desktop standard, Goose-win32-x64.zip), goose-cuda (desktop+CUDA, Goose-win32-x64-cuda.zip), goose-cli (CLI only, goose-x86_64-pc-windows-msvc.zip). Notes in all three cross-reference each other; all shim the goose command, do not co-install. See audit/goose-cuda.md and audit/goose-cli.md.
+
 ## 2026-12-29
 
 - Version: 1.64.0
