@@ -1,0 +1,15 @@
+{
+    "version": "0.6.2",
+    "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work \u2014 The Vibe You Need",
+    "homepage": "https://github.com/JetBrains/thinkrail",
+    "license": "Apache-2.0",
+    "url": "https://github.com/JetBrains/thinkrail/releases/download/v0.6.2/thinkrail-desktop-windows-x64.zip",
+    "hash": "aa0b4c0346e1153f3bca3f9212b0281d926143250c57140cd33e2fe7dd55b20e",
+    "notes": "Deprecated 2026-12-29: the Windows desktop zip contains only ThinkRail-Setup.exe plus its .installer\\ThinkRail-Setup.tar.zst Electrobun payload; the setup installs outside Scoop with its own updater/uninstaller, and a shim to Setup.exe breaks its relative payload lookup. Official install: extract thinkrail-desktop-windows-x64.zip and run ThinkRail-Setup.exe. The self-contained CLI is available as thinkrail.",
+    "checkver": {
+        "github": "https://github.com/JetBrains/thinkrail"
+    },
+    "autoupdate": {
+        "url": "https://github.com/JetBrains/thinkrail/releases/download/v$version/thinkrail-desktop-windows-x64.zip"
+    }
+}
