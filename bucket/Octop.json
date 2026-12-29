@@ -3,15 +3,39 @@
     "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
     "homepage": "https://github.com/TencentCloud/Octop",
     "license": "MIT",
-    "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3/octop-1.0.3.tar.gz",
-    "hash": "5e3742297217e31efa9c17e2776b25bd6dd79388dede1e7399c7a455ac385d02",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3/Octop-portable-windows-amd64-1.0.3.zip",
+            "hash": "aa9a2c35c579ec5b652db836e3cc3221a7c0636905a967f397c0397d91eb808a",
+            "extract_dir": "Octop-windows-amd64"
+        },
+        "arm64": {
+            "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3/Octop-portable-windows-arm64-1.0.3.zip",
+            "hash": "934c7c74b58c3efd5d3220a026c7d5356a5892943b0dc851a493f7d39ecd8dc2",
+            "extract_dir": "Octop-windows-arm64"
+        }
+    },
+    "bin": [
+        [
+            "start.bat",
+            "octop"
+        ]
+    ],
+    "persist": "data",
+    "notes": "Official portable (green) package: bundled CPython runtime + launch.py, started via start.bat (the package has no Octop.exe; runtime/python.exe is the interpreter). Data defaults to the persisted data directory (OCTOP_HOME); dashboard at http://127.0.0.1:8088. The official irm|iex installer instead provisions uv/Python under ~/.octop and edits user PATH; Scoop uses the portable zip and a shim instead.",
     "checkver": {
         "github": "https://github.com/TencentCloud/Octop"
     },
     "autoupdate": {
-        "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/octop-$version.tar.gz",
-        "extract_dir": "octop-$version"
-    },
-    "extract_dir": "octop-1.0.3",
-    "bin": "src/octop/infra/agents/experts/library/cvm-ai-doctor/skills/cvm-ai-doctor/scripts/quick_scan.ps1"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/Octop-portable-windows-amd64-$version.zip",
+                "extract_dir": "Octop-windows-amd64"
+            },
+            "arm64": {
+                "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/Octop-portable-windows-arm64-$version.zip",
+                "extract_dir": "Octop-windows-arm64"
+            }
+        }
+    }
 }
