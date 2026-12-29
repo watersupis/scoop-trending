@@ -3,9 +3,19 @@
     "description": "Tool for automatic PS5 executables porting to Linux and Windows",
     "homepage": "https://github.com/boykopovar/AnyPS5",
     "license": "GPL-2.0-only",
+    "notes": "This is the relinker only: it converts PS5 ELF/fSELF executables and bundled PRX modules to native Windows/Linux format (relinker --windows <input> <output.exe>). The system PRX library implementations (prx-windows-*.zip) are a separate release download and are not included; converted titles need them beside the output. No copyrighted game assets are included.",
     "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/relinker-v0.1.6.exe#/AnyPS5.exe",
     "hash": "fd727920a0e83a80481154e928be202ce1f9a16531400c0d51a2f5ad661322a9",
-    "bin": "AnyPS5.exe",
+    "bin": [
+        [
+            "AnyPS5.exe",
+            "relinker"
+        ],
+        [
+            "AnyPS5.exe",
+            "anyps5"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/boykopovar/AnyPS5"
     },
