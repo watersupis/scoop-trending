@@ -1,0 +1,16 @@
+{
+    "version": "5.1.2",
+    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+    "homepage": "https://github.com/mvanhorn/last30days-skill",
+    "license": "MIT",
+    "notes": "Deprecated 2026-12-29: The windows asset last30days-core-windows-amd64.exe is only the skill's helper engine: strings in the exe say 'last30days-core is a helper program for the last30days skill. It is not an installer. The skill downloads and runs its own copy when it needs one.' There is no standalone Windows program to shim; the skill files (SKILL.md/scripts) are not in the exe. Official install: Install as an agent skill/plugin: Claude Code `/plugin marketplace add mvanhorn/last30days-skill`, other hosts `npx skills add mvanhorn/last30days-skill -g`, claude.ai via last30days.skill upload, Claude Desktop via .mcpb bundle.",
+    "url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-windows-amd64.exe#/last30days-skill.exe",
+    "hash": "3802a6e7e8a3193136cbf25f6831b93fe40109654c03ce5193c8acd4747bbfa8",
+    "bin": "last30days-skill.exe",
+    "checkver": {
+        "github": "https://github.com/mvanhorn/last30days-skill"
+    },
+    "autoupdate": {
+        "url": "https://github.com/mvanhorn/last30days-skill/releases/download/v$version/last30days-core-windows-amd64.exe#/last30days-skill.exe"
+    }
+}
