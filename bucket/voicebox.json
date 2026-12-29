@@ -3,7 +3,7 @@
     "description": "The open-source AI voice studio. Clone, dictate, create.",
     "homepage": "https://github.com/jamiepine/voicebox",
     "license": "MIT",
-    "notes": "Large download (~566 MB NSIS installer, extracted portably). Hash taken from the GitHub release asset digest; installer exceeds the 500 MB audit download cap so it was not re-downloaded for verification.",
+    "notes": "Large download (~566 MB NSIS installer, extracted portably). Hash and contents verified by download 2026-12-29.",
     "architecture": {
         "64bit": {
             "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64-setup.exe#/dl.7z",
@@ -11,10 +11,10 @@
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
-    "bin": "Voicebox.exe",
+    "bin": "voicebox.exe",
     "shortcuts": [
         [
-            "Voicebox.exe",
+            "voicebox.exe",
             "Voicebox"
         ]
     ],
