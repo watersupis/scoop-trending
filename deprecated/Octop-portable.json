@@ -1,0 +1,34 @@
+{
+    "version": "1.0.3",
+    "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+    "homepage": "https://github.com/TencentCloud/Octop",
+    "license": "MIT",
+    "notes": "Deprecated 2026-12-29: duplicate of the Octop manifest - identical portable zip assets (same URLs/hashes). Octop (deep-audited 2026-12-29) is the kept manifest: it uses the official start.bat entry point with persisted data directory, whereas this one's bin pointed at packages/bin/octop.exe (a pip entry-point inside the bundled packages). Install Octop instead.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3/Octop-portable-windows-amd64-1.0.3.zip",
+            "hash": "aa9a2c35c579ec5b652db836e3cc3221a7c0636905a967f397c0397d91eb808a",
+            "extract_dir": "Octop-windows-amd64",
+            "bin": "packages/bin/octop.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3/Octop-portable-windows-arm64-1.0.3.zip",
+            "hash": "934c7c74b58c3efd5d3220a026c7d5356a5892943b0dc851a493f7d39ecd8dc2",
+            "extract_dir": "Octop-windows-arm64",
+            "bin": "packages/bin/octop.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/TencentCloud/Octop"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/Octop-portable-windows-amd64-$version.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/TencentCloud/Octop/releases/download/v$version/Octop-portable-windows-arm64-$version.zip"
+            }
+        }
+    }
+}
