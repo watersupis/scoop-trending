@@ -4,14 +4,14 @@
     "homepage": "https://github.com/backnotprop/plannotator",
     "license": "MIT OR Apache-2.0",
     "architecture": {
-        "arm64": {
-            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.60/plannotator-paste-win32-arm64.exe#/plannotator.exe",
-            "hash": "d260362a3e9581378d7046124b775d7ef10095185458dae2b059cc857fca6f30",
+        "64bit": {
+            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.60/plannotator-win32-x64.exe#/plannotator.exe",
+            "hash": "d3c582fa68f40eeb80be38ea55ec5f3267e5e2c899836d0de2346a6113584e0b",
             "bin": "plannotator.exe"
         },
-        "64bit": {
-            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.60/plannotator-paste-win32-x64.exe#/plannotator.exe",
-            "hash": "b1644143ec1ee9986495afc8b08d0df3a380bd28a54d839c0659f2dd0e40d06d",
+        "arm64": {
+            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.60/plannotator-win32-arm64.exe#/plannotator.exe",
+            "hash": "426d90c7a50a1e13406ce8bb1db5d6794ef8f88d6a48bfb8e74b37c972d1474d",
             "bin": "plannotator.exe"
         }
     },
@@ -20,12 +20,13 @@
     },
     "autoupdate": {
         "architecture": {
-            "arm64": {
-                "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-paste-win32-arm64.exe#/plannotator.exe"
-            },
             "64bit": {
-                "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-paste-win32-x64.exe#/plannotator.exe"
+                "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-win32-x64.exe#/plannotator.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/backnotprop/plannotator/releases/download/v$version/plannotator-win32-arm64.exe#/plannotator.exe"
             }
         }
-    }
+    },
+    "notes": "Main plannotator binary only. The official installer (irm https://plannotator.ai/install.ps1 | iex) additionally configures agent hooks/skills/slash commands; Scoop does not run that setup. Config in ~/.plannotator. The separate plannotator-paste helper is not included."
 }
