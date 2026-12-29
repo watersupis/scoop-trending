@@ -1,17 +1,36 @@
 {
     "version": "2.0.0",
-    "description": "",
+    "description": "Zapret (winws2/WinDivert) strategies to bypass DPI blocking of Discord and YouTube on Windows",
     "homepage": "https://github.com/Flowseal/zapret-discord-youtube",
     "license": "MIT",
-    "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.tar.gz",
-    "hash": "9227bf569827cb7deb9b36a0fcc63f1616539d252b3e18d1a1307e9c3f2366e3",
+    "notes": "Script collection, not a single program: run a general*.bat strategy (administrator rights required, WinDivert driver) or use service.bat -> Install Service for autostart. Remove the service via service.bat before uninstalling/updating. Antivirus may flag WinDivert. Lists in lists\\ are persisted.",
+    "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.zip",
+    "hash": "d684dd566ff286a4c4fc5615e06455058859f01e98142e2853468a9509ac3d70",
+    "extract_dir": "zapret-discord-youtube-2.0.0",
+    "bin": [
+        [
+            "bin/winws2.exe",
+            "winws2"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "service.bat",
+            "Zapret Service"
+        ],
+        [
+            "general.bat",
+            "Zapret General"
+        ]
+    ],
+    "persist": [
+        "lists"
+    ],
     "checkver": {
         "github": "https://github.com/Flowseal/zapret-discord-youtube"
     },
     "autoupdate": {
-        "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/$version/zapret-discord-youtube-$version.tar.gz",
+        "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/$version/zapret-discord-youtube-$version.zip",
         "extract_dir": "zapret-discord-youtube-$version"
-    },
-    "extract_dir": "zapret-discord-youtube-2.0.0",
-    "bin": "bin/winws.exe"
+    }
 }
