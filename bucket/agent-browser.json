@@ -11,5 +11,6 @@
     },
     "autoupdate": {
         "url": "https://github.com/vercel-labs/agent-browser/releases/download/v$version/agent-browser-win32-x64.exe#/agent-browser.exe"
-    }
+    },
+    "notes": "First run: 'agent-browser install' downloads Chrome for Testing (per upstream README); or attach to an existing Chrome with --cdp/--auto-connect."
 }
