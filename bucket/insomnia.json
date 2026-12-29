@@ -3,15 +3,23 @@
     "description": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
     "homepage": "https://github.com/Kong/insomnia",
     "license": "Apache-2.0",
-    "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.exe#/insomnia.exe",
-    "hash": "492ea782ead45767fdfa33dba02f23ba5dd9f57ccf241eeafa019a49adcd2388",
-    "bin": "insomnia.exe",
+    "notes": "Large download (~575MB NSIS installer, extracted portably; hash verified via GitHub asset digest 2026-12-29). The Insomnia.Core-<version>.zip asset is the macOS build, not Windows. User data is stored in %APPDATA%\\Insomnia.",
+    "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-nsis-13.5.0.exe#/dl.7z",
+    "hash": "3b8280225ba96bb89258385502786801fff055673e890b39b18454d72e81332e",
+    "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"; Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "bin": "Insomnia.exe",
+    "shortcuts": [
+        [
+            "Insomnia.exe",
+            "Insomnia"
+        ]
+    ],
     "checkver": {
         "github": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == false)].tag_name",
         "regex": "\"core@([\\d.]+)\""
     },
     "autoupdate": {
-        "url": "https://github.com/Kong/insomnia/releases/download/core%40$version/Insomnia.Core-$version.exe#/insomnia.exe"
+        "url": "https://github.com/Kong/insomnia/releases/download/core%40$version/Insomnia.Core-nsis-$version.exe#/dl.7z"
     }
 }
