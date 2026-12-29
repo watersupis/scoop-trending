@@ -1,0 +1,17 @@
+{
+    "version": "1.47.0",
+    "description": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
+    "homepage": "https://github.com/logto-io/logto",
+    "license": "MPL-2.0",
+    "notes": "Deprecated 2026-12-29: The only release asset is logto.tar.gz, a Node.js server bundle (bin was pointing at node_modules/.pnpm/nodemon/.../windows-kill.exe inside it). No Windows executable exists; running it needs Node + PostgreSQL + DB seeding, not expressible as a Scoop portable package. Official install: Logto Cloud, Docker Compose, or `npm init @logto` with Node.js + PostgreSQL (docs.logto.io OSS guide); Helm chart for Kubernetes.",
+    "url": "https://github.com/logto-io/logto/releases/download/v1.47.0/logto.tar.gz",
+    "hash": "d9fe120152898da9ec7982997b5665b1c5f17fc36d5e98ea6a7bc3a17506b1cb",
+    "extract_dir": "logto",
+    "bin": "node_modules/.pnpm/nodemon@3.1.7/node_modules/nodemon/bin/windows-kill.exe",
+    "checkver": {
+        "github": "https://github.com/logto-io/logto"
+    },
+    "autoupdate": {
+        "url": "https://github.com/logto-io/logto/releases/download/v$version/logto.tar.gz"
+    }
+}
