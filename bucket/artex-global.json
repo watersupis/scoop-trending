@@ -13,5 +13,6 @@
         "extract_dir": "artex-$version-windows-amd64"
     },
     "extract_dir": "artex-0.3.15-global.1-windows-amd64",
-    "bin": "artex.exe"
+    "bin": "artex.exe",
+    "notes": "Single-binary build with embedded UI (http://localhost:8787). Upstream recommends Docker Compose (PostgreSQL) or launching via start.bat supervisor (restart on exit code 75 for one-click update); running artex.exe directly via the shim does not auto-restart. Requires an LLM API key (ANTHROPIC_API_KEY/OPENAI_API_KEY, or set in UI). For authorized/defensive use only."
 }
