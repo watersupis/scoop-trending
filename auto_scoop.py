@@ -447,11 +447,11 @@ def main():
     trending = fetch_trending_repos(periods)
     print(f"📊 去重后共 {len(trending)} 个热门仓库")
 
-    max_new = int(os.environ.get("MAX_APPS", "20"))  # keep in sync with README + daily-update.yml
+    max_new = int(os.environ.get("MAX_APPS", "0"))  # 0 = no daily cap
     added = 0
 
     for repo_full in trending:
-        if added >= max_new:
+        if max_new and added >= max_new:
             break
 
         try:
