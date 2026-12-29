@@ -1,17 +1,17 @@
 {
-    "version": "0.28.1",
+    "version": "0.28.2",
     "description": "Effortlessly compose, extend, and observe every service in real-time for the first time ever.",
     "homepage": "https://github.com/iii-hq/iii",
     "license": "unknown",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.28.1/iii-aarch64-pc-windows-msvc.zip",
-            "hash": "ba312d776cea30a6985657c9070f86364e3d25bea07dec485c40082e4ec7c75a",
+            "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.28.2/iii-aarch64-pc-windows-msvc.zip",
+            "hash": "3280a0b26d02b4ec7d28e09eec96b0912aa873b9e464ca93ce9b044921ea21f2",
             "bin": "iii.exe"
         },
         "32bit": {
-            "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.28.1/iii-i686-pc-windows-msvc.zip",
-            "hash": "b6b47ead236a99a673b47e3034a8b4e2fb02b57b2b115c4fe7acd80d2d55643b",
+            "url": "https://github.com/iii-hq/iii/releases/download/iii/v0.28.2/iii-i686-pc-windows-msvc.zip",
+            "hash": "86c97255f11360fb6c6fcaad8a8527379f23027efbf6cd662b15d02a204a1035",
             "bin": "iii.exe"
         }
     },
