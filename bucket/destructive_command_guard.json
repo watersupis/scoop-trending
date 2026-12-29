@@ -15,6 +15,7 @@
             "bin": "dcg.exe"
         }
     },
+    "notes": "Official install.ps1 installs dcg.exe to ~/.local/bin and merges PreToolUse hooks into detected agent configs (Claude Code/Codex/Cursor/Hermes). Scoop installs the binary only - hook configuration is not done automatically.",
     "checkver": {
         "github": "https://github.com/Dicklesworthstone/destructive_command_guard"
     },
