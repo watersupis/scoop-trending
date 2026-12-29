@@ -27,5 +27,6 @@
                 "url": "https://github.com/anomalyco/opencode/releases/download/v$version/opencode-windows-x64-baseline.zip"
             }
         }
-    }
+    },
+    "notes": "64bit uses the x64-baseline build (no AVX2 requirement, runs on older CPUs). Config and sessions live under ~/.config/opencode and ~/.local/share/opencode. The desktop app is a separate upstream asset."
 }
