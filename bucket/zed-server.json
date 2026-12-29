@@ -3,7 +3,7 @@
     "description": "Zed remote development server component (not the Zed editor)",
     "homepage": "https://github.com/zed-industries/zed",
     "license": "Apache-2.0",
-    "notes": "This is only the remote_server component that the Zed editor normally downloads automatically for SSH remote development; it is not the Zed editor. Install the editor from https://zed.dev/download.",
+    "notes": "This is only the remote_server component that the Zed editor normally downloads automatically for SSH remote development; it is not the Zed editor. Install the editor with: scoop install zed (or https://zed.dev/download).",
     "architecture": {
         "arm64": {
             "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-aarch64.zip",
