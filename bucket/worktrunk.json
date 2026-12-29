@@ -5,27 +5,21 @@
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/source.tar.gz",
-            "hash": "91f7f9858d2c97881cbdc49babd5bab4de71df8c17fd5949590ef886a748063a",
-            "extract_dir": "worktrunk-0.85.1",
-            "bin": "templates/powershell.ps1"
-        },
-        "32bit": {
             "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip",
             "hash": "eca646c420de77942c64680aeb66a361ef70304530bf853ae573f7ba5a46c893",
-            "bin": "git-wt.exe"
+            "bin": [
+                "wt.exe",
+                "git-wt.exe"
+            ]
         }
     },
+    "notes": "Official Windows install is winget or the cargo-dist install.ps1 (installs to ~/.cargo/bin, edits user PATH). Upstream notes wt conflicts with Windows Terminal's wt command, so winget also exposes git-wt; both exes are shimmed here. No Windows arm64 asset is published.",
     "checkver": {
         "github": "https://github.com/max-sixty/worktrunk"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/max-sixty/worktrunk/releases/download/v$version/source.tar.gz",
-                "extract_dir": "worktrunk-$version"
-            },
-            "32bit": {
                 "url": "https://github.com/max-sixty/worktrunk/releases/download/v$version/worktrunk-x86_64-pc-windows-msvc.zip"
             }
         }
