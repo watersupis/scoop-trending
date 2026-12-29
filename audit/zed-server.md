@@ -1,6 +1,15 @@
 # zed-server
 
 Upstream: https://github.com/zed-industries/zed
+## 2026-12-29 — kept in bucket (component, by decision)
+
+- Version: 1.33.0 (unchanged)
+- Conclusion: ok. Kept in bucket per user decision; description and notes already state this is the Zed remote_server component for SSH remote development, not the Zed editor (editor: https://zed.dev/download). No manifest change needed.
+- 证据链接:
+  - Release: https://github.com/zed-industries/zed/releases/tag/v1.33.0
+  - Windows 安装说明: 上游无 Windows 安装说明（组件由编辑器自动下载；编辑器下载页 https://zed.dev/download）
+  - 安装脚本: 无
+  - 资产直链: https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-x86_64.zip ; https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-aarch64.zip
 
 ## 2026-12-29 — fixed
 
