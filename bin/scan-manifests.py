@@ -12,14 +12,8 @@ from pathlib import Path
 # Octop: start.bat (bundled CPython). ComfyUI: run_amd_gpu.bat (embedded
 # Python). codegraph/feynman: .cmd shim + bundled Node. ghidra/keycloak:
 # official .bat launchers for the JVM app.
-SCRIPT_BIN_WHITELIST = {"octop", "comfyui", "codegraph", "feynman",
-                        "ghidra", "keycloak",
-                        # TEMP 2026-12-29: lz4 64bit points at the source
-                        # tarball with bin build/VS2022/_build.bat - a real
-                        # bug the running full-bucket audit owns fixing.
-                        # Remove this entry once lz4.json is fixed so the
-                        # scan guards it again.
-                        "lz4"}
+SCRIPT_BIN_WHITELIST = {"octop", "comfyui-amd", "comfyui-nvidia",
+                        "codegraph", "feynman", "ghidra", "keycloak"}
 
 SCRIPT_EXTS = (".ps1", ".sh", ".bat", ".cmd")
 BAD_URL_TERMS = ("source", "hooks", "plugin", "darwin", "macos")
