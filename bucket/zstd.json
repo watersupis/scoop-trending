@@ -5,10 +5,10 @@
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz",
-            "hash": "2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8",
-            "extract_dir": "zstd-1.6.0",
-            "bin": "build/VS_scripts/build.VS2010.cmd"
+            "url": "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-v1.6.0-win64.zip",
+            "hash": "d1b4337932739f4dca65c9e98517d1dc6724d6f378dfff2ebb0ead81b9e6d4f2",
+            "extract_dir": "zstd-v1.6.0-win64",
+            "bin": "zstd.exe"
         },
         "32bit": {
             "url": "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-v1.6.0-win32.zip",
@@ -23,8 +23,8 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/facebook/zstd/releases/download/v$version/zstd-$version.tar.gz",
-                "extract_dir": "zstd-$version"
+                "url": "https://github.com/facebook/zstd/releases/download/v$version/zstd-v$version-win64.zip",
+                "extract_dir": "zstd-v$version-win64"
             },
             "32bit": {
                 "url": "https://github.com/facebook/zstd/releases/download/v$version/zstd-v$version-win32.zip",
