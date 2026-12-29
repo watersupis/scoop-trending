@@ -7,12 +7,18 @@
         "arm64": {
             "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz",
             "hash": "95482bbc8f78cc1594721b9fadc792a92dcc6efc2ef521da11e8a9cd10dc65de",
-            "bin": "bin/i.exe"
+            "bin": [
+                "bin/i.exe",
+                "bin/interpreter.exe"
+            ]
         },
         "64bit": {
             "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz",
             "hash": "c0abefdaa4ab59672b7e2d2a768f526e428976c1b5ed9f8b558ab17f2e809114",
-            "bin": "bin/i.exe"
+            "bin": [
+                "bin/i.exe",
+                "bin/interpreter.exe"
+            ]
         }
     },
     "checkver": {
@@ -29,5 +35,6 @@
                 "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v$version/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz"
             }
         }
-    }
+    },
+    "notes": "Standalone Rust build (codex-derived); Python is not required. Config lives in ~/.openinterpreter. Official install is irm https://www.openinterpreter.com/install.ps1 | iex."
 }
