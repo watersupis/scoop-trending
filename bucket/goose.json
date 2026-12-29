@@ -26,7 +26,7 @@
             "Goose"
         ]
     ],
-    "notes": "Portable desktop build (Electron) with the goose CLI in resources\\bin. The separate Goose-win32-x64-cuda.zip variant bundles the CUDA local-model runtime and is not used here.",
+    "notes": "Portable desktop build (Electron) with the goose CLI in resources\\bin. For the desktop build with bundled CUDA local-model runtime use goose-cuda; for CLI only use goose-cli. Do not install alongside goose-cuda/goose-cli: all shim the goose command.",
     "checkver": {
         "github": "https://github.com/aaif-goose/goose"
     },
