@@ -13,5 +13,10 @@
         "extract_dir": "Pixelle-Video-v$version-win64"
     },
     "extract_dir": "Pixelle-Video-v0.1.15-win64",
-    "bin": "python/python311/Scripts/pixelle-video.exe"
+    "bin": "python/python311/Scripts/pixelle-video.exe",
+    "persist": [
+        "data",
+        "output"
+    ],
+    "notes": "Windows all-in-one bundle (bundled Python/ffmpeg). Official launch is start.bat in the install dir, which starts the Web UI at http://localhost:8501; the pixelle-video shim is the bundled entry point. Configure LLM/image API keys in the Web UI system settings. Generated videos go to output/ (persisted, with data/)."
 }
