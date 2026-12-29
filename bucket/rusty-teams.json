@@ -27,5 +27,12 @@
                 "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v$version/rusty-teams-$version-windows-arm64.exe#/rusty-teams.exe"
             }
         }
-    }
+    },
+    "shortcuts": [
+        [
+            "rusty-teams.exe",
+            "Rusty Teams"
+        ]
+    ],
+    "notes": "Native Microsoft Teams chat client; sign in with your Teams account in the app."
 }
