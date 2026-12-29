@@ -3,16 +3,36 @@
     "description": "Open source inference engine optimized for consumer hardware. Profiles your machine, recommends the best models for it, then downloads, tunes, and runs them. Works on Apple Silicon, NVIDIA, AMD, or no",
     "homepage": "https://github.com/magnitudedev/magnitude",
     "license": "Apache-2.0",
-    "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.58/magnitude-acn-windows-x64-msvc.tar.gz",
-    "hash": "f75f21a3efd067d81e61acd56f820e6e00397291a2b69e50c7c5733e8a94839d",
+    "notes": "CLI-only build (upstream also publishes a desktop installer). Models are downloaded on first use and stored outside the install dir.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.58/magnitude-cli-windows-x64-msvc.tar.gz",
+            "hash": "3df9de8a7e4c69afc4e1ac1477711a053cfe94381a79549fe92743906b4b72b8"
+        },
+        "arm64": {
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.58/magnitude-cli-windows-arm64-msvc.tar.gz",
+            "hash": "fd290b10771994fd9534f95554ea6602d265ceab53930abc8e9d1c4d3d461178"
+        }
+    },
+    "bin": [
+        [
+            "bin/magnitude-cli.exe",
+            "magnitude"
+        ]
+    ],
     "checkver": {
         "github": "https://api.github.com/repos/magnitudedev/magnitude/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == false)].tag_name",
         "regex": "\"@magnitudedev/cli@([\\d.]+)\""
     },
     "autoupdate": {
-        "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%40$version/magnitude-acn-windows-x64-msvc.tar.gz"
-    },
-    "extract_dir": "bin",
-    "bin": "magnitude-service.exe"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%40$version/magnitude-cli-windows-x64-msvc.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%40$version/magnitude-cli-windows-arm64-msvc.tar.gz"
+            }
+        }
+    }
 }
