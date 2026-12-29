@@ -66,6 +66,19 @@ lint/CI 通过只证明 JSON 合法，不证明装出来能用。2026-12-29 教�
 - 任一架构 URL 含 `source`/`hooks`/`plugin`/`darwin`/`.app.`；
 - bin 路径深度异常（在 `vendor/`、`tests/`、`scripts/` 等源码目录下）。
 
+## 审核缓存（二次分析对比）
+
+下载分析过的资产不要只删了事：每个 manifest 在审核缓存里留一份记录
+（`~/workspace/goals/scoop-trending/hidden_files/audit-cache/<app>.json`），至少含：
+version、上游 repo、资产文件名/大小/sha256（注明实测还是 asset digest）、
+解包文件列表（顶层及 bin 所在层，过长截断并注明总数）、验证过的 bin 路径、
+extract_dir、官方安装方式、安装脚本行为要点、审核结论、审核日期。
+
+- 审核前先查缓存：version 与资产 hash 未变 → 复用结论，不重新下载；
+- version/hash 变了 → 重新下载验证，更新缓存，并与旧记录对比
+  （资产改名、bin 位置变化、新增/删除架构都要在报告里指出）；
+- 缓存是审核依据的一部分，结论与缓存对不上时以重新下载验证为准。
+
 ## 修复原则
 
 - 有正确 Windows 资产 → 改对 architecture/bin/hash/autoupdate 后提交；
