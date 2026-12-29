@@ -3,6 +3,14 @@
 Upstream: https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/releases/tag/v1.8.0
+- Windows 安装说明: https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio#快速开始
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/releases/download/v1.8.0/DiscImageStudio-v1.8.0-win-x64.exe
+  - https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/releases/download/v1.8.0/DiscImageStudio-v1.8.0-win-arm64.exe
 
 - Version: 1.8.0
 - Conclusion: fixed

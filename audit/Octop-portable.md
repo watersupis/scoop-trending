@@ -3,6 +3,14 @@
 Upstream: https://github.com/TencentCloud/Octop
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/TencentCloud/Octop/releases/tag/v1.0.3
+- Windows 安装说明: https://github.com/TencentCloud/Octop#1-install
+- 安装脚本: https://download.octop.cloud/octop/scripts/install.ps1
+- 资产直链:
+  - https://github.com/TencentCloud/Octop/releases/download/v1.0.3/Octop-portable-windows-amd64-1.0.3.zip
+  - https://github.com/TencentCloud/Octop/releases/download/v1.0.3/Octop-portable-windows-arm64-1.0.3.zip
 
 - Version: 1.0.3
 - Conclusion: deprecated

@@ -3,6 +3,13 @@
 Upstream: https://github.com/BaaRai/ARTEX
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/BaaRai/ARTEX/releases/tag/v0.7.2
+- Windows 安装说明: https://github.com/BaaRai/ARTEX#installation
+- 安装脚本: https://github.com/BaaRai/ARTEX/blob/HEAD/install.sh
+- 资产直链:
+  - https://github.com/BaaRai/ARTEX/releases/download/v0.7.2/artex-0.7.2-windows-amd64.zip
 
 - Version: 0.7.2
 - Conclusion: fixed

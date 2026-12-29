@@ -3,6 +3,13 @@
 Upstream: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
 
 ## 2026-12-29 — fixed
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/tag/v0.28.0
+- Windows 安装说明: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2#download
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v0.28.0/PathOfBuildingCommunity-PoE2-Portable.zip
 
 - Version: 0.28.0
 - Assets:

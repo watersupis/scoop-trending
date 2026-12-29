@@ -3,6 +3,13 @@
 Upstream: https://github.com/AIDC-AI/Pixelle-Video
 
 ## 2026-12-29 — fixed
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/AIDC-AI/Pixelle-Video/releases/tag/v0.1.15
+- Windows 安装说明: https://github.com/AIDC-AI/Pixelle-Video#-windows-一键整合包推荐-windows-用户使用
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/AIDC-AI/Pixelle-Video/releases/download/v0.1.15/Pixelle-Video-v0.1.15-win64.zip
 
 - Version: 0.1.15
 - Assets:

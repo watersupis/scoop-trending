@@ -3,6 +3,13 @@
 Upstream: https://github.com/LMCache/LMCache
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/LMCache/LMCache/releases/tag/v0.5.9
+- Windows 安装说明: 上游无 Windows 安装说明
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/LMCache/LMCache/releases/download/v0.5.9/lmcache-0.5.9.tar.gz
 
 - Version: 0.5.9
 - Conclusion: deprecated

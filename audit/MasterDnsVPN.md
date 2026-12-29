@@ -3,6 +3,15 @@
 Upstream: https://github.com/masterking32/MasterDnsVPN
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/masterking32/MasterDnsVPN/releases/tag/v2026.05.10.180256-27c7e11
+- Windows 安装说明: https://github.com/masterking32/MasterDnsVPN#section-23--preparing-and-running-the-client-on-windows
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/masterking32/MasterDnsVPN/releases/download/v2026.05.10.180256-27c7e11/MasterDnsVPN_Client_Windows_AMD64.zip
+  - https://github.com/masterking32/MasterDnsVPN/releases/download/v2026.05.10.180256-27c7e11/MasterDnsVPN_Client_Windows_X86.zip
+  - https://github.com/masterking32/MasterDnsVPN/releases/download/v2026.05.10.180256-27c7e11/MasterDnsVPN_Client_Windows_ARM64.zip
 
 - Version: 2026.05.10.180256-27c7e11
 - Conclusion: fixed

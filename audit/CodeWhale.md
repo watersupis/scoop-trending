@@ -3,6 +3,14 @@
 Upstream: https://github.com/codewhale-hq/Codewhale
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/codewhale-hq/Codewhale/releases/tag/v0.10.5
+- Windows 安装说明: https://github.com/codewhale-hq/Codewhale#install
+- 安装脚本: https://codewhale.net/install.sh
+- 资产直链:
+  - https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe
+  - https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-windows-arm64.exe
 
 - Version: 0.10.5
 - Conclusion: fixed

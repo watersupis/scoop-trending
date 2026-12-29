@@ -3,6 +3,14 @@
 Upstream: https://github.com/iOfficeAI/OfficeCLI
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/iOfficeAI/OfficeCLI/releases/tag/v1.0.167
+- Windows 安装说明: https://github.com/iOfficeAI/OfficeCLI#installation
+- 安装脚本: https://github.com/iOfficeAI/OfficeCLI/blob/HEAD/install.ps1
+- 资产直链:
+  - https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.167/officecli-win-arm64.exe
+  - https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.167/officecli-win-x64.exe
 
 - Version: 1.0.167
 - Conclusion: fixed

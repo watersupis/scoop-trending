@@ -3,6 +3,13 @@
 Upstream: https://github.com/HKUDS/DeepTutor
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.7
+- Windows 安装说明: https://deeptutor.info/docs/get-started/desktop/
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/HKUDS/DeepTutor/releases/download/v1.7.7/Open-DeepTutor-Windows-v1.7.7-Portable.zip
 
 - Version: 1.7.7
 - Conclusion: fixed

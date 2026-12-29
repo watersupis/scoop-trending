@@ -3,6 +3,14 @@
 Upstream: https://github.com/twobirdsfly/Hentai-Park
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.6
+- Windows 安装说明: https://github.com/twobirdsfly/Hentai-Park#下载与平台
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-windows-arm64-portable-unsigned.zip
+  - https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-windows-x64-portable-unsigned.zip
 
 - Version: 0.15.6
 - Conclusion: fixed

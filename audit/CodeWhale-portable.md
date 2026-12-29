@@ -3,6 +3,14 @@
 Upstream: https://github.com/codewhale-hq/Codewhale
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/codewhale-hq/Codewhale/releases/tag/v0.10.5
+- Windows 安装说明: https://github.com/codewhale-hq/Codewhale#install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-x64-portable.zip
+  - https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-arm64-portable.zip
 
 - Version: 0.10.5
 - Conclusion: fixed

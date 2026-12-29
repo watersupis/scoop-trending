@@ -3,6 +3,13 @@
 Upstream: https://github.com/harry0703/MoneyPrinterTurbo
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14
+- Windows 安装说明: https://github.com/harry0703/MoneyPrinterTurbo#下载桌面版
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-windows-x64.zip
 
 - Version: 1.3.14
 - Conclusion: fixed

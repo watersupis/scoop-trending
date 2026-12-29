@@ -3,6 +3,13 @@
 Upstream: https://github.com/Tencent/BrowserSkill
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Tencent/BrowserSkill/releases/tag/cli-v0.7.1
+- Windows 安装说明: https://github.com/Tencent/BrowserSkill#quick-start
+- 安装脚本: https://github.com/Tencent/BrowserSkill/blob/HEAD/install.ps1
+- 资产直链:
+  - https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.1/bsk-v0.7.1-x86_64-pc-windows-msvc.zip
 
 - Version: 0.7.1
 - Conclusion: fixed

@@ -3,6 +3,13 @@
 Upstream: https://github.com/Comfy-Org/ComfyUI
 
 ## 2026-12-29 — split
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0
+- Windows 安装说明: https://github.com/Comfy-Org/ComfyUI#installing
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia.7z
 
 - Conclusion: fixed (new Nvidia variant, split by GPU vendor, user decision 2026-12-29)
 - Changes: New `bucket/ComfyUI-Nvidia.json` from the split of `bucket/ComfyUI.json` (which was AMD-only); AMD side is `bucket/ComfyUI-AMD.json`. Notes cross-reference each other (pick by GPU vendor).

@@ -3,6 +3,14 @@
 Upstream: https://github.com/BitterSecurity/Decepticon
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/BitterSecurity/Decepticon/releases/tag/v2.2.2
+- Windows 安装说明: https://github.com/BitterSecurity/Decepticon#install
+- 安装脚本: https://decepticon.red/install.ps1
+- 资产直链:
+  - https://github.com/BitterSecurity/Decepticon/releases/download/v2.2.2/decepticon-windows-amd64.exe
+  - https://github.com/BitterSecurity/Decepticon/releases/download/v2.2.2/decepticon-windows-arm64.exe
 
 - Version: 2.2.2
 - Conclusion: fixed

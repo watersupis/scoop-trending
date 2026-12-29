@@ -3,6 +3,17 @@
 Upstream: https://github.com/p1neappleXpress/OpenFlux
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/p1neappleXpress/OpenFlux/releases/tag/0.0.1
+- Windows 安装说明: https://github.com/p1neappleXpress/OpenFlux#quickstart
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/p1neappleXpress/OpenFlux/releases/download/0.0.1/universal-bypass-tool-windows-386.exe
+  - https://github.com/p1neappleXpress/OpenFlux/releases/download/0.0.1/universal-bypass-tool-windows-amd64.exe
+  - https://github.com/p1neappleXpress/OpenFlux/releases/download/0.0.1/WinDivert.dll
+  - https://github.com/p1neappleXpress/OpenFlux/releases/download/0.0.1/WinDivert64.sys
+  - https://github.com/p1neappleXpress/OpenFlux/releases/download/0.0.1/universal-bypass-tool-windows-arm64.exe
 
 - Version: 0.0.1
 - Conclusion: fixed

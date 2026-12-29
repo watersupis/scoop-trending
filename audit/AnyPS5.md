@@ -3,6 +3,13 @@
 Upstream: https://github.com/boykopovar/AnyPS5
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6
+- Windows 安装说明: 上游无 Windows 安装说明
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/relinker-v0.1.6.exe
 
 - Version: 0.1.6
 - Conclusion: fixed

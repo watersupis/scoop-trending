@@ -3,6 +3,13 @@
 Upstream: https://github.com/CloakHQ/CloakBrowser
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/CloakHQ/CloakBrowser/releases/tag/chromium-v146.0.7680.177.5
+- Windows 安装说明: https://github.com/CloakHQ/CloakBrowser#install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/CloakHQ/CloakBrowser/releases/download/chromium-v146.0.7680.177.5/cloakbrowser-windows-x64.zip
 
 - Version: 146.0.7680.177.5
 - Conclusion: fixed

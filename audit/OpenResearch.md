@@ -3,6 +3,13 @@
 Upstream: https://github.com/alphaXiv/OpenResearch
 
 ## 2026-12-29 — fixed
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+- Windows 安装说明: https://openresearch.sh/docs/install
+- 安装脚本: https://github.com/alphaXiv/OpenResearch/releases/download/v0.3.0/openresearch-cli-installer.ps1
+- 资产直链:
+  - https://github.com/alphaXiv/OpenResearch/releases/download/v0.3.0/openresearch-cli-x86_64-pc-windows-msvc.zip
 
 - Version: 0.3.0
 - Assets:

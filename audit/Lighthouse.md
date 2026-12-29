@@ -3,6 +3,13 @@
 Upstream: https://github.com/HarbourMasters/Lighthouse
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/HarbourMasters/Lighthouse/releases/tag/1.0.1
+- Windows 安装说明: https://github.com/HarbourMasters/Lighthouse#quick-start
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.1/Lighthouse-Split-Rock-Bravo-Win64.zip
 
 - Version: 1.0.1
 - Conclusion: fixed

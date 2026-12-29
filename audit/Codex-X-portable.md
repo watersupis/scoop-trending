@@ -3,6 +3,13 @@
 Upstream: https://github.com/yynxxxxx/Codex-X
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/yynxxxxx/Codex-X/releases/tag/v0.3.38
+- Windows 安装说明: https://github.com/yynxxxxx/Codex-X#桌面端安装说明
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/yynxxxxx/Codex-X/releases/download/v0.3.38/Codex-X-0.3.38-windows-x64-portable.zip
 
 - Version: 0.3.38
 - Conclusion: fixed

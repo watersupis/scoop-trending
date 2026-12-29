@@ -3,6 +3,14 @@
 Upstream: https://github.com/opengeos/GeoLibre
 
 ## 2026-12-29
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/opengeos/GeoLibre/releases/tag/v3.16.0
+- Windows 安装说明: https://github.com/opengeos/GeoLibre#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/geolibre-desktop_windows_x64.exe
+  - https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/geolibre-desktop_windows_arm64.exe
 
 - Version: 3.16.0
 - Conclusion: fixed
