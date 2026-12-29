@@ -11,5 +11,10 @@
     "autoupdate": {
         "url": "https://github.com/Wei-Shaw/sub2api/releases/download/v$version/sub2api_$version_windows_amd64.zip"
     },
-    "bin": "sub2api.exe"
+    "bin": "sub2api.exe",
+    "suggest": {
+        "PostgreSQL": "postgresql",
+        "Redis": "redis"
+    },
+    "notes": "Server binary only: requires PostgreSQL 15+ and Redis 7+ running, then complete the setup wizard in the browser. Official deployment is the Linux install script (systemd) or Docker Compose; keep config/data outside the install dir."
 }
