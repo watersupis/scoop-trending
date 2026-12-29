@@ -1,12 +1,12 @@
 {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "description": "AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具",
     "homepage": "https://github.com/zhouxiaoka/autoclip",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.3/AutoClip.Desktop_1.8.3_aarch64.app.tar.gz",
-            "hash": "7527e0b12c03ac7531a56f195a123bad7b78240ba6280f46530380bc86977b83",
+            "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.4/AutoClip.Desktop_1.8.4_aarch64.app.tar.gz",
+            "hash": "d2793435691ac95d71ba794c2f9353caeff1a48ab3ede17e70792e8ca4e80a34",
             "extract_dir": "AutoClip Desktop.app",
             "bin": "Contents/Resources/resources/python/lib/python3.13/site-packages/pip/_vendor/distlib/t32.exe"
         }
