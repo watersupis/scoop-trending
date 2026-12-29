@@ -3,13 +3,24 @@
     "description": "Open Source Computer Vision Library",
     "homepage": "https://github.com/opencv/opencv",
     "license": "Apache-2.0",
-    "url": "https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows.exe#/opencv.exe",
+    "url": "https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows.exe#/opencv.7z",
     "hash": "7f3365154dcc3543eb75855e9dd1e144e94c7f666be16ed2e563faa5d93b0b7b",
-    "bin": "opencv.exe",
+    "bin": [
+        "build/x64/vc16/bin/opencv_version.exe",
+        "build/x64/vc16/bin/opencv_interactive-calibration.exe",
+        "build/x64/vc16/bin/opencv_model_diagnostics.exe",
+        "build/x64/vc16/bin/opencv_camera_enumerate.exe"
+    ],
     "checkver": {
         "github": "https://github.com/opencv/opencv"
     },
     "autoupdate": {
-        "url": "https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows.exe#/opencv.exe"
-    }
+        "url": "https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows.exe#/opencv.7z"
+    },
+    "extract_dir": "opencv",
+    "env_set": {
+        "OPENCV_DIR": "$dir\\build"
+    },
+    "env_add_path": "build\\x64\\vc16\\bin",
+    "notes": "Prebuilt C++ library tree (headers/libs/DLLs under build\\), not an end-user app; OPENCV_DIR points at build for CMake. Python users should use pip install opencv-python instead. Upstream also publishes a windows-arm64 archive, not included here."
 }
