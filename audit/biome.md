@@ -4,6 +4,16 @@ Upstream: https://github.com/biomejs/biome
 
 ## 2026-12-29 — ok
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.12
+- Windows 安装说明: https://biomejs.dev/guides/getting-started/
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-win32-arm64.exe
+  - https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-win32-x64.exe
+
+
 - Version: 2.6.12
 - Assets:
 - `biome-win32-x64.exe` (104993792 bytes) sha256 `4079a3bdc2b0eac898ac626831b779bd8547236a10cbbbe2138a005b2e9f3ecd` (hash_source: asset_digest)

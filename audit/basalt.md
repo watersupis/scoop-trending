@@ -4,6 +4,16 @@ Upstream: https://github.com/jesdga95/basalt
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/jesdga95/basalt/releases/tag/v0.12.0
+- Windows 安装说明: https://github.com/jesdga95/basalt#prebuilt-release
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/jesdga95/basalt/releases/download/v0.12.0/basalt-v0.12.0-windows-x64.zip
+  - https://github.com/jesdga95/basalt/releases/download/v0.12.0/basalt-v0.12.0-windows-arm64.zip
+
+
 - Version: 0.12.0
 - Assets:
 - `basalt-v0.12.0-windows-x64.zip` (83197970 bytes) sha256 `80cb6ca543be672c2c8e9bbd63cfaf6680dfaf6cd9686bf8a2d43c2adaf626a8` (hash_source: asset_digest)

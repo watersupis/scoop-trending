@@ -4,6 +4,15 @@ Upstream: https://github.com/argoproj/argo-cd
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/argoproj/argo-cd/releases/tag/v3.6.7
+- Windows 安装说明: https://argo-cd.readthedocs.io/en/stable/cli_installation/
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-windows-amd64.exe
+
+
 - Version: 3.6.7
 - Assets:
 - `argocd-windows-amd64.exe` (267294720 bytes) sha256 `8fad8112b13ffc671555ef11a4db9bfa753a2d9b131aed7d9c9258a450975d8a` (hash_source: asset_digest)

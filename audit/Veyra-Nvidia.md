@@ -4,6 +4,15 @@ Upstream: https://github.com/Likely7/Veyra-NRVideo
 
 ## 2026-12-29 — split
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Likely7/Veyra-NRVideo/releases/tag/v2.2.7
+- Windows 安装说明: https://github.com/Likely7/Veyra-NRVideo#install-and-upgrade
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/Likely7/Veyra-NRVideo/releases/download/v2.2.7/Veyra-2.2.7-NVIDIA-win64-portable.zip
+
+
 - Conclusion: fixed (new Nvidia variant, split by GPU vendor, user decision 2026-12-29)
 - Changes: New `bucket/Veyra-Nvidia.json` from the split of `bucket/Veyra-NRVideo-portable.json` (AMD-only); AMD side is `bucket/Veyra-AMD.json`. Notes cross-reference each other.
 - Version: 2.2.7

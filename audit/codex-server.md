@@ -4,6 +4,16 @@ Upstream: [openai/codex](https://github.com/openai/codex)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/openai/codex/releases/tag/rust-v0.180.0
+- Windows 安装说明: https://github.com/openai/codex#installing-and-running-codex-cli
+- 安装脚本: https://chatgpt.com/codex/install.ps1
+- 资产直链:
+  - https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-pc-windows-msvc.exe
+  - https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-pc-windows-msvc.exe
+
+
 - Version: 0.180.0
 - Assets:
   - `codex-app-server-aarch64-pc-windows-msvc.exe` (arm64, 264177968 bytes, sha256 `c8ebca18b32f83a8afb0ab0de73c2eee78387127c84059291bc8e134557f2a22`, hash_source: asset_digest)

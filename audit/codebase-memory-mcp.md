@@ -4,6 +4,16 @@ Upstream: [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-me
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0
+- Windows 安装说明: https://github.com/DeusData/codebase-memory-mcp#quick-start
+- 安装脚本: https://github.com/DeusData/codebase-memory-mcp/blob/HEAD/install.ps1
+- 资产直链:
+  - https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-ui-windows-amd64.zip
+  - https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-ui-windows-arm64.zip
+
+
 - Version: 0.13.0
 - Assets:
   - `codebase-memory-mcp-ui-windows-amd64.zip` (64bit, 50189003 bytes, sha256 `8b73424bf60e94f74ab8a87476d69f999c6285400ef9e3e42cf391e7ad5f5f1e`, hash_source: asset_digest)

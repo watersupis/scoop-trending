@@ -4,6 +4,16 @@ Upstream: [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7
+- Windows 安装说明: https://github.com/colbymchenry/codegraph#1-install-the-cli
+- 安装脚本: https://github.com/colbymchenry/codegraph/blob/HEAD/install.ps1
+- 资产直链:
+  - https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-arm64.zip
+  - https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-x64.zip
+
+
 - Version: 1.6.7
 - Assets:
   - `codegraph-win32-arm64.zip` (arm64, 51781124 bytes, sha256 `dedf14412c1c19827bbc75391c2f1f522410b9bab4596d2139c5a94b1f11e68f`, hash_source: asset_digest)

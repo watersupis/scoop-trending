@@ -4,6 +4,16 @@ Upstream: https://github.com/oven-sh/bun
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0
+- Windows 安装说明: https://github.com/oven-sh/bun#install
+- 安装脚本: https://bun.sh/install.ps1
+- 资产直链:
+  - https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64.zip
+  - https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64.zip
+
+
 - Version: 1.5.0
 - Assets:
 - `bun-windows-x64.zip` (81664439 bytes) sha256 `a0d14cdac6a3b97cb232fa0786fd371f2634241067e3e6b7f0ed73dcb3054511` (hash_source: asset_digest)

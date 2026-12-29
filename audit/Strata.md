@@ -4,6 +4,15 @@ Upstream: https://github.com/Niko1221/Strata
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Niko1221/Strata/releases/tag/v0.2.28
+- Windows 安装说明: https://github.com/Niko1221/Strata#install
+- 安装脚本: https://github.com/Niko1221/Strata/releases/download/v0.2.28/install.ps1
+- 资产直链:
+  - https://github.com/Niko1221/Strata/releases/download/v0.2.28/Strata-0.2.28-windows-x64-setup.exe
+
+
 - Version: 0.2.28
 - Assets:
 - `Strata-0.2.28-windows-x64-setup.exe` (104259262 bytes) sha256 `826fa7ee7ecf63f3fcde7a8555f033670ab85bc429a9f28d20b2f3e6e6ccf4b1` (hash_source: asset_digest)

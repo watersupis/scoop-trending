@@ -4,6 +4,15 @@ Upstream: [vitali87/code-graph-rag](https://github.com/vitali87/code-graph-rag)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/vitali87/code-graph-rag/releases/tag/v0.11.0
+- Windows 安装说明: https://github.com/vitali87/code-graph-rag#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/vitali87/code-graph-rag/releases/download/v0.11.0/code-graph-rag-windows-amd64.exe
+
+
 - Version: 0.11.0
 - Assets:
   - `code-graph-rag-windows-amd64.exe` (-, 48492017 bytes, sha256 `c8453cbe76cf5a2b2e530db9d495618d62089e733d9ba9d8cf5ccf3c3147cb1e`, hash_source: asset_digest)

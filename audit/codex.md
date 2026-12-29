@@ -2,6 +2,16 @@
 
 ## 2026-12-29 (package switch)
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/openai/codex/releases/tag/rust-v0.180.0
+- Windows 安装说明: https://github.com/openai/codex#installing-and-running-codex-cli
+- 安装脚本: https://chatgpt.com/codex/install.ps1
+- 资产直链:
+  - https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-pc-windows-msvc.tar.gz
+  - https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-pc-windows-msvc.tar.gz
+
+
 - Version: 0.180.0
 - Conclusion: **fixed** - switched from single exe to official codex-package tar.gz (user decision) so all helpers ship; bin now `bin\codex.exe`.
 - Assets (downloaded, sha256 measured):

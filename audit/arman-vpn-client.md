@@ -4,6 +4,15 @@ Upstream: https://github.com/armanlife/arman-vpn-client
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/armanlife/arman-vpn-client/releases/tag/v1.0.24
+- Windows 安装说明: https://github.com/armanlife/arman-vpn-client#download
+- 安装脚本: https://github.com/armanlife/arman-vpn-client/blob/HEAD/install.sh
+- 资产直链:
+  - https://github.com/armanlife/arman-vpn-client/releases/download/v1.0.24/Arman-VPN-Windows-x64.zip
+
+
 - Version: 1.0.24
 - Assets:
 - `Arman-VPN-Windows-x64.zip` (33862264 bytes) sha256 `480de46c7aa07eb5075235f23be8ffe5f199ee5d2c1726a6f8db50eb1e1fb890` (hash_source: download)

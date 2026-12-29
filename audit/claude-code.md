@@ -4,6 +4,16 @@ Upstream: [anthropics/claude-code](https://github.com/anthropics/claude-code)
 
 ## 2026-12-29
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/anthropics/claude-code/releases/tag/v2.1.358
+- Windows 安装说明: https://github.com/anthropics/claude-code#get-started
+- 安装脚本: https://claude.ai/install.ps1
+- 资产直链:
+  - https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-win32-arm64.zip
+  - https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-win32-x64.zip
+
+
 - Version: 2.1.358
 - Assets:
   - `claude-win32-arm64.zip` (arm64, 165412704 bytes, sha256 `b5c44287975c04fb5f592b07c312fb580f6c100614bfd458e8bc0feed0bbe428`, hash_source: download)
