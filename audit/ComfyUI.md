@@ -2,22 +2,12 @@
 
 Upstream: https://github.com/Comfy-Org/ComfyUI
 
-## 2026-12-29
+## 2026-12-29 — split into GPU variants
 
-- Version: 0.50.0
-- Conclusion: fixed
-- Assets:
-  - `ComfyUI_windows_portable_amd.7z` (default, 1587621825 bytes, sha256 `e225d57f159956f0625d7118ce92f6a370e01d71751b7440c55cb3ed8baf7563`, hash_source=asset_digest)
-- File listing (top level / bin layer):
-  - `ComfyUI_windows_portable/`
-  - `ComfyUI_windows_portable/run_amd_gpu.bat`
-  - `ComfyUI_windows_portable/run_amd_gpu_enable_dynamic_vram.bat`
-  - `ComfyUI_windows_portable/ComfyUI/`
-  - `ComfyUI_windows_portable/python_embeded/`
-  - `ComfyUI_windows_portable/update/ (structure from upstream .ci/windows_amd_base_files + docs; 1.5GB not downloaded)`
-- Verified bin: `[["run_amd_gpu.bat", "comfyui"]]`
-- Verified extract_dir: `"ComfyUI_windows_portable"`
-- Official install: Comfy Desktop recommended; Windows Portable .7z per GPU vendor (nvidia/amd/intel, legacy cu126) unzip-and-run; comfy-cli pip; manual git+pip.
-- Install script notes: Portable build (docs/installation.md + .ci/windows_amd_base_files): ComfyUI_windows_portable/{run_amd_gpu.bat, run_amd_gpu_enable_dynamic_vram.bat, ComfyUI/, python_embeded/, update/}. Embedded Python/PyTorch, checkpoints in ComfyUI\models\checkpoints, no registry/PATH/service.
-- Changes: Manifest had no bin/extract_dir and silently chose the AMD build. Added extract_dir ComfyUI_windows_portable, bin run_amd_gpu.bat as comfyui, persist ComfyUI models/output/custom_nodes/user, notes (AMD variant, Nvidia/Intel should use matching vendor build, CPU-only command, 1.5GB hash verified via asset digest, not downloaded).
-- Commit: {"commit": "6df0f8f2276f657fc31cd453a7a52d5eb4dd4de6"}
+`bucket/ComfyUI.json` was removed and split by GPU vendor (user decision 2026-12-29).
+Scoop cannot detect the GPU, so pick manually:
+
+- Nvidia: `bucket/ComfyUI-Nvidia.json`, report `audit/ComfyUI-Nvidia.md`
+- AMD: `bucket/ComfyUI-AMD.json`, report `audit/ComfyUI-AMD.md`
+
+This file is kept as an index; the pre-split audit history was carried into both variant reports.
