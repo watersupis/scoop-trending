@@ -25,6 +25,10 @@ HEADERS = {"Accept": "application/vnd.github.v3+json"}
 
 BUCKET_SUBDIR = "bucket"
 
+# 下载验证上限（与 AGENTS.md 审核口径一致）：超限资产不下载、不生成，
+# 避免生成器把没验证过的 manifest 写进 bucket。
+MAX_ASSET_BYTES = 500 * 1024 * 1024
+
 SKIP_LANGUAGES = {
     "markdown", "html", "css", "shell", "dockerfile",
     "makefile", "roff", "tex", "powershell",
@@ -220,9 +224,65 @@ def _is_plausible_windows_exe(name):
     return False
 
 
-def get_sha256(url, filename, hash_map):
-    """下载资产，返回 (sha256, 包内有无 Windows exe)；下载失败返回 (None, None)。
+def archive_windows_exes(path, filename):
+    """包内可信 Windows exe 的相对路径列表；无法列包（如 .7z）返回 None。
+    验证不了就不生成 manifest（AGENTS.md：bin 必须解包确认真实存在）。"""
+    lower = filename.lower()
+    try:
+        if lower.endswith(".exe"):
+            return [filename]
+        if lower.endswith(".zip"):
+            with zipfile.ZipFile(path) as zf:
+                names = zf.namelist()
+        elif lower.endswith((".tar.gz", ".tar.xz", ".tgz")):
+            with tarfile.open(path) as tf:
+                names = tf.getnames()
+        else:
+            return None
+    except Exception as e:
+        print(f"    ⚠️ 无法列出压缩包内容 ({e})，按未验证处理: {filename}")
+        return None
+    return [n.replace("\\", "/") for n in names
+            if n.lower().endswith(".exe") and _is_plausible_windows_exe(n)]
+
+
+def pick_bin(exes, app_name):
+    """从包内 exe 里挑主程序：优先文件名与 app 名相关、路径最浅的。"""
+    if not exes:
+        return None
+    def score(p):
+        stem = Path(p).stem.lower()
+        match = 0 if (app_name.lower() in stem or stem in app_name.lower()) else 1
+        return (match, p.count("/"), len(p))
+    return sorted(exes, key=score)[0]
+
+
+def arch_matches_asset(arch, asset_name):
+    """架构标注必须与资产名一致：名字里有冲突标记就拒绝，
+    没有任何架构标记的资产不猜（默认 64bit 正是 ai-memory 类错误的来源）。"""
+    name = asset_name.lower()
+    has64 = any(k in name for k in ("amd64", "x86_64", "x64", "win64", "64bit", "64-bit"))
+    has32 = any(k in name for k in ("i686", "i386", "win32", "32bit", "32-bit")) \
+        or bool(re.search(r"(?<![0-9a-z])386(?![0-9])", name))
+    hasarm = any(k in name for k in ("arm64", "aarch64")) \
+        or bool(re.search(r"(?<![a-z])arm(?![a-z])", name))
+    if arch == "64bit":
+        return has64 and not has32 and not hasarm
+    if arch == "32bit":
+        return has32 and not has64 and not hasarm
+    if arch == "arm64":
+        return hasarm and not has64 and not has32
+    return False
+
+
+def get_sha256(url, filename, hash_map, app_name, asset_size=None):
+    """下载资产验证，返回 (sha256, 包内主程序 exe 相对路径)。
+    超限/下载失败/哈希不符/包内无可信 exe/无法解包验证 → (None, None)，
+    调用方跳过该架构，绝不生成未验证的 manifest。
     即使已有哈希文件也要下载验包内容，否则无 exe 的 dist/文档包会被误收。"""
+    if asset_size and asset_size > MAX_ASSET_BYTES:
+        print(f"    🚫 资产 {asset_size // 1048576}MB 超过 {MAX_ASSET_BYTES // 1048576}MB 验证上限，跳过: {filename}")
+        return None, None
     print(f"  ⬇️ 下载计算哈希并验包: {url}")
     try:
         resp = requests.get(url, stream=True, timeout=60)
@@ -233,8 +293,13 @@ def get_sha256(url, filename, hash_map):
     hasher = hashlib.sha256()
     fd, tmp_path = tempfile.mkstemp()
     try:
+        total = 0
         with os.fdopen(fd, "wb") as f:
             for chunk in resp.iter_content(chunk_size=8192):
+                total += len(chunk)
+                if total > MAX_ASSET_BYTES:
+                    print(f"    🚫 下载超过验证上限，跳过: {filename}")
+                    return None, None
                 f.write(chunk)
                 hasher.update(chunk)
         sha = hasher.hexdigest()
@@ -242,7 +307,11 @@ def get_sha256(url, filename, hash_map):
         if expected and expected != sha:
             print(f"    ❌ 哈希与上游哈希文件不一致，跳过: {filename}")
             return None, None
-        return sha, archive_has_windows_exe(tmp_path, filename)
+        exes = archive_windows_exes(tmp_path, filename)
+        if not exes:
+            print(f"    🚫 包内无可信 Windows exe 或无法解包验证，不收: {filename}")
+            return None, None
+        return sha, pick_bin(exes, app_name)
     except Exception as e:
         print(f"    ❌ 处理下载内容失败: {e}")
         return None, None
@@ -297,8 +366,9 @@ def generate_manifest(app_name, version, assets_info, description, homepage, tag
     if not assets_info:
         return None
 
-    def make_entry(asset, sha):
-        # 不猜 installer 静默参数、不猜压缩包内部 exe 名、不写空 extract_dir。
+    def make_entry(asset, sha, bin_path):
+        # 不猜 installer 静默参数、不写空 extract_dir；bin 是下载解包后
+        # 确认真实存在的主程序 exe（见 get_sha256）。
         # 单 exe portable：用 #/ 片段把下载重命名为 <app>.exe，
         # 这样 bin 稳定、autoupdate 换版本后 shim 不失效。
         url = asset["browser_download_url"]
@@ -306,17 +376,19 @@ def generate_manifest(app_name, version, assets_info, description, homepage, tag
         if asset["name"].lower().endswith(".exe"):
             entry["url"] = f"{url}#/{app_name}.exe"
             entry["bin"] = f"{app_name}.exe"
+        else:
+            entry["bin"] = bin_path
         return entry
 
     if len(assets_info) == 1 and next(iter(assets_info)) == "64bit":
-        arch, (asset, sha) = next(iter(assets_info.items()))
-        manifest.update(make_entry(asset, sha))
+        arch, (asset, sha, bin_path) = next(iter(assets_info.items()))
+        manifest.update(make_entry(asset, sha, bin_path))
     else:
         # 单个 arm64/32bit 资产也必须写 architecture，否则 Scoop 会把
         # arm64 二进制当默认架构装到 x64 机器上（如 hugo 2026-12-25 PR #166）
         manifest["architecture"] = {
-            arch: make_entry(asset, sha)
-            for arch, (asset, sha) in assets_info.items()
+            arch: make_entry(asset, sha, bin_path)
+            for arch, (asset, sha, bin_path) in assets_info.items()
         }
 
     # checkver/autoupdate：仅当能可靠推导时才加，避免生成坏的更新模板。
@@ -441,14 +513,15 @@ def main():
                     best = choose_best_asset_for_arch(asset_list)
                     if best is None:
                         continue
-                    sha, has_exe = get_sha256(best["browser_download_url"], best["name"], hash_map)
-                    if has_exe is False:
-                        print(f"    🚫 包内无 Windows 可执行文件，不收: {best['name']}")
+                    if not arch_matches_asset(arch, best["name"]):
+                        print(f"    🚫 架构 {arch} 与资产名不一致或无架构标记，不猜，跳过: {best['name']}")
                         continue
-                    if sha is None:
-                        print(f"    ⚠️ 无法获取哈希，跳过架构 {arch} 的 {best['name']}")
+                    sha, bin_path = get_sha256(best["browser_download_url"], best["name"],
+                                               hash_map, mname, best.get("size"))
+                    if sha is None or not bin_path:
+                        print(f"    ⚠️ 下载验证未通过，跳过架构 {arch} 的 {best['name']}")
                         continue
-                    assets_info[arch] = (best, sha)
+                    assets_info[arch] = (best, sha, bin_path)
 
                 if not assets_info:
                     print(f"  ⚠️ 无有效哈希，跳过 manifest: {mname}")
