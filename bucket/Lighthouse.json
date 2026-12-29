@@ -1,11 +1,11 @@
 {
-    "version": "1.0.1",
+    "version": "1.2.2",
     "description": "A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in randomizer.",
     "homepage": "https://github.com/HarbourMasters/Lighthouse",
     "license": "CC0-1.0",
     "notes": "No copyrighted assets included: you must provide your own supported Banjo-Kazooie ROM dump (.z64); on first run Lighthouse.exe asks for it and generates bk.o2r (persisted). Release asset names contain a changing codename (e.g. Split-Rock-Bravo), captured by checkver.",
-    "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.1/Lighthouse-Split-Rock-Bravo-Win64.zip",
-    "hash": "sha256:f9ff1f6a001f2994f170ec0e532ac2dae97ff2a8d4c5d41752b9983b16e6f0c0",
+    "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Win64.zip",
+    "hash": "27c0066b0aa0a75de95974ca21bc86e2eadc3215ffa6a8e8b67e2c572107ae07",
     "bin": "Lighthouse.exe",
     "persist": [
         "bk.o2r",
