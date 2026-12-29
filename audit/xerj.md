@@ -4,6 +4,15 @@ Upstream: https://github.com/xerj-org/xerj
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/xerj-org/xerj/releases/tag/v1.0.0-rc.95
+- Windows 安装说明: https://github.com/xerj-org/xerj#install-by-hand
+- 安装脚本: https://xerj.org/get.ps1
+- 资产直链:
+  - https://github.com/xerj-org/xerj/releases/download/v1.0.0-rc.95/xerj-1.0.0-rc.95-aarch64-pc-windows-msvc.zip
+  - https://github.com/xerj-org/xerj/releases/download/v1.0.0-rc.95/xerj-1.0.0-rc.95-x86_64-pc-windows-msvc.zip
+
 - Version: 1.0.0-rc.95
 - Assets:
   - `xerj-1.0.0-rc.95-x86_64-pc-windows-msvc.zip` (29711558 bytes) sha256 `23648a3b2e3965b60c4939876a1f3d43f1b9a609b61b3d406e752b8336220385` (hash_source: asset_digest)

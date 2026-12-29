@@ -4,6 +4,14 @@ Upstream: https://github.com/Flowseal/zapret-discord-youtube
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Flowseal/zapret-discord-youtube/releases/tag/2.0.0
+- Windows 安装说明: https://github.com/Flowseal/zapret-discord-youtube#%EF%B8%8Fиспользование
+- 安装脚本: https://github.com/Flowseal/zapret-discord-youtube/blob/HEAD/service.bat
+- 资产直链:
+  - https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.zip
+
 - Version: 2.0.0
 - Assets:
   - `zapret-discord-youtube-2.0.0.zip` (1795072 bytes) sha256 `d684dd566ff286a4c4fc5615e06455058859f01e98142e2853468a9509ac3d70` (hash_source: asset_digest)

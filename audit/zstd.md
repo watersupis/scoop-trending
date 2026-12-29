@@ -4,6 +4,15 @@ Upstream: https://github.com/facebook/zstd
 
 ## 2026-12-29 — ok
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/facebook/zstd/releases/tag/v1.6.0
+- Windows 安装说明: https://github.com/facebook/zstd#visual-studio-windows
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-v1.6.0-win64.zip
+  - https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-v1.6.0-win32.zip
+
 - Version: 1.6.0
 - Assets:
   - `zstd-v1.6.0-win64.zip` (1560495 bytes) sha256 `d1b4337932739f4dca65c9e98517d1dc6724d6f378dfff2ebb0ead81b9e6d4f2` (hash_source: asset_digest)

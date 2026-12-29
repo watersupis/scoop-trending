@@ -4,6 +4,15 @@ Upstream: https://github.com/pingdotgg/t3code
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/pingdotgg/t3code/releases/tag/v0.1.18
+- Windows 安装说明: https://github.com/pingdotgg/t3code#install
+- 安装脚本: https://t3.codes/install.ps1
+- 资产直链:
+  - https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-x64.exe
+  - https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.exe
+
 - Version: 0.1.18
 - Assets:
   - `T3-Code-0.1.18-x64.exe` (435886080 bytes) sha256 `e1081e9bf16df07e0db2b3bd590081a57af90f6439c8d815442aaf3059ef9397` (hash_source: asset_digest)

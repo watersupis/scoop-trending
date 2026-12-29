@@ -4,6 +4,15 @@ Upstream: https://github.com/HuskerMinion/techo5
 
 ## 2026-12-29 — ok
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/HuskerMinion/techo5/releases/tag/v1.6.90
+- Windows 安装说明: https://github.com/HuskerMinion/techo5/blob/HEAD/docs/deck.md#computer-buttons
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/HuskerMinion/techo5/releases/download/v1.6.90/techo5-deck-windows-amd64.exe
+  - https://github.com/HuskerMinion/techo5/releases/download/v1.6.90/techo5-deck-windows-arm64.exe
+
 - Version: 1.6.90
 - Assets:
   - `techo5-deck-windows-amd64.exe` (5681152 bytes) sha256 `60d81b1f811e9c5069539db60a5ef31266a101731d6747d8d220d5dd41deb282` (hash_source: asset_digest)

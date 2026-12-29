@@ -4,6 +4,15 @@ Upstream: https://github.com/Gaurav-Gosain/tuios
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Gaurav-Gosain/tuios/releases/tag/v0.13.3
+- Windows 安装说明: https://github.com/Gaurav-Gosain/tuios#installation
+- 安装脚本: https://github.com/Gaurav-Gosain/tuios/blob/HEAD/install.sh
+- 资产直链:
+  - https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Windows_x86_64.tar.gz
+  - https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Windows_i386.tar.gz
+
 - Version: 0.13.3
 - Assets:
   - `tuios_0.13.3_Windows_x86_64.tar.gz` (20204544 bytes) sha256 `0c1217af004fbb2d5b1867cb16bcf1f75dde7e35b371826dbcfb68e4967c084f` (hash_source: asset_digest)

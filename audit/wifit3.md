@@ -4,6 +4,14 @@ Upstream: https://github.com/derv82/wifit3
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/derv82/wifit3/releases/tag/v0.9.0
+- Windows 安装说明: https://github.com/derv82/wifit3#installation--running
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/derv82/wifit3/releases/download/v0.9.0/wifit3-windows-x64.exe
+
 - Version: 0.9.0
 - Assets:
   - `wifit3-windows-x64.exe` (38671950 bytes) sha256 `5b7b0f78f19a6e3d0a9abc32c3d4dab6d8a265eb31bdf7bb34b8f5a2a2648b19` (hash_source: asset_digest)

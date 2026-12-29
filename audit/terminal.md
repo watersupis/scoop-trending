@@ -4,6 +4,16 @@ Upstream: https://github.com/microsoft/terminal
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/microsoft/terminal/releases/tag/v1.25.3551.0
+- Windows 安装说明: https://github.com/microsoft/terminal#installing-and-running-windows-terminal
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_x64.zip
+  - https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_x86.zip
+  - https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_arm64.zip
+
 - Version: 1.25.3551.0
 - Assets:
   - `Microsoft.WindowsTerminal_1.25.3551.0_x64.zip` (12129669 bytes) sha256 `46ec9ce3b2a5ab413bd16136302b8213fd56a2ea7d5f94a9f6a3866ff31ede52` (hash_source: download)

@@ -4,6 +4,15 @@ Upstream: https://github.com/ntdevlabs/tiny11builder
 
 ## 2026-12-29 — fixed
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/ntdevlabs/tiny11builder/releases/tag/winui-v0.2.0
+- Windows 安装说明: https://github.com/ntdevlabs/tiny11builder#get-started
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v0.2.0/Tiny11Builder-0.2.0-win-arm64.zip
+  - https://github.com/ntdevlabs/tiny11builder/releases/download/winui-v0.2.0/Tiny11Builder-0.2.0-win-x64.zip
+
 - Version: 0.2.0
 - Assets:
   - `Tiny11Builder-0.2.0-win-x64.zip` (94701568 bytes) sha256 `88f4b958d45b87601b3dbc97c089712a3cedc7820744f980379055de604b5766` (hash_source: asset_digest)
