@@ -1,6 +1,26 @@
 # dbx-portable
 
 Upstream: [t8y2/dbx](https://github.com/t8y2/dbx)
+## 2026-12-29 — 0.6.86 re-audit (user-requested add; already in bucket as dbx-portable)
+
+### 证据链接
+
+- 审计版本 release: https://github.com/t8y2/dbx/releases/tag/v0.6.86
+- Windows 安装说明: https://github.com/t8y2/dbx#install
+- 安装脚本: https://github.com/t8y2/dbx/blob/HEAD/src-tauri/windows/nsis/installer.nsi (setup exe only; portable zip has no installer)
+- 资产直链:
+  - https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64-portable.zip
+  - https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_arm64-portable.zip
+
+- Version: 0.6.86
+- Assets (both downloaded, sha256 matches GitHub asset digest):
+  - `DBX_0.6.86_x64-portable.zip` (64bit, 49406920 bytes, sha256 `2aecf75487f0c3d6af9d34019d6a545719f883edab8de66f61c31ab178a7efa9`, hash_source: download)
+  - `DBX_0.6.86_arm64-portable.zip` (arm64, 47213439 bytes, sha256 `04cf6896aa0f5a72bbd953a7fa82c0a8bf006c3d87df2f61477585754599fe1e`, hash_source: download)
+- File listing (total_files=6, both arches): `DBX.exe`, `LICENSE`, `NOTICE`, `portable-update.json`, `portable.dbx`, `README.md`
+- bin: `DBX.exe`; extract_dir: none
+- Official install: Releases page / setup exe / portable zip / winget `t8y2.dbx` / upstream Scoop bucket `t8y2/scoop-bucket` (its manifest runs the NSIS setup with /S /D=$dir). README: Windows portable data in `data` directory next to DBX.exe.
+- Install script notes: tauri.conf.json NSIS currentUser, file associations sql/db/sqlite/duckdb, dbx:// deep link — installer-only, not reproduced; portable zip needs none. No hardcoded credentials found.
+- Conclusion: **fixed** — already in bucket as dbx-portable (deprecated/dbx is the installer variant, notes added pointing here); persist now `data` + `portable.dbx`, description cleaned.
 
 ## 2026-12-29
 
