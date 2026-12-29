@@ -1,15 +1,40 @@
 {
     "version": "0.10.5",
     "description": "DeepSeek + MiMo coding agent in terminal",
-    "homepage": "https://github.com/Hmbown/CodeWhale",
+    "homepage": "https://github.com/codewhale-hq/Codewhale",
     "license": "MIT",
-    "url": "https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe#/CodeWhale.exe",
-    "hash": "61045c29b3d73ae6be5d847c37bdfef1ab995eb96544016cbb312892563440bc",
-    "bin": "CodeWhale.exe",
+    "notes": "Terminal coding agent; run 'codewhale' (alias 'codew') in a git repo and use /connect to choose a model provider (API key required for cloud providers). Config/state lives in ~/.codewhale. Update via Scoop, not 'codewhale update'.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe#/CodeWhale.exe",
+            "hash": "61045c29b3d73ae6be5d847c37bdfef1ab995eb96544016cbb312892563440bc"
+        },
+        "arm64": {
+            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-windows-arm64.exe#/CodeWhale.exe",
+            "hash": "dbae33ea7e2fc2573979cf2bfccf8f450b08cf6fd6703b8992e165e6a1cd7521"
+        }
+    },
+    "bin": [
+        [
+            "CodeWhale.exe",
+            "codewhale"
+        ],
+        [
+            "CodeWhale.exe",
+            "codew"
+        ]
+    ],
     "checkver": {
-        "github": "https://github.com/Hmbown/CodeWhale"
+        "github": "https://github.com/codewhale-hq/Codewhale"
     },
     "autoupdate": {
-        "url": "https://github.com/Hmbown/CodeWhale/releases/download/v$version/codewhale-tui-windows-x64.exe#/CodeWhale.exe"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v$version/codewhale-tui-windows-x64.exe#/CodeWhale.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v$version/codewhale-tui-windows-arm64.exe#/CodeWhale.exe"
+            }
+        }
     }
 }
