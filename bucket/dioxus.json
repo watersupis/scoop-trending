@@ -15,6 +15,10 @@
             "bin": "dx.exe"
         }
     },
+    "suggest": {
+        "Rust toolchain": "rustup"
+    },
+    "notes": "dx is the Dioxus CLI; the framework itself is a Rust cargo dependency. Building/serving apps requires a Rust toolchain (rustup) and the relevant platform targets.",
     "checkver": {
         "github": "https://github.com/DioxusLabs/dioxus"
     },
