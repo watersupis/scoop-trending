@@ -3,14 +3,25 @@
     "description": "Minecraft 26.3 rewritten in Rust.",
     "homepage": "https://github.com/horizon-rust/horizon",
     "license": "LGPL-3.0-only",
+    "notes": "Horizon ships no Minecraft files: you need your own Minecraft: Java Edition - install version 26.4.1 and start it once before playing. Windows build is x64 only.",
     "url": "https://github.com/horizon-rust/horizon/releases/download/v0.2.97/horizon-windows-x64.zip",
     "hash": "sha256:29d3cef224aecdafea314cf6a3acb5caf8228edef9a3c5d73a0b4fe3b2696fca",
+    "extract_dir": "horizon-windows-x64",
+    "bin": [
+        "horizon-client.exe",
+        "horizon-server.exe",
+        "horizon-ctl.exe"
+    ],
+    "shortcuts": [
+        [
+            "horizon-client.exe",
+            "Horizon"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/horizon-rust/horizon"
     },
     "autoupdate": {
         "url": "https://github.com/horizon-rust/horizon/releases/download/v$version/horizon-windows-x64.zip"
-    },
-    "extract_dir": "horizon-windows-x64",
-    "bin": "horizon-client.exe"
+    }
 }
