@@ -3,15 +3,37 @@
     "description": "Local inference engine optimized for NVIDIA Blackwell",
     "homepage": "https://github.com/jesdga95/basalt",
     "license": "MIT",
-    "url": "https://github.com/jesdga95/basalt/releases/download/v0.12.0/basalt-v0.12.0-windows-x64.zip",
-    "hash": "80cb6ca543be672c2c8e9bbd63cfaf6680dfaf6cd9686bf8a2d43c2adaf626a8",
     "checkver": {
         "github": "https://github.com/jesdga95/basalt"
     },
     "autoupdate": {
-        "url": "https://github.com/jesdga95/basalt/releases/download/v$version/basalt-v$version-windows-x64.zip",
-        "extract_dir": "basalt-v$version-windows-x64"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/jesdga95/basalt/releases/download/v$version/basalt-v$version-windows-x64.zip",
+                "extract_dir": "basalt-v$version-windows-x64"
+            },
+            "arm64": {
+                "url": "https://github.com/jesdga95/basalt/releases/download/v$version/basalt-v$version-windows-arm64.zip",
+                "extract_dir": "basalt-v$version-windows-arm64"
+            }
+        }
     },
-    "extract_dir": "basalt-v0.12.0-windows-x64",
-    "bin": "bin/basalt.exe"
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/jesdga95/basalt/releases/download/v0.12.0/basalt-v0.12.0-windows-x64.zip",
+            "hash": "80cb6ca543be672c2c8e9bbd63cfaf6680dfaf6cd9686bf8a2d43c2adaf626a8",
+            "extract_dir": "basalt-v0.12.0-windows-x64",
+            "bin": "bin/basalt.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/jesdga95/basalt/releases/download/v0.12.0/basalt-v0.12.0-windows-arm64.zip",
+            "hash": "da57167f61ac09960415403832fba00fb7cae7e7e32e098903de5ccac2eb9bca",
+            "extract_dir": "basalt-v0.12.0-windows-arm64",
+            "bin": "bin/basalt.exe"
+        }
+    },
+    "suggest": {
+        "uv": "uv"
+    },
+    "notes": "Requires an NVIDIA Blackwell GPU (compute capability 12.0; Windows on Arm: GB10/N1X), recent NVIDIA driver and CUDA 13 cuBLAS at runtime. After install, run 'uv sync' in the install dir to create the Python environment, then 'basalt doctor' to check driver/GPU/cuBLAS/FFmpeg."
 }
