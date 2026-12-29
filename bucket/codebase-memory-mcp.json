@@ -3,13 +3,30 @@
     "description": "High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary",
     "homepage": "https://github.com/DeusData/codebase-memory-mcp",
     "license": "MIT",
-    "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-ui-windows-amd64.zip",
-    "hash": "8b73424bf60e94f74ab8a87476d69f999c6285400ef9e3e42cf391e7ad5f5f1e",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-ui-windows-amd64.zip",
+            "hash": "8b73424bf60e94f74ab8a87476d69f999c6285400ef9e3e42cf391e7ad5f5f1e",
+            "bin": "codebase-memory-mcp.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-ui-windows-arm64.zip",
+            "hash": "5408391ec265530c1bd7c6f50a7f913ab9db9aafdc69ad8a2968c65d20377a27",
+            "bin": "codebase-memory-mcp.exe"
+        }
+    },
+    "notes": "Official install.ps1 installs to %LOCALAPPDATA%\\Programs\\codebase-memory-mcp, adds user PATH and configures detected coding agents (unless --skip-config); Scoop installs the binary only - run `codebase-memory-mcp install` to wire up agents.",
     "checkver": {
         "github": "https://github.com/DeusData/codebase-memory-mcp"
     },
     "autoupdate": {
-        "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v$version/codebase-memory-mcp-ui-windows-amd64.zip"
-    },
-    "bin": "codebase-memory-mcp.exe"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v$version/codebase-memory-mcp-ui-windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v$version/codebase-memory-mcp-ui-windows-arm64.zip"
+            }
+        }
+    }
 }
