@@ -1,6 +1,18 @@
 # opencode
 
 上游仓库：https://github.com/anomalyco/opencode
+## 2026-12-29 — 64bit switched baseline -> standard x64
+
+- Version: 2.6.7
+- 新资产: `opencode-windows-x64.zip` size=131273528 sha256=`f0714eb89b2dc8390b75f1a739f7ac6bd1a873b046db6673672dd9d8d939f1c2` hash_source=download (matches GitHub asset digest)
+- 解包文件列表: `opencode.exe` (total_files=1)，与 baseline 包同构，bin 不变。
+- baseline 区别: baseline 构建不要求 AVX2、兼容老 CPU；标准 x64 构建要求 AVX2（现代 CPU 普遍支持）、性能更好。notes 已说明，autoupdate 模板同步改为 `opencode-windows-x64.zip`。arm64 不变。
+- 结论: fixed。
+- 证据链接:
+  - Release: https://github.com/anomalyco/opencode/releases/tag/v2.6.7
+  - Windows 安装说明: https://opencode.ai/docs/ (install section; 上游 README Install 章节 https://github.com/anomalyco/opencode#installation)
+  - 安装脚本: https://github.com/anomalyco/opencode/blob/HEAD/install
+  - 资产直链: https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64.zip ; https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-arm64.zip
 
 ## 2026-12-29 审核
 
