@@ -11,5 +11,12 @@
     "autoupdate": {
         "url": "https://github.com/mikumifa/biliTickerBuy/releases/download/v$version/biliTickerBuy_windows_amd64_v$version.zip"
     },
-    "bin": "biliTickerBuy.exe"
+    "bin": "biliTickerBuy.exe",
+    "shortcuts": [
+        [
+            "biliTickerBuy.exe",
+            "biliTickerBuy"
+        ]
+    ],
+    "notes": "Prebuilt Windows amd64 build; unzip and run biliTickerBuy.exe (Web UI). See upstream docs/installation.md. PolyForm Noncommercial license: personal/non-commercial use only."
 }
