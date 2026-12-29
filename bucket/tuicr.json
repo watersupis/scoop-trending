@@ -3,13 +3,22 @@
     "description": "a code review TUI with vim keybindings",
     "homepage": "https://github.com/agavra/tuicr",
     "license": "MIT",
-    "url": "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-x86_64-pc-windows-msvc.zip",
-    "hash": "45ab770607b9e28ef384bbd9a8a26f7125540554733b47812b88fc8e971cd8b2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-x86_64-pc-windows-msvc.zip",
+            "hash": "45ab770607b9e28ef384bbd9a8a26f7125540554733b47812b88fc8e971cd8b2"
+        }
+    },
     "checkver": {
         "github": "https://github.com/agavra/tuicr"
     },
     "autoupdate": {
-        "url": "https://github.com/agavra/tuicr/releases/download/v$version/tuicr-$version-x86_64-pc-windows-msvc.zip"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/agavra/tuicr/releases/download/v$version/tuicr-$version-x86_64-pc-windows-msvc.zip"
+            }
+        }
     },
-    "bin": "tuicr.exe"
+    "bin": "tuicr.exe",
+    "notes": "Config: config.toml (see upstream docs); review sessions are stored by tuicr itself. Official install is curl tuicr.dev/install.sh / cargo / brew; Windows asset is the x86_64 zip used here."
 }
