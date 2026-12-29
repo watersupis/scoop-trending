@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71
+- Windows 安装说明: https://github.com/openinterpreter/openinterpreter#installation
+- 安装脚本: https://www.openinterpreter.com/install.ps1
+- 资产直链:
+  - https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz
+  - https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz
+
 - version: 0.0.71
 - 资产：
   - `open-interpreter-package-aarch64-pc-windows-msvc.tar.gz` size=241641612 sha256=`95482bbc8f78cc1594721b9fadc792a92dcc6efc2ef521da11e8a9cd10dc65de` hash_source=asset_digest

@@ -4,6 +4,16 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Zaneris/passenger/releases/tag/v0.5.10
+- Windows 安装说明: https://github.com/Zaneris/passenger#installing
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-debugger-win-x86.zip
+  - https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-windows-arm64.exe
+  - https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-windows-x64.exe
+
 - version: 0.5.10
 - 资产：
   - `Passenger-debugger-win-x86.zip` size=32749026 sha256=`6ec6740786cc3d17cee3e4d753dc451da70cbc6994dde342256d67280dd6de4c` hash_source=download

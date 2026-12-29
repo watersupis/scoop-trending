@@ -4,6 +4,16 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Genymobile/scrcpy/releases/tag/v5.2
+- Windows 安装说明: https://github.com/Genymobile/scrcpy/blob/HEAD/doc/windows.md
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win32-v5.2.zip
+  - https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win64-v5.2.zip
+  - https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-winarm64-v5.2.zip
+
 - version: 5.2
 - 资产：
   - `scrcpy-win32-v5.2.zip` size=10445375 sha256=`4b2b02cf94ff2d8357bd68def2316c613c68ec0229612bbce76253c246129a56` hash_source=download

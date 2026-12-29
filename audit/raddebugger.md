@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/EpicGames/raddebugger/releases/tag/v0.9.29-alpha
+- Windows 安装说明: https://github.com/EpicGames/raddebugger#windows-x64
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/EpicGames/raddebugger/releases/download/v0.9.29-alpha/raddbg.exe
+  - https://github.com/EpicGames/raddebugger/releases/download/v0.9.29-alpha/radlink.exe
+
 - version: 0.9.29-alpha
 - 资产：
   - `raddbg.exe` size=4760224 sha256=`a9ccb5f4894b530ec22019ae39128d24226ec377b9861c718fa701121eb80879` hash_source=download

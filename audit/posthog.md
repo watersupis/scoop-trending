@@ -4,6 +4,14 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/PostHog/posthog/releases/tag/posthog-cli/v0.20.2
+- Windows 安装说明: 上游无 Windows 安装说明
+- 安装脚本: https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.2/posthog-cli-installer.ps1
+- 资产直链:
+  - https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.2/posthog-cli-x86_64-pc-windows-msvc.zip
+
 - version: 0.20.2
 - 资产：
   - `posthog-cli-x86_64-pc-windows-msvc.zip` size=11890480 sha256=`8d3b6be6ac57a9e5d50367392bc1caeec078af0aa9df3d4a7ed77d1d1af04109` hash_source=download

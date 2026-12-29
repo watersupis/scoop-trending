@@ -4,6 +4,14 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/oblien/openship/releases/tag/v2.1.5
+- Windows 安装说明: https://github.com/oblien/openship#quick-start
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/oblien/openship/releases/download/v2.1.5/Openship-win32-x64.zip
+
 - version: 2.1.5
 - 资产：
   - `Openship-win32-x64.zip` size=270730381 sha256=`461d06d0f3ba8732a9fe44ee4694e3db265e8b3090049cdf5b669ace64596bbe` hash_source=asset_digest

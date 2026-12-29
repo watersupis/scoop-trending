@@ -4,6 +4,14 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/tonhowtf/omniget/releases/tag/v1.0.5
+- Windows 安装说明: https://github.com/tonhowtf/omniget#install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/tonhowtf/omniget/releases/download/v1.0.5/omniget_1.0.5_x64-portable.zip
+
 - version: 1.0.5
 - 资产：
   - `omniget_1.0.5_x64-portable.zip` size=90211507 sha256=`bea913b6ed87192f47ba4f40ddae696c1d24304697ce9d35f10654da5e67f95a` hash_source=download

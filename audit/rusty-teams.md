@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.12.0
+- Windows 安装说明: https://github.com/danieldaeschle/rusty-teams#install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/danieldaeschle/rusty-teams/releases/download/v0.12.0/rusty-teams-0.12.0-windows-amd64.exe
+  - https://github.com/danieldaeschle/rusty-teams/releases/download/v0.12.0/rusty-teams-0.12.0-windows-arm64.exe
+
 - version: 0.12.0
 - 资产：
   - `rusty-teams-0.12.0-windows-amd64.exe` size=201775616 sha256=`e20d1cc6bac6d3ba6e0efcb5be85e4acba5305fa756ac5c1843f835628cb34a5` hash_source=asset_digest

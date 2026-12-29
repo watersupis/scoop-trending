@@ -4,6 +4,16 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/rustdesk/rustdesk/releases/tag/1.5.5
+- Windows 安装说明: https://rustdesk.com/docs/en/client/#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe
+  - https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe
+  - https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe
+
 - version: 1.5.5
 - 资产：
   - `rustdesk-1.5.5-x86_64.exe` size=26389016 sha256=`24102101febd3cecd44a31b015c36221bb21bd5369a580435252b43353888cd9` hash_source=download

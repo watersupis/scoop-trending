@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/restic/restic/releases/tag/v0.20.0
+- Windows 安装说明: https://restic.readthedocs.io/en/latest/020_installation.html
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_amd64.zip
+  - https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_386.zip
+
 - version: 0.20.0
 - 资产：
   - `restic_0.20.0_windows_amd64.zip` size=13944434 sha256=`bba9061c3dce081701ab353ec8cb73a78be73b71a538aad560f2d1067602b7fe` hash_source=download

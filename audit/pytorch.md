@@ -4,6 +4,14 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/pytorch/pytorch/releases/tag/v2.16.0
+- Windows 安装说明: https://github.com/pytorch/pytorch#installation
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/pytorch/pytorch/releases/download/v2.16.0/pytorch-v2.16.0.tar.gz
+
 - version: 2.16.0
 - 资产：
   - `pytorch-v2.16.0.tar.gz` size=833712763 sha256=`946cc8ab1c15a156f9721e0e6a627fce099284cce883aefe8d152706dccbb098` hash_source=asset_digest

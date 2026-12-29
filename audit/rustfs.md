@@ -4,6 +4,14 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/rustfs/rustfs/releases/tag/1.1.0
+- Windows 安装说明: https://docs.rustfs.com/en/installation
+- 安装脚本: https://rustfs.com/install_rustfs.sh
+- 资产直链:
+  - https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-windows-x86_64-v1.1.0.zip
+
 - version: 1.1.0
 - 资产：
   - `rustfs-windows-x86_64-v1.1.0.zip` size=222638299 sha256=`4252b25f06682cd08de9b4a97ed5aed95dad3fa0c8cb0cf46b7f08a7276ac664` hash_source=asset_digest

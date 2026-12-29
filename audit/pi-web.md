@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/agegr/pi-web/releases/tag/v0.26.1
+- Windows 安装说明: https://github.com/agegr/pi-web/blob/HEAD/docs/windows-app.md
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/agegr/pi-web/releases/download/v0.26.1/Pi-Web-windows-arm64.zip
+  - https://github.com/agegr/pi-web/releases/download/v0.26.1/Pi-Web-windows-x64.zip
+
 - version: 0.26.1
 - 资产：
   - `Pi-Web-windows-arm64.zip` size=95678691 sha256=`e1ec21d657913a6edd0d4b15dd4a8ddfd382591b45be0673a103773de62bd1ff` hash_source=asset_digest

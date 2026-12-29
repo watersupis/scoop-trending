@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/alibaba/open-code-review/releases/tag/v1.15.5
+- Windows 安装说明: https://github.com/alibaba/open-code-review#install
+- 安装脚本: https://github.com/alibaba/open-code-review/blob/HEAD/install.ps1
+- 资产直链:
+  - https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-windows-amd64.exe
+  - https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-windows-arm64.exe
+
 - version: 1.15.5
 - 资产：
   - `opencodereview-windows-amd64.exe` size=64427008 sha256=`be155caffec7a01376a34ffdb4a61f973df089410175312e402a9d4ecd2d47be` hash_source=download

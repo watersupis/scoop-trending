@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/openbao/openbao/releases/tag/v2.7.4
+- Windows 安装说明: https://openbao.org/docs/install/
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/openbao/openbao/releases/download/v2.7.4/openbao_2.7.4_windows_amd64.zip
+  - https://github.com/openbao/openbao/releases/download/v2.7.4/openbao_2.7.4_windows_arm64.zip
+
 - version: 2.7.4
 - 资产：
   - `openbao_2.7.4_windows_amd64.zip` size=75635793 sha256=`4d3b5085cc53e2323ff665d2146ed2920957abaec5150a7e641ca5153e768b96` hash_source=download

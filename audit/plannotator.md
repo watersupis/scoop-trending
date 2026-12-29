@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/backnotprop/plannotator/releases/tag/v0.29.60
+- Windows 安装说明: https://github.com/backnotprop/plannotator#install
+- 安装脚本: https://plannotator.ai/install.ps1
+- 资产直链:
+  - https://github.com/backnotprop/plannotator/releases/download/v0.29.60/plannotator-win32-x64.exe
+  - https://github.com/backnotprop/plannotator/releases/download/v0.29.60/plannotator-win32-arm64.exe
+
 - version: 0.29.60
 - 资产：
   - `plannotator-win32-x64.exe` size=225235456 sha256=`d3c582fa68f40eeb80be38ea55ec5f3267e5e2c899836d0de2346a6113584e0b` hash_source=asset_digest

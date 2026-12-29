@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.30.0
+- Windows 安装说明: https://github.com/itsfatduck/optimizerDuck#quick-start
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/itsfatduck/optimizerDuck/releases/download/v2.30.0/optimizerDuck-Windows-x64-2.30.0.exe
+  - https://github.com/itsfatduck/optimizerDuck/releases/download/v2.30.0/optimizerDuck-Windows-arm64-2.30.0.exe
+
 - version: 2.30.0
 - 资产：
   - `optimizerDuck-Windows-x64-2.30.0.exe` size=74842149 sha256=`5051fcd9d0c96f9712726692ed3f2aead8f5366393cdf6e41164a537a5b08fc4` hash_source=asset_digest

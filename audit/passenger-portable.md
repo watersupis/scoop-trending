@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/Zaneris/passenger/releases/tag/v0.5.10
+- Windows 安装说明: https://github.com/Zaneris/passenger#installing
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-windows-arm64-portable.zip
+  - https://github.com/Zaneris/passenger/releases/download/v0.5.10/Passenger-windows-x64-portable.zip
+
 - version: 0.5.10
 - 资产：
   - `Passenger-windows-arm64-portable.zip` size=286353592 sha256=`babaa6574834cf6955d38b20f6ce5a8fd3b1d678e9d5dcfcd9dcac46ef5a9e51` hash_source=asset_digest

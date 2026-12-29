@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/earendil-works/pi/releases/tag/v1.12.0
+- Windows 安装说明: https://github.com/earendil-works/pi#getting-started
+- 安装脚本: https://pi.dev/install.ps1
+- 资产直链:
+  - https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-windows-arm64.zip
+  - https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-windows-x64.zip
+
 - version: 1.12.0
 - 资产：
   - `pi-windows-arm64.zip` size=56780852 sha256=`db7358c9f332f7e722cc9fc5a28c399e9943cecac97562cb0a96e956890a29c1` hash_source=asset_digest

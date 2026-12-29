@@ -4,6 +4,14 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/usestrix/strix/releases/tag/v1.8.1
+- Windows 安装说明: https://github.com/usestrix/strix#installation--first-scan
+- 安装脚本: https://strix.ai/install
+- 资产直链:
+  - https://github.com/usestrix/strix/releases/download/v1.8.1/strix-1.8.1-windows-x86_64.zip
+
 - version: 1.8.1
 - 资产：
   - `strix-1.8.1-windows-x86_64.zip` size=142545665 sha256=`31bc1e10863d31a3bf469b6eff49ce80bc1bda9250d95d7582ce3cffddf929d0` hash_source=asset_digest

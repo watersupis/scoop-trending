@@ -4,6 +4,15 @@ Upstream: https://github.com/can1357/oh-my-pi
 
 ## 2026-12-29 audit
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/can1357/oh-my-pi/releases/tag/v19.8.15
+- Windows 安装说明: https://github.com/can1357/oh-my-pi#install
+- 安装脚本: https://omp.sh/install.ps1
+- 资产直链:
+  - https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-windows-x64.exe
+  - https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-windows-arm64.exe
+
 - Version: 19.8.15
 - Conclusion: fixed
 - Changes: Added arm64 architecture; bin alias omp added; suggest git and notes.

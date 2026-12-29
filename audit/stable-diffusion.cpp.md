@@ -4,6 +4,15 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1352-400a530
+- Windows 安装说明: https://github.com/leejet/stable-diffusion.cpp#quick-start
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/sd-master-400a530-bin-win-cuda12-x64.zip
+  - https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/cudart-sd-bin-win-cu12-x64.zip
+
 - version: 1352
 - 资产：
   - `sd-master-400a530-bin-win-cuda12-x64.zip` size=469140199 sha256=`5418d1f04722f90dcbe6355371769899b677ada42e02af088ad62c6f86093b54` hash_source=download

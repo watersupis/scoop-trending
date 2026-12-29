@@ -4,6 +4,14 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/tonhowtf/omniget/releases/tag/v1.0.5
+- Windows 安装说明: https://github.com/tonhowtf/omniget#install
+- 安装脚本: 无安装脚本
+- 资产直链:
+  - https://github.com/tonhowtf/omniget/releases/download/v1.0.5/omniget-cli-1.0.5-x86_64-pc-windows-msvc.zip
+
 - version: 1.0.5
 - 资产：
   - `omniget-cli-1.0.5-x86_64-pc-windows-msvc.zip` size=25386432 sha256=`6bf7ca94d3b64729b86cced005daf67f7f1758a17fc3d7d241dd99de548a84ce` hash_source=download

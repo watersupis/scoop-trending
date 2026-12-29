@@ -4,6 +4,16 @@
 
 ## 2026-12-29 审核
 
+### 证据链接（2026-12-29 回填）
+
+- 审计版本 release: https://github.com/astral-sh/ruff/releases/tag/0.17.8
+- Windows 安装说明: https://github.com/astral-sh/ruff#installation
+- 安装脚本: https://astral.sh/ruff/install.ps1
+- 资产直链:
+  - https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-pc-windows-msvc.zip
+  - https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-pc-windows-msvc.zip
+  - https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-i686-pc-windows-msvc.zip
+
 - version: 0.17.8
 - 资产：
   - `ruff-x86_64-pc-windows-msvc.zip` size=10436119 sha256=`ed862f3aa59beac013c20006dc283b2b8db9ffe2eae04d2fbe36e2ada9c2bed0` hash_source=download
