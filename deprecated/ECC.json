@@ -1,0 +1,16 @@
+{
+    "version": "2.0.0",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "homepage": "https://github.com/affaan-m/ECC",
+    "license": "MIT",
+    "url": "https://github.com/affaan-m/ECC/releases/download/v2.0.0/ecc-universal-2.0.0.tgz",
+    "hash": "sha256:14b1afb47e1b21041ff852d7540c07393e2c359addd7ee5e0e7889feac6673eb",
+    "notes": "Deprecated 2026-12-29: upstream publishes only ecc-universal-2.0.0.tgz, an npm-style package of skills/hooks/scripts with no Windows executable (verified: no .exe in the tarball). Official install is npx ecc-universal / install.ps1 delegating to a Node installer that writes into Claude Code/Codex/Cursor config dirs - not a Scoop-shimmable program.",
+    "checkver": {
+        "github": "https://github.com/affaan-m/ECC"
+    },
+    "autoupdate": {
+        "url": "https://github.com/affaan-m/ECC/releases/download/v$version/ecc-universal-$version.tgz"
+    },
+    "extract_dir": "package"
+}
