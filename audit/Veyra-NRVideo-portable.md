@@ -2,23 +2,11 @@
 
 Upstream: https://github.com/Likely7/Veyra-NRVideo
 
-## 2026-12-29 — fixed
+## 2026-12-29 — split into GPU variants
 
-- Version: 2.2.7
-- Assets:
-- `Veyra-2.2.7-AMD-win64-portable.zip` (986586061 bytes) sha256 `e6f00217348964583a304571446edc3c4dd4ab8a9b3469088e859e3c899c7fe8` (hash_source: asset_digest)
-- File listing (top level / bin level, truncated where noted):
-- `Veyra-2.2.7-AMD-win64-portable/Veyra.exe`
-- `Veyra-2.2.7-AMD-win64-portable/app/`
-- `Veyra-2.2.7-AMD-win64-portable/START-HERE.txt`
-- `Veyra-2.2.7-AMD-win64-portable/Veyra.exe`
-- `Veyra-2.2.7-AMD-win64-portable/app`
-- `Veyra-2.2.7-AMD-win64-portable/current-version.txt`
-- `Veyra-2.2.7-AMD-win64-portable/portable-package.txt`
-- `Veyra-2.2.7-AMD-win64-portable/portable-update-trust.json`
-- `... (2572 total, listing via zip central directory range request; >500MB so hash via asset digest)`
-- Verified bin: Veyra.exe
-- Verified extract_dir: Veyra-2.2.7-AMD-win64-portable
-- Official install: Portable zip per GPU vendor (AMD/NVIDIA) or setup exe; extract and run Veyra.exe.
-- Install script notes: Release notes: keep GameSub folder and runtime_local/user-data + luts across upgrades; in-app updater exists.
-- Conclusion: fixed. Added missing extract_dir/bin/shortcuts, persist runtime_local+GameSub, autoupdate extract_dir, AMD-only notes. Hash matches asset digest.
+`bucket/Veyra-NRVideo-portable.json` was removed and split by GPU vendor (user decision 2026-12-29):
+
+- Nvidia: `bucket/Veyra-Nvidia.json`, report `audit/Veyra-Nvidia.md`
+- AMD: `bucket/Veyra-AMD.json`, report `audit/Veyra-AMD.md`
+
+This file is kept as an index; the pre-split audit history was carried into both variant reports.
