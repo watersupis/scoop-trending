@@ -9,6 +9,20 @@
         "github": "https://github.com/Likely7/Veyra-NRVideo"
     },
     "autoupdate": {
-        "url": "https://github.com/Likely7/Veyra-NRVideo/releases/download/v$version/Veyra-$version-AMD-win64-portable.zip"
-    }
+        "url": "https://github.com/Likely7/Veyra-NRVideo/releases/download/v$version/Veyra-$version-AMD-win64-portable.zip",
+        "extract_dir": "Veyra-$version-AMD-win64-portable"
+    },
+    "extract_dir": "Veyra-2.2.7-AMD-win64-portable",
+    "bin": "Veyra.exe",
+    "shortcuts": [
+        [
+            "Veyra.exe",
+            "Veyra NRVideo"
+        ]
+    ],
+    "persist": [
+        "runtime_local",
+        "GameSub"
+    ],
+    "notes": "AMD GPU build only (upstream also publishes an NVIDIA portable zip, not included here). Settings/presets/LUTs live in runtime_local and subtitle libraries in GameSub next to Veyra.exe; both are persisted. Do not use the in-app updater inside the Scoop install; use 'scoop update Veyra-NRVideo-portable'."
 }
