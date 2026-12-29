@@ -1,0 +1,25 @@
+{
+    "version": "0.11.4",
+    "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
+    "homepage": "https://github.com/n8n-io/nod",
+    "license": "Apache-2.0",
+    "notes": "Deprecated 2026-12-29: Old manifest pointed at the Runtime tarball alone (1.3GB component, no bin) - not the app. The Setup exe is an NSIS installer whose runtime payload is supplied beside it by the bootstrapper and which sets up WSL; a portable Scoop extract cannot reproduce that. Contents of the Setup exe were listed with 7zz to confirm nod.exe/resources layout before deciding. Official install: Download nod-Setup-x64.exe from GitHub releases / nod.n8n.io (Windows 11 preview), or the nod-install.ps1 bootstrapper which downloads both the Setup exe and the 1.3GB nod-Runtime-win32-x64.tar.gz, verifies hashes/signature, installs to %LOCALAPPDATA%\\Programs\\nod (HKCU\\Software\\nod InstallDir) and asks for admin approval to install WSL if missing.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.11.4/nod-Runtime-win32-x64.tar.gz",
+            "hash": "206e74b7b7fd6ffadc27324b14cb1af3f9454663281a16707a3454c6d991d8f8"
+        }
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/n8n-io/nod/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"nod-v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/n8n-io/nod/releases/download/nod-v$version/nod-Runtime-win32-x64.tar.gz"
+            }
+        }
+    }
+}
