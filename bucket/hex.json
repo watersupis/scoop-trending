@@ -15,6 +15,13 @@
             "bin": "hex.exe"
         }
     },
+    "shortcuts": [
+        [
+            "hex.exe",
+            "Hex"
+        ]
+    ],
+    "notes": "App binary (official Windows download is the hex-setup bootstrapper installer). First run downloads a speech model; transcription is local afterwards.",
     "checkver": {
         "github": "https://github.com/anomalyco/hex"
     },
