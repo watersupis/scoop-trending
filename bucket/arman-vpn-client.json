@@ -18,5 +18,6 @@
     },
     "autoupdate": {
         "url": "https://github.com/armanlife/arman-vpn-client/releases/download/v$version/Arman-VPN-Windows-x64.zip"
-    }
+    },
+    "notes": "Unofficial Firefox VPN client; requires a Mozilla account. Portable zip build (upstream also publishes a Setup exe). TUN core (core/arman-vpn-tun.exe) may prompt for administrator rights when connecting."
 }
