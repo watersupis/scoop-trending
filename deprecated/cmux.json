@@ -1,0 +1,15 @@
+{
+    "version": "0.65.0",
+    "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+    "homepage": "https://github.com/manaflow-ai/cmux",
+    "license": "GPL-3.0-only",
+    "url": "https://github.com/manaflow-ai/cmux/releases/download/v0.65.0/gettext-0.24.tar.gz",
+    "hash": "sha256:c918503d593d70daf4844d175a13d816afacb667c06fba1ec9dcd5002c1518b7",
+    "notes": "Deprecated 2026-12-29: cmux is a macOS-only Ghostty-based terminal; release v0.65.0 publishes cmux-macos.dmg, darwin/linux cmuxd-remote helpers and a vendored gettext-0.24.tar.gz source bundle - no Windows build. Official install is the DMG or brew install --cask cmux on macOS. The old bin pointed at a gettext test exe inside the source tarball.",
+    "checkver": {
+        "github": "https://github.com/manaflow-ai/cmux"
+    },
+    "autoupdate": {
+        "url": "https://github.com/manaflow-ai/cmux/releases/download/v$version/gettext-0.24.tar.gz"
+    }
+}
