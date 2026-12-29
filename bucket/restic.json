@@ -5,28 +5,49 @@
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic-0.20.0.tar.gz",
-            "hash": "7def5bbe05e62640f7b030b865b6f304701fd876f7836f5a6a603b56e1f4e30a",
-            "extract_dir": "restic-0.20.0",
-            "bin": "doc/powershell-completion.ps1"
+            "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_amd64.zip",
+            "hash": "bba9061c3dce081701ab353ec8cb73a78be73b71a538aad560f2d1067602b7fe",
+            "bin": [
+                [
+                    "restic_0.20.0_windows_amd64.exe",
+                    "restic"
+                ]
+            ]
         },
         "32bit": {
             "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_386.zip",
             "hash": "ab849c4e351af2a2d9b96722668f8779ba6b38e7ef29cfa5c67d14d9b2cdcc2d",
-            "bin": "restic_0.19.0_windows_386.exe"
+            "bin": [
+                [
+                    "restic_0.20.0_windows_386.exe",
+                    "restic"
+                ]
+            ]
         }
     },
+    "notes": "Official Windows distribution is a portable zip with a single version-named exe; no installer or PATH changes. Repository data lives wherever you point restic, outside the install dir.",
     "checkver": {
         "github": "https://github.com/restic/restic"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/restic/restic/releases/download/v$version/restic-$version.tar.gz",
-                "extract_dir": "restic-$version"
+                "url": "https://github.com/restic/restic/releases/download/v$version/restic_$version_windows_amd64.zip",
+                "bin": [
+                    [
+                        "restic_$version_windows_amd64.exe",
+                        "restic"
+                    ]
+                ]
             },
             "32bit": {
-                "url": "https://github.com/restic/restic/releases/download/v$version/restic_$version_windows_386.zip"
+                "url": "https://github.com/restic/restic/releases/download/v$version/restic_$version_windows_386.zip",
+                "bin": [
+                    [
+                        "restic_$version_windows_386.exe",
+                        "restic"
+                    ]
+                ]
             }
         }
     }
