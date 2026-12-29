@@ -61,7 +61,7 @@ The main settings live in [`.github/workflows/daily-update.yml`](.github/workflo
 
 | Variable | Default | Description |
 | --- | --- | --- |
-| `MAX_APPS` | `20` | Maximum number of new manifests generated per run. |
+| `MAX_APPS` | `0` | Maximum number of new manifests per run (0 = no cap). |
 | `UPDATE_BRANCH_PREFIX` | `scoop-update-` | Prefix for daily update branches. |
 | `GITHUB_TOKEN` | Provided by GitHub Actions | Used for GitHub API requests and PR operations. |
 
