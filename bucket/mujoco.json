@@ -3,13 +3,24 @@
     "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
     "homepage": "https://github.com/google-deepmind/mujoco",
     "license": "Apache-2.0",
+    "notes": "MuJoCo library distribution (Windows x86-64 only): headers in include/, libraries in lib/, sample models in model/. For Python use pip install mujoco instead.",
     "url": "https://github.com/google-deepmind/mujoco/releases/download/4.2.0/mujoco-4.2.0-windows-x86_64.zip",
     "hash": "3e423ba77687a34cdca54d25db443542708c746a46373e7e0673006c699872ff",
+    "bin": [
+        [
+            "bin/mujoco_studio.exe",
+            "mujoco_studio"
+        ],
+        [
+            "bin/simulate.exe",
+            "simulate"
+        ]
+    ],
+    "env_add_path": "bin",
     "checkver": {
         "github": "https://github.com/google-deepmind/mujoco"
     },
     "autoupdate": {
         "url": "https://github.com/google-deepmind/mujoco/releases/download/$version/mujoco-$version-windows-x86_64.zip"
-    },
-    "bin": "bin/mujoco_studio.exe"
+    }
 }
