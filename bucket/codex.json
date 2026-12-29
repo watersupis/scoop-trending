@@ -10,11 +10,12 @@
             "bin": "codex.exe"
         },
         "64bit": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-pc-windows-msvc.exe#/codex.exe",
-            "hash": "117cfe4509a3f0510c40962d47e8032203caf97e3406a9d516306e92118e8936",
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-pc-windows-msvc.exe#/codex.exe",
+            "hash": "1ced3037c27ab68bd7e53e7ef5801293fea743ec7474b6318d2788c8d0bbf9a2",
             "bin": "codex.exe"
         }
     },
+    "notes": "Single-binary install. The official irm|iex installer ships a package layout (%LOCALAPPDATA%\\Programs\\OpenAI\\Codex) with helper binaries (code-mode-host, command-runner, windows-sandbox-setup, rg); features needing those helpers may require the official installer. Config/auth under ~/.codex (CODEX_HOME).",
     "checkver": {
         "github": "https://api.github.com/repos/openai/codex/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == false)].tag_name",
@@ -26,7 +27,7 @@
                 "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-aarch64-pc-windows-msvc.exe#/codex.exe"
             },
             "64bit": {
-                "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-code-mode-host-x86_64-pc-windows-msvc.exe#/codex.exe"
+                "url": "https://github.com/openai/codex/releases/download/rust-v$version/codex-x86_64-pc-windows-msvc.exe#/codex.exe"
             }
         }
     }
