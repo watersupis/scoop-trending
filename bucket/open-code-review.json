@@ -7,12 +7,24 @@
         "64bit": {
             "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-windows-amd64.exe#/open-code-review.exe",
             "hash": "be155caffec7a01376a34ffdb4a61f973df089410175312e402a9d4ecd2d47be",
-            "bin": "open-code-review.exe"
+            "bin": [
+                [
+                    "open-code-review.exe",
+                    "ocr"
+                ],
+                "open-code-review.exe"
+            ]
         },
         "arm64": {
             "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-windows-arm64.exe#/open-code-review.exe",
             "hash": "d7daee03f5b07f5f04ad19ef29dfe71e03d2f31ce9de90fa8e85dd70a272dbf4",
-            "bin": "open-code-review.exe"
+            "bin": [
+                [
+                    "open-code-review.exe",
+                    "ocr"
+                ],
+                "open-code-review.exe"
+            ]
         }
     },
     "checkver": {
@@ -27,5 +39,9 @@
                 "url": "https://github.com/alibaba/open-code-review/releases/download/v$version/opencodereview-windows-arm64.exe#/open-code-review.exe"
             }
         }
-    }
+    },
+    "suggest": {
+        "Git": "git"
+    },
+    "notes": "Official command name is ocr. Requires Git >= 2.41 and a configured LLM provider (or delegation mode) before reviewing."
 }
