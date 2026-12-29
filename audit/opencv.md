@@ -13,7 +13,7 @@
 - 结论: fixed。arm64 架构已加，autoupdate 双架构模板。
 - 证据链接:
   - Release: https://github.com/opencv/opencv/releases/tag/5.1.0
-  - Windows 安装说明: https://docs.opencv.org/5.1.0/d3/d52/tutorial_windows_install.html
+  - Windows 安装说明: https://docs.opencv.org/5.0/tutorials/introduction/windows_install/windows_install.html
   - 安装脚本: 无（7z 自解压包）
   - 资产直链: https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows.exe ; https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows-arm64.exe
 
