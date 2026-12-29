@@ -3,19 +3,28 @@
     "description": "The open-source AI voice studio. Clone, dictate, create.",
     "homepage": "https://github.com/jamiepine/voicebox",
     "license": "MIT",
+    "notes": "Large download (~566 MB NSIS installer, extracted portably). Hash taken from the GitHub release asset digest; installer exceeds the 500 MB audit download cap so it was not re-downloaded for verification.",
     "architecture": {
-        "arm64": {
-            "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_aarch64.app.tar.gz",
-            "hash": "dd8f547f2f14c2459f129a120984fb6ec66cc23f1a04f59049c8a267666c4c17"
+        "64bit": {
+            "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64-setup.exe#/dl.7z",
+            "hash": "204f1fbbd18ebf146ee357e0dd8afb26e61b6bbaf9df68628e2982b425076b75"
         }
     },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "bin": "Voicebox.exe",
+    "shortcuts": [
+        [
+            "Voicebox.exe",
+            "Voicebox"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/jamiepine/voicebox"
     },
     "autoupdate": {
         "architecture": {
-            "arm64": {
-                "url": "https://github.com/jamiepine/voicebox/releases/download/v$version/Voicebox_aarch64.app.tar.gz"
+            "64bit": {
+                "url": "https://github.com/jamiepine/voicebox/releases/download/v$version/Voicebox_$version_x64-setup.exe#/dl.7z"
             }
         }
     }
