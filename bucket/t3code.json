@@ -1,23 +1,56 @@
 {
     "version": "0.1.18",
-    "description": "",
+    "description": "Desktop app for orchestrating AI coding agents like Claude Code, Codex, Cursor CLI and OpenCode",
     "homepage": "https://github.com/pingdotgg/t3code",
     "license": "MIT",
+    "notes": "Requires an installed, signed-in coding agent (e.g. Claude Code or Codex CLI). NSIS installer extracted portably; config in ~/.t3 and %APPDATA%\\t3code is junctioned into the persist dir.",
     "architecture": {
+        "64bit": {
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-x64.exe#/dl.7z",
+            "hash": "e1081e9bf16df07e0db2b3bd590081a57af90f6439c8d815442aaf3059ef9397"
+        },
         "arm64": {
-            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.zip",
-            "hash": "6258ec9b50e7e7cff76aabff9ac3cc2213391f757f06f541cd3331b7b860142d",
-            "extract_dir": "T3 Code (Alpha).app",
-            "bin": "Contents/Resources/app.asar.unpacked/node_modules/@react-native/gradle-plugin/gradlew.bat"
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.exe#/dl.7z",
+            "hash": "81485a5528e14fee179c6f2eb677ce14a84ddb599415a3260274ca35ada83e92"
         }
     },
+    "pre_install": [
+        "Get-Item \"$dir\\`$PLUGINSDIR\\app*.7z\" | Select-Object -First 1 | Expand-7zipArchive -DestinationPath $dir",
+        "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Force -Recurse -ErrorAction Ignore"
+    ],
+    "post_install": [
+        "if (Test-Path $env:USERPROFILE\\.t3) { Copy-Item -Path $env:USERPROFILE\\.t3\\* -Destination \"$persist_dir\\user\" -Force -Recurse -ErrorAction Stop | Out-Null; Remove-Item $env:USERPROFILE\\.t3 -Force -Recurse }",
+        "if (Test-Path $env:APPDATA\\t3code) { Copy-Item -Path $env:APPDATA\\t3code\\* -Destination \"$persist_dir\\app\" -Force -Recurse -ErrorAction Stop | Out-Null; Remove-Item $env:APPDATA\\t3code -Force -Recurse }",
+        "New-Item -ItemType Junction -Path $env:USERPROFILE\\.t3 -Target \"$persist_dir\\user\" | Out-Null",
+        "New-Item -ItemType Junction -Path $env:APPDATA\\t3code -Target \"$persist_dir\\app\" | Out-Null"
+    ],
+    "uninstaller": {
+        "script": [
+            "Remove-Item $env:USERPROFILE\\.t3 -Force -Recurse -ErrorAction Ignore",
+            "Remove-Item $env:APPDATA\\t3code -Force -Recurse -ErrorAction Ignore"
+        ]
+    },
+    "bin": "T3 Code (Beta).exe",
+    "shortcuts": [
+        [
+            "T3 Code (Beta).exe",
+            "T3 Code"
+        ]
+    ],
+    "persist": [
+        "user",
+        "app"
+    ],
     "checkver": {
         "github": "https://github.com/pingdotgg/t3code"
     },
     "autoupdate": {
         "architecture": {
+            "64bit": {
+                "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-x64.exe#/dl.7z"
+            },
             "arm64": {
-                "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-arm64.zip"
+                "url": "https://github.com/pingdotgg/t3code/releases/download/v$version/T3-Code-$version-arm64.exe#/dl.7z"
             }
         }
     }
