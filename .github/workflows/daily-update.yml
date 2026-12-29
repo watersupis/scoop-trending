@@ -11,12 +11,13 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      actions: write  # dispatch CI on the bot PR branch (see below)
     env:
       UPDATE_BRANCH_PREFIX: scoop-update-
 
     steps:
       - name: Checkout master branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           ref: master
           fetch-depth: 0
@@ -43,17 +44,68 @@ jobs:
           TODAY_BRANCH="${UPDATE_BRANCH_PREFIX}$(date -u +%F)"
           echo "Merging auto-update PRs older than today's branch: $TODAY_BRANCH"
 
+          # CI gate: only merge when every check on the PR head commit has
+          # completed successfully. PRs created with GITHUB_TOKEN do not
+          # trigger pull_request workflows (GitHub anti-recursion rule), so a
+          # bot PR normally has NO checks at all; workflow_dispatch is exempt
+          # from that rule, therefore we dispatch ci.yml on the PR branch when
+          # creating the PR (below) and again here if checks are missing, then
+          # merge on a later run once CI is green. action_required (workflow
+          # awaiting maintainer approval) and failures never merge.
+          ci_gate() {
+            local number="$1" branch="$2" head_sha="$3" rollup count bad pending ok
+            rollup=$(gh pr view "$number" --json statusCheckRollup --jq '.statusCheckRollup')
+            count=$(echo "$rollup" | jq 'length')
+            if [ "$count" -eq 0 ]; then
+              # Fallback: a workflow_dispatch run on the same head commit.
+              local run
+              run=$(gh run list --workflow ci.yml --branch "$branch" --limit 5 \
+                --json headSha,status,conclusion \
+                --jq "[.[] | select(.headSha == \"$head_sha\")][0] // empty")
+              if [ -n "$run" ] && [ "$(echo "$run" | jq -r .conclusion)" = "success" ]; then
+                echo "PR #$number: dispatched CI run on head commit succeeded."
+                return 0
+              fi
+              echo "::warning::PR #$number has no CI checks (bot PRs do not trigger pull_request workflows). Dispatching CI on $branch and skipping merge this run."
+              gh workflow run ci.yml --ref "$branch" || true
+              return 1
+            fi
+            bad=$(echo "$rollup" | jq '[.[] | select(
+              (.conclusion // "" | IN("FAILURE","CANCELLED","TIMED_OUT","ACTION_REQUIRED","STARTUP_FAILURE","STALE"))
+              or (.state // "" | IN("FAILURE","ERROR")))] | length')
+            pending=$(echo "$rollup" | jq '[.[] | select(
+              ((.status // "COMPLETED") != "COMPLETED")
+              or (.state // "" | IN("PENDING","EXPECTED")))] | length')
+            ok=$(echo "$rollup" | jq '[.[] | select(
+              (.conclusion // "" | IN("SUCCESS","NEUTRAL","SKIPPED"))
+              or (.state // "") == "SUCCESS")] | length')
+            if [ "$bad" -gt 0 ]; then
+              echo "::warning::PR #$number has failing/action_required CI checks; NOT merging. See: $(gh pr view "$number" --json url --jq .url)"
+              echo "$rollup" | jq -r '.[] | "  check: \(.name // .context) status=\(.status // .state) conclusion=\(.conclusion // "-")"'
+              return 1
+            fi
+            if [ "$pending" -gt 0 ] || [ "$ok" -eq 0 ]; then
+              echo "::warning::PR #$number CI still pending (or no successful check yet); skipping merge this run."
+              return 1
+            fi
+            echo "PR #$number: all $count CI checks passed."
+            return 0
+          }
+
           pr_list=$(gh pr list \
             --state open \
             --base master \
             --search "Auto update in:title" \
-            --json number,headRefName,createdAt \
-            --jq ".[] | select(.headRefName | startswith(\"$UPDATE_BRANCH_PREFIX\")) | select(.headRefName != \"$TODAY_BRANCH\") | [.number, .headRefName, .createdAt] | @tsv")
+            --json number,headRefName,createdAt,headRefOid \
+            --jq ".[] | select(.headRefName | startswith(\"$UPDATE_BRANCH_PREFIX\")) | select(.headRefName != \"$TODAY_BRANCH\") | [.number, .headRefName, .createdAt, .headRefOid] | @tsv")
 
           if [ -z "$pr_list" ]; then
             echo "No previous auto-update PRs found."
           else
-            echo "$pr_list" | while IFS=$'\t' read -r number branch created; do
+            echo "$pr_list" | while IFS=$'\t' read -r number branch created head_sha; do
+              if ! ci_gate "$number" "$branch" "$head_sha"; then
+                continue
+              fi
               echo "Merging PR #$number from $branch (created $created)..."
               if ! merge_output=$(gh pr merge "$number" --squash --delete-branch 2>&1); then
                 echo "$merge_output"
@@ -138,3 +190,7 @@ jobs:
 
               ⏳ 今天暂不自动合并；下一天运行时会先合并此 PR，再生成新的更新。"
           fi
+          # GITHUB_TOKEN-created PRs do not trigger pull_request CI;
+          # workflow_dispatch is exempt, so run CI on the branch explicitly.
+          # Tomorrow's merge step gates on these checks.
+          gh workflow run ci.yml --ref "$BRANCH_NAME" || echo "::warning::Could not dispatch CI for $BRANCH_NAME"
