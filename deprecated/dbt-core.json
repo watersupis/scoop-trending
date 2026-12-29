@@ -1,0 +1,17 @@
+{
+    "version": "1.11.11",
+    "description": "dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.",
+    "homepage": "https://github.com/dbt-labs/dbt-core",
+    "license": "Apache-2.0",
+    "url": "https://github.com/dbt-labs/dbt-core/releases/download/v1.11.11/dbt_core-1.11.11.tar.gz",
+    "hash": "sha256:e53cfccc8c9c13a082e518bf80cf3bb33c2f1fdc3cab48ec822ef93737eccb81",
+    "extract_dir": "dbt_core-1.11.11",
+    "notes": "Deprecated 2026-12-29: dbt-core is a Python package; release v1.11.11 publishes only a wheel and sdist tar.gz, no Windows executable (old bin was dbt/docs/make.bat in the sdist). Official install: pip/uv install dbt-core plus an adapter (e.g. dbt-duckdb), requires Python - see docs.getdbt.com.",
+    "checkver": {
+        "github": "https://github.com/dbt-labs/dbt-core"
+    },
+    "autoupdate": {
+        "url": "https://github.com/dbt-labs/dbt-core/releases/download/v$version/dbt_core-$version.tar.gz",
+        "extract_dir": "dbt_core-$version"
+    }
+}
