@@ -1,0 +1,18 @@
+{
+    "version": "2.16.0",
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+    "homepage": "https://github.com/pytorch/pytorch",
+    "license": "BSD-2-Clause",
+    "url": "https://github.com/pytorch/pytorch/releases/download/v2.16.0/pytorch-v2.16.0.tar.gz",
+    "hash": "946cc8ab1c15a156f9721e0e6a627fce099284cce883aefe8d152706dccbb098",
+    "checkver": {
+        "github": "https://github.com/pytorch/pytorch"
+    },
+    "autoupdate": {
+        "url": "https://github.com/pytorch/pytorch/releases/download/v$version/pytorch-v$version.tar.gz",
+        "extract_dir": "pytorch-v$version"
+    },
+    "extract_dir": "pytorch-v2.16.0",
+    "bin": "third_party/VulkanMemoryAllocator/bin/VmaSample_Release_vs2022.exe",
+    "notes": "Deprecated 2026-12-29: upstream GitHub releases publish only source tarballs (pytorch-v2.16.0.tar.gz, torch-2.16.0.tar.gz), no Windows binary; the old bin pointed at a VulkanMemoryAllocator sample exe inside the source tree. Official install: pip install torch (CPU/CUDA wheels from pytorch.org) or conda."
+}
