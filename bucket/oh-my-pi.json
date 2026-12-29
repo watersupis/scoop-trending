@@ -3,13 +3,41 @@
     "description": "⌥  AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more",
     "homepage": "https://github.com/can1357/oh-my-pi",
     "license": "MIT",
-    "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-windows-x64.exe#/oh-my-pi.exe",
-    "hash": "4103503674124de00921c4c003d446497a62d29d1c918a4d4cdb55012ae43723",
-    "bin": "oh-my-pi.exe",
+    "notes": "The official command name is omp (oh-my-pi alias also shimmed). State lives in ~/.omp; a Git Bash shell is used on Windows when available.",
+    "suggest": {
+        "Git for Windows (Git Bash shell)": "git"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-windows-x64.exe#/oh-my-pi.exe",
+            "hash": "4103503674124de00921c4c003d446497a62d29d1c918a4d4cdb55012ae43723"
+        },
+        "arm64": {
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-windows-arm64.exe#/oh-my-pi.exe",
+            "hash": "c8fb8cbb0d59715a5694ebb1127cd0f1cc0239bf24f37951d94b016c36ab5a1d"
+        }
+    },
+    "bin": [
+        [
+            "oh-my-pi.exe",
+            "omp"
+        ],
+        [
+            "oh-my-pi.exe",
+            "oh-my-pi"
+        ]
+    ],
     "checkver": {
         "github": "https://github.com/can1357/oh-my-pi"
     },
     "autoupdate": {
-        "url": "https://github.com/can1357/oh-my-pi/releases/download/v$version/omp-windows-x64.exe#/oh-my-pi.exe"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/can1357/oh-my-pi/releases/download/v$version/omp-windows-x64.exe#/oh-my-pi.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/can1357/oh-my-pi/releases/download/v$version/omp-windows-arm64.exe#/oh-my-pi.exe"
+            }
+        }
     }
 }
