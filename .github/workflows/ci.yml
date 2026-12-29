@@ -3,10 +3,22 @@ name: CI
 on:
   push:
     branches:
-      - 'main'
       - 'master'
+    # Audit reports / docs do not change installable manifests; skipping
+    # them keeps the queue clear (2026-12-29: audit commits堵满 CI).
+    paths-ignore:
+      - 'audit/**'
+      - '**.md'
   pull_request:
+    paths-ignore:
+      - 'audit/**'
+      - '**.md'
   workflow_dispatch:
+
+# Cancel superseded runs on the same ref instead of queueing behind them.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -15,6 +27,7 @@ jobs:
   test:
     name: Test
     runs-on: windows-2025
+    timeout-minutes: 20
     strategy:
       matrix:
         shell: [powershell, pwsh]
@@ -48,6 +61,7 @@ jobs:
   scan:
     name: Manifest red-line scan
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout Bucket
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
