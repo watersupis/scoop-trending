@@ -5,14 +5,13 @@
     "license": "BSD-2-Clause AND GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lz4/lz4/releases/download/v1.11.0/lz4-1.11.0.tar.gz",
-            "hash": "sha256:247e5fa64da5f7b75ee3dd3bed484076396c9ebe8254d9ccf693eb62800c5e26",
-            "extract_dir": "lz4-1.11.0",
-            "bin": "build/VS2022/_build.bat"
+            "url": "https://github.com/lz4/lz4/releases/download/v1.11.0/lz4_win64_v1_11_0.zip",
+            "hash": "02969870683aff32a4eb0ce2d3d84fddcd590818378ccdf66a1c79e03118fbac",
+            "bin": "lz4.exe"
         },
         "32bit": {
             "url": "https://github.com/lz4/lz4/releases/download/v1.11.0/lz4_win32_v1_11_0.zip",
-            "hash": "sha256:791ad842bb8d4163a62731f546597d8a43f70d6c53ca9542e09302bce5371441",
+            "hash": "791ad842bb8d4163a62731f546597d8a43f70d6c53ca9542e09302bce5371441",
             "bin": "lz4.exe"
         }
     },
@@ -22,11 +21,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/lz4/lz4/releases/download/v$version/lz4-$version.tar.gz",
-                "extract_dir": "lz4-$version"
+                "url": "https://github.com/lz4/lz4/releases/download/v$version/lz4_win64_v$underscoreVersion.zip"
             },
             "32bit": {
-                "url": "https://github.com/lz4/lz4/releases/download/v$version/lz4_win32_v1_11_0.zip"
+                "url": "https://github.com/lz4/lz4/releases/download/v$version/lz4_win32_v$underscoreVersion.zip"
             }
         }
     }
