@@ -27,6 +27,36 @@ lint/CI 通过只证明 JSON 合法，不证明装出来能用。2026-12-29 教�
 8. 合并前等 CI（powershell + pwsh）双绿，且 lint/格式/过期字段检查通过；
    合并后删除 PR 分支。
 
+## 解读上游仓库与安装脚本（每个新增 manifest 必做）
+
+只看 release 资产不够，必须读上游仓库，搞清这个软件在 Windows 上**应该怎么装**：
+
+1. **读 README 的 Install/Windows 章节**和 release notes：官方推荐的安装方式是什么
+   （便携 zip / 安装器 exe / MSI / `irm ... | iex` 脚本 / 包管理器），
+   有没有 Windows 专属说明、已知限制、依赖（运行时、VC++、.NET、Python、Node 等）。
+2. **找安装脚本并读全文**：仓库根目录和 release 资产里的 `install.ps1`、`install.sh`、
+   `installer/`、`scripts/install*`、NSIS/Inno/WiX 配置（`.nsi`/`.iss`/`.wxs`）。
+   逐项确认脚本具体做了什么：
+   - 下载/解压到哪（`%LOCALAPPDATA%`、`Program Files`、用户目录）；
+   - 写不写注册表、PATH、环境变量、开始菜单/桌面快捷方式、服务/计划任务；
+   - 建哪些配置/数据目录（决定 manifest 的 `persist` 和 `notes`）；
+   - 有没有联网下载额外组件、校验 hash、提权（admin）要求；
+   - 卸载逻辑是什么（决定 `uninstaller` 怎么写）。
+3. **把脚本行为翻译成 manifest 字段**，不要照抄脚本：
+   - 脚本做的事 Scoop 能原生表达的，用 `bin`/`shortcuts`/`persist`/`env_set`/
+     `env_add_path`/`installer.args`/`post_install`/`pre_uninstall` 表达；
+   - 脚本里写死用户目录/PATH 的，改成 Scoop 的 shim/persist 机制，不要在
+     `post_install` 里重复改 PATH；
+   - 脚本要求管理员权限或写系统目录、Scoop 便携模式表达不了的 →
+     `notes` 明说，或 deprecated 并写明原因；
+   - 依赖运行时 → `depends`/`suggest` 写清，不要让用户装完才发现跑不起来。
+4. **安全审查脚本内容**：硬编码 API key/凭据、下载未知来源二进制、
+   `iex` 远程代码、关杀软/加白名单、改 hosts/代理 → 直接 deprecated 并报告，
+   不要运行该脚本验证（先例：dsh-TUI 的 install.ps1 嵌硬编码 key）。
+5. **核对脚本与资产是否一致**：脚本下载的文件名/版本/架构与 release 资产对得上吗？
+   脚本引用的资产已改名或下线 → 以实际资产为准，并在报告注明。
+6. 报告里每个新增 manifest 写一句：官方安装方式、脚本做了什么、manifest 怎么表达的。
+
 ## 全 bucket 定期扫描（至少每周一次，及生成器改动后）
 
 扫 `bucket/*.json`，命中任一即逐个下载验证、修复或 deprecated：
