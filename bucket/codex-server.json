@@ -15,6 +15,7 @@
             "bin": "codex-server.exe"
         }
     },
+    "notes": "codex-app-server binary for editor/agent integrations (not the interactive Codex CLI - see the codex package). Config/auth under ~/.codex (CODEX_HOME).",
     "checkver": {
         "github": "https://api.github.com/repos/openai/codex/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == false)].tag_name",
