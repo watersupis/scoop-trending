@@ -4,14 +4,19 @@
     "homepage": "https://github.com/swc-project/swc",
     "license": "Apache-2.0",
     "architecture": {
-        "arm64": {
-            "url": "https://github.com/swc-project/swc/releases/download/v1.16.32/swc-win32-arm64-msvc.exe#/swc.exe",
-            "hash": "2049355db94a76da914dd30f6a1da03a25083bea761a7695e7cc657480a9876b",
+        "64bit": {
+            "url": "https://github.com/swc-project/swc/releases/download/v1.16.32/swc-win32-x64-msvc.exe#/swc.exe",
+            "hash": "3afb51a0ca5a60646f74aba73c6aff7b26e4d1c802a616987d4407449293bfe3",
             "bin": "swc.exe"
         },
         "32bit": {
             "url": "https://github.com/swc-project/swc/releases/download/v1.16.32/swc-win32-ia32-msvc.exe#/swc.exe",
             "hash": "9dc03451a714e955cdd6b2b87d62bca9ccbb6fa343d11044c829d0e48ad5370e",
+            "bin": "swc.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/swc-project/swc/releases/download/v1.16.32/swc-win32-arm64-msvc.exe#/swc.exe",
+            "hash": "2049355db94a76da914dd30f6a1da03a25083bea761a7695e7cc657480a9876b",
             "bin": "swc.exe"
         }
     },
@@ -20,12 +25,16 @@
     },
     "autoupdate": {
         "architecture": {
-            "arm64": {
-                "url": "https://github.com/swc-project/swc/releases/download/v$version/swc-win32-arm64-msvc.exe#/swc.exe"
+            "64bit": {
+                "url": "https://github.com/swc-project/swc/releases/download/v$version/swc-win32-x64-msvc.exe#/swc.exe"
             },
             "32bit": {
                 "url": "https://github.com/swc-project/swc/releases/download/v$version/swc-win32-ia32-msvc.exe#/swc.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/swc-project/swc/releases/download/v$version/swc-win32-arm64-msvc.exe#/swc.exe"
             }
         }
-    }
+    },
+    "notes": "Standalone swc CLI binary. The @swc/core JavaScript library is a separate npm package (npm install @swc/core) and is not included."
 }
