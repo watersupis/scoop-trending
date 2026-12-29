@@ -15,6 +15,14 @@
             "bin": "DBX.exe"
         }
     },
+    "shortcuts": [
+        [
+            "DBX.exe",
+            "DBX"
+        ]
+    ],
+    "persist": "portable.dbx",
+    "notes": "Portable build (portable.dbx marker); upstream also offers setup exe, winget (t8y2.dbx) and its own Scoop bucket.",
     "checkver": {
         "github": "https://github.com/t8y2/dbx"
     },
