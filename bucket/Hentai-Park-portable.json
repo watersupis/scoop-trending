@@ -3,28 +3,37 @@
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
     "homepage": "https://github.com/twobirdsfly/Hentai-Park",
     "license": "AGPL-3.0-only",
+    "notes": "18+ adult content aggregation client; content comes from third-party sites. Windows builds are unsigned (SmartScreen warning expected) and the Windows port is a prototype - upstream recommends the Android app for daily use.",
     "architecture": {
         "arm64": {
             "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-windows-arm64-portable-unsigned.zip",
-            "hash": "sha256:fc70ae61596c3eeb7d230687075b976428ced3f022c85fd1f6604f875910c2f5",
-            "bin": "HentaiPark.exe"
+            "hash": "sha256:fc70ae61596c3eeb7d230687075b976428ced3f022c85fd1f6604f875910c2f5"
         },
         "64bit": {
             "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-windows-x64-portable-unsigned.zip",
-            "hash": "sha256:58666834a63b7dd838595b3bf9b7e99b66bed071aa7f8c5c3973fdd29e72455e",
-            "bin": "HentaiPark.exe"
+            "hash": "sha256:58666834a63b7dd838595b3bf9b7e99b66bed071aa7f8c5c3973fdd29e72455e"
         }
     },
+    "bin": "HentaiPark.exe",
+    "shortcuts": [
+        [
+            "HentaiPark.exe",
+            "HentaiPark"
+        ]
+    ],
     "checkver": {
-        "github": "https://github.com/twobirdsfly/Hentai-Park"
+        "github": "https://api.github.com/repos/twobirdsfly/Hentai-Park/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false)].assets[*].browser_download_url",
+        "regex": "HentaiPark-(?<version>[\\d.]+)-(?<build>\\d+)-windows-x64-portable-unsigned\\.zip",
+        "replace": "${version}"
     },
     "autoupdate": {
         "architecture": {
-            "arm64": {
-                "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v$version/HentaiPark-$version-87-windows-arm64-portable-unsigned.zip"
-            },
             "64bit": {
-                "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v$version/HentaiPark-$version-87-windows-x64-portable-unsigned.zip"
+                "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v$version/HentaiPark-$version-$matchBuild-windows-x64-portable-unsigned.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v$version/HentaiPark-$version-$matchBuild-windows-arm64-portable-unsigned.zip"
             }
         }
     }
