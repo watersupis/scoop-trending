@@ -15,6 +15,10 @@
             "bin": "claude.exe"
         }
     },
+    "suggest": {
+        "Git": "git"
+    },
+    "notes": "Official irm|iex installer downloads claude.exe to ~/.claude/downloads and runs `claude install` (self-install + user PATH edit); Scoop shim replaces that. Config/state live in ~/.claude and ~/.claude.json and are not persisted by Scoop.",
     "checkver": {
         "github": "https://github.com/anthropics/claude-code"
     },
