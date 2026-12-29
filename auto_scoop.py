@@ -13,6 +13,7 @@ import tarfile
 import tempfile
 import time
 import zipfile
+from datetime import timezone, datetime
 from collections import defaultdict
 from pathlib import Path
 
@@ -27,7 +28,7 @@ BUCKET_SUBDIR = "bucket"
 
 # 下载验证上限（与 AGENTS.md 审核口径一致）：超限资产不下载、不生成，
 # 避免生成器把没验证过的 manifest 写进 bucket。
-MAX_ASSET_BYTES = 500 * 1024 * 1024
+MAX_ASSET_BYTES = 2 * 1024 * 1024 * 1024  # 2GB (runner ~14GB disk; one asset at a time, deleted after verify)
 
 SKIP_LANGUAGES = {
     "markdown", "html", "css", "shell", "dockerfile",
@@ -246,6 +247,24 @@ def archive_windows_exes(path, filename):
             if n.lower().endswith(".exe") and _is_plausible_windows_exe(n)]
 
 
+def archive_file_list(path, filename):
+    """包内完整文件列表（写 audit 草稿用，避免审核时重新下载）。
+    单 exe 返回 [filename]；无法列包返回 None。"""
+    lower = filename.lower()
+    try:
+        if lower.endswith(".exe"):
+            return [filename]
+        if lower.endswith(".zip"):
+            with zipfile.ZipFile(path) as zf:
+                return [n.replace("\\", "/") for n in zf.namelist() if not n.endswith("/")]
+        if lower.endswith((".tar.gz", ".tar.xz", ".tgz")):
+            with tarfile.open(path) as tf:
+                return [n.replace("\\", "/") for n in tf.getnames()]
+    except Exception:
+        return None
+    return None
+
+
 def pick_bin(exes, app_name):
     """从包内 exe 里挑主程序：优先文件名与 app 名相关、路径最浅的。"""
     if not exes:
@@ -276,45 +295,45 @@ def arch_matches_asset(arch, asset_name):
 
 
 def get_sha256(url, filename, hash_map, app_name, asset_size=None):
-    """下载资产验证，返回 (sha256, 包内主程序 exe 相对路径)。
-    超限/下载失败/哈希不符/包内无可信 exe/无法解包验证 → (None, None)，
+    """下载资产验证，返回 (sha256, 包内主程序 exe 相对路径, 包内文件列表)。
+    超限/下载失败/哈希不符/包内无可信 exe/无法解包验证 → (None, None, None)，
     调用方跳过该架构，绝不生成未验证的 manifest。
     即使已有哈希文件也要下载验包内容，否则无 exe 的 dist/文档包会被误收。"""
     if asset_size and asset_size > MAX_ASSET_BYTES:
         print(f"    🚫 资产 {asset_size // 1048576}MB 超过 {MAX_ASSET_BYTES // 1048576}MB 验证上限，跳过: {filename}")
-        return None, None
+        return None, None, None
     print(f"  ⬇️ 下载计算哈希并验包: {url}")
     try:
         resp = requests.get(url, stream=True, timeout=60)
         resp.raise_for_status()
     except Exception as e:
         print(f"    ❌ 下载失败: {e}")
-        return None, None
+        return None, None, None
     hasher = hashlib.sha256()
     fd, tmp_path = tempfile.mkstemp()
     try:
         total = 0
         with os.fdopen(fd, "wb") as f:
-            for chunk in resp.iter_content(chunk_size=8192):
+            for chunk in resp.iter_content(chunk_size=1024*1024):
                 total += len(chunk)
                 if total > MAX_ASSET_BYTES:
                     print(f"    🚫 下载超过验证上限，跳过: {filename}")
-                    return None, None
+                    return None, None, None
                 f.write(chunk)
                 hasher.update(chunk)
         sha = hasher.hexdigest()
         expected = hash_map.get(filename.lower())
         if expected and expected != sha:
             print(f"    ❌ 哈希与上游哈希文件不一致，跳过: {filename}")
-            return None, None
+            return None, None, None
         exes = archive_windows_exes(tmp_path, filename)
         if not exes:
             print(f"    🚫 包内无可信 Windows exe 或无法解包验证，不收: {filename}")
-            return None, None
-        return sha, pick_bin(exes, app_name)
+            return None, None, None
+        return sha, pick_bin(exes, app_name), archive_file_list(tmp_path, filename)
     except Exception as e:
         print(f"    ❌ 处理下载内容失败: {e}")
-        return None, None
+        return None, None, None
     finally:
         if os.path.exists(tmp_path):
             os.unlink(tmp_path)
@@ -381,14 +400,14 @@ def generate_manifest(app_name, version, assets_info, description, homepage, tag
         return entry
 
     if len(assets_info) == 1 and next(iter(assets_info)) == "64bit":
-        arch, (asset, sha, bin_path) = next(iter(assets_info.items()))
+        arch, (asset, sha, bin_path, _listing) = next(iter(assets_info.items()))
         manifest.update(make_entry(asset, sha, bin_path))
     else:
         # 单个 arm64/32bit 资产也必须写 architecture，否则 Scoop 会把
         # arm64 二进制当默认架构装到 x64 机器上（如 hugo 2026-12-25 PR #166）
         manifest["architecture"] = {
             arch: make_entry(asset, sha, bin_path)
-            for arch, (asset, sha, bin_path) in assets_info.items()
+            for arch, (asset, sha, bin_path, _listing) in assets_info.items()
         }
 
     # checkver/autoupdate：仅当能可靠推导时才加，避免生成坏的更新模板。
@@ -432,6 +451,58 @@ def is_existing(repo_full, bucket_subdir):
         except Exception:
             continue
     return None
+
+
+
+AUDIT_LISTING_LIMIT = 200
+
+
+def write_audit_draft(repo_root, app_name, homepage, version, release, assets_info):
+    """生成器下载验证时同步写 audit/<app>.md 草稿：文件列表/hash/证据链接
+    都记下来，审核时版本未变就不用重新下载。已有报告则在标题后追加新记录。"""
+    audit_dir = repo_root / "audit"
+    audit_dir.mkdir(exist_ok=True)
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    lines = [f"## {today} — 生成器草稿，待审核补安装说明解读", ""]
+    lines.append("### 证据链接")
+    lines.append("")
+    lines.append(f"- 审计版本 release: {release.get('html_url', homepage)}")
+    lines.append("- Windows 安装说明: 待审核补（生成器未解读上游 README/安装脚本）")
+    lines.append("- 资产直链:")
+    for arch, (asset, sha, bin_path, listing) in sorted(assets_info.items()):
+        lines.append(f"  - {asset['browser_download_url']}")
+    lines.append("")
+    lines.append(f"- Version: {version}")
+    lines.append("- Conclusion: **generator draft** — 下载验证通过，待人工审核（安装脚本/官方安装方式/persist 等未解读）")
+    lines.append("- Assets (downloaded, sha256 measured):")
+    for arch, (asset, sha, bin_path, listing) in sorted(assets_info.items()):
+        lines.append(f"  - `{asset['name']}` ({arch}, {asset.get('size')} bytes, sha256 `{sha}`, hash_source: download)")
+    for arch, (asset, sha, bin_path, listing) in sorted(assets_info.items()):
+        if listing:
+            shown = listing[:AUDIT_LISTING_LIMIT]
+            trunc = f"，截断显示前 {AUDIT_LISTING_LIMIT} 个" if len(listing) > AUDIT_LISTING_LIMIT else ""
+            lines.append(f"- File listing ({arch}, total_files={len(listing)}{trunc}):")
+            for name in shown:
+                lines.append(f"  - `{name}`")
+        else:
+            lines.append(f"- File listing ({arch}): 无法列包")
+        lines.append(f"- bin ({arch}): `{bin_path}`")
+    lines.append("")
+    record = "\n".join(lines) + "\n"
+
+    audit_file = audit_dir / f"{app_name}.md"
+    if audit_file.exists():
+        old = audit_file.read_text(encoding="utf-8")
+        # 插到标题行之后、已有记录之前（新记录在最上）
+        m = re.match(r"(# [^\n]*\n)", old)
+        if m:
+            new = old[:m.end()] + "\n" + record + "\n" + old[m.end():].lstrip("\n")
+        else:
+            new = record + "\n" + old
+        audit_file.write_text(new, encoding="utf-8")
+    else:
+        audit_file.write_text(f"# {app_name}\n\nUpstream: {homepage}\n\n" + record, encoding="utf-8")
+    print(f"📝 已写 audit 草稿 audit/{app_name}.md")
 
 
 def main():
@@ -516,12 +587,12 @@ def main():
                     if not arch_matches_asset(arch, best["name"]):
                         print(f"    🚫 架构 {arch} 与资产名不一致或无架构标记，不猜，跳过: {best['name']}")
                         continue
-                    sha, bin_path = get_sha256(best["browser_download_url"], best["name"],
+                    sha, bin_path, listing = get_sha256(best["browser_download_url"], best["name"],
                                                hash_map, mname, best.get("size"))
                     if sha is None or not bin_path:
                         print(f"    ⚠️ 下载验证未通过，跳过架构 {arch} 的 {best['name']}")
                         continue
-                    assets_info[arch] = (best, sha, bin_path)
+                    assets_info[arch] = (best, sha, bin_path, listing)
 
                 if not assets_info:
                     print(f"  ⚠️ 无有效哈希，跳过 manifest: {mname}")
@@ -540,6 +611,7 @@ def main():
                     json.dump(manifest, f, indent=4, ensure_ascii=False)
                     f.write("\n")
                 print(f"✅ 已生成 {manifest_file.relative_to(repo_root)}")
+                write_audit_draft(repo_root, mname, homepage, version, release, assets_info)
                 added += 1
                 time.sleep(0.5)
 
