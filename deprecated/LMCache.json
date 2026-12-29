@@ -1,0 +1,17 @@
+{
+    "version": "0.5.9",
+    "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
+    "homepage": "https://github.com/LMCache/LMCache",
+    "license": "Apache-2.0",
+    "notes": "Deprecated 2026-12-29: upstream publishes only the sdist lmcache-0.5.9.tar.gz (plus Linux wheels); there is no Windows binary. The old bin pointed at docs/make.bat inside the source tree. Official install is pip install lmcache (Linux + CUDA/vLLM stack; see docs.lmcache.ai).",
+    "url": "https://github.com/LMCache/LMCache/releases/download/v0.5.9/lmcache-0.5.9.tar.gz",
+    "hash": "226a729050a9163575af938a7bdd1feca174e3f4f5dfac2b3b3ba7925a71000b",
+    "extract_dir": "lmcache-0.5.9",
+    "checkver": {
+        "github": "https://github.com/LMCache/LMCache"
+    },
+    "autoupdate": {
+        "url": "https://github.com/LMCache/LMCache/releases/download/v$version/lmcache-$version.tar.gz",
+        "extract_dir": "lmcache-$version"
+    }
+}
