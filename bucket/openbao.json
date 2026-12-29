@@ -5,20 +5,27 @@
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao-dist-v2.7.4.tar.xz",
-            "hash": "00a51ba802e49cda62a12529282c4347ff2e0b28332814758fa5ad473c09008b",
-            "extract_dir": "openbao-dist-v2.7.4",
-            "bin": "vendor/github.com/Azure/azure-sdk-for-go/sdk/azidentity/test-resources-post.ps1"
+            "url": "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao_2.7.4_windows_amd64.zip",
+            "hash": "4d3b5085cc53e2323ff665d2146ed2920957abaec5150a7e641ca5153e768b96",
+            "bin": "bao.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao_2.7.4_windows_arm64.zip",
+            "hash": "bf3b7ab9626a1a07fd3c45a9a7b75517991f2a3ebecc893fbff3decd4b98ce58",
+            "bin": "bao.exe"
         }
     },
+    "notes": "Official Windows distribution is the portable zip containing bao.exe; no installer, registry or PATH changes. Server config/data are user-managed outside the install dir.",
     "checkver": {
         "github": "https://github.com/openbao/openbao"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/openbao/openbao/releases/download/v$version/openbao-dist-v$version.tar.xz",
-                "extract_dir": "openbao-dist-v$version"
+                "url": "https://github.com/openbao/openbao/releases/download/v$version/openbao_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/openbao/openbao/releases/download/v$version/openbao_$version_windows_arm64.zip"
             }
         }
     }
