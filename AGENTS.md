@@ -91,3 +91,19 @@ extract_dir、官方安装方式、安装脚本行为要点、审核结论、审
 - 只维护本仓库；PAT 只有本仓库 Contents/PR/Actions 权限，
   改 workflow 需要 Workflows 权限（仓库所有者手动加），不要绕。
 - 不把 token/凭据写进仓库、日志或报告。
+
+## 审核缓存（二次分析对比）
+
+下载分析过的文件要把文件/文件名列表存下来，避免重复下载、便于二次对比
+（2026-12-29 用户要求）。缓存目录（审核方本地，不进仓库）：
+`~/workspace/goals/scoop-trending/hidden_files/audit-cache/<app>.json`，每 app 一条：
+
+- app、version、upstream_repo；
+- assets：文件名、大小、sha256、hash 来源（实测下载 / GitHub asset digest）；
+- file_listing：解包文件列表（顶层及 bin 所在层，太长截断并注明总数）；
+- 验证过的 bin 路径、extract_dir；
+- 官方安装方式一句话、安装脚本行为要点；
+- 审核结论（ok/fixed/deprecated）、审核日期、修复 commit。
+
+审核前先查缓存：version 与资产 hash 没变 → 复用缓存结论，不重新下载；
+变了 → 重新下载验证并更新缓存。
