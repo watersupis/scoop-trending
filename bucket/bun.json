@@ -4,17 +4,17 @@
     "homepage": "https://github.com/oven-sh/bun",
     "license": "MIT",
     "architecture": {
-        "arm64": {
-            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64-profile.zip",
-            "hash": "7c6b7e524050e5145e4909e306cf0affdaac7b13003b1943f33891ee6c2bcd34",
-            "extract_dir": "bun-windows-aarch64-profile",
-            "bin": "bun-profile.exe"
-        },
         "64bit": {
-            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-baseline-profile.zip",
-            "hash": "1d7ace5b89b768681bd29f02460a88af484d35ebfefdf16ca0fecafdfa7a99b3",
-            "extract_dir": "bun-windows-x64-baseline-profile",
-            "bin": "bun-profile.exe"
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64.zip",
+            "hash": "a0d14cdac6a3b97cb232fa0786fd371f2634241067e3e6b7f0ed73dcb3054511",
+            "extract_dir": "bun-windows-x64",
+            "bin": "bun.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64.zip",
+            "hash": "57487677cf4310a3770b6eab8758611cb267a40b50df5f13eefd0bcdff2e42c5",
+            "extract_dir": "bun-windows-aarch64",
+            "bin": "bun.exe"
         }
     },
     "checkver": {
@@ -24,12 +24,15 @@
     },
     "autoupdate": {
         "architecture": {
-            "arm64": {
-                "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-aarch64-profile.zip"
-            },
             "64bit": {
-                "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64-baseline-profile.zip"
+                "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64.zip",
+                "extract_dir": "bun-windows-x64"
+            },
+            "arm64": {
+                "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-aarch64.zip",
+                "extract_dir": "bun-windows-aarch64"
             }
         }
-    }
+    },
+    "notes": "Standard (non-profile, non-baseline) Windows builds. Do not run 'bun upgrade' inside the Scoop install; use 'scoop update bun'. Global installs go to ~/.bun."
 }
