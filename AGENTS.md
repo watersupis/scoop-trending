@@ -123,3 +123,25 @@ extract_dir、官方安装方式、安装脚本行为要点、审核结论、审
 
 复审在同一文件顶部追加新记录，不覆盖旧记录，形成时间线对比。
 audit 报告与 manifest 修复可同一 commit 或分开提交，但每个 app 的报告必须有。
+
+### 证据链接（每条审核记录必填，2026-12-29 用户要求）
+
+审核结论必须有可点击复核的证据，不许只有文字描述。每条记录含
+「证据链接」段，至少包括：
+
+- **审计版本 release 地址**：该 version 对应的具体 release 页面 URL
+  （如 `https://github.com/<owner>/<repo>/releases/tag/<tag>`），
+  不是 repo 首页、不是 releases 列表页；tag 拼法以资产直链里实际的
+  tag 为准，提交前验证可达（HEAD 200 或 API 核对）。
+- **Windows 安装说明链接**：上游 README 的 Install/Windows 章节锚点
+  （`#install`、`#windows` 等，以实际标题为准）或官方文档的 Windows
+  安装页；上游确实没有的，明确写「上游无 Windows 安装说明」，
+  不许拿 repo 首页凑数。
+- **安装脚本链接**（若有）：脚本在上游仓库内的路径链接
+  （`https://github.com/<owner>/<repo>/blob/HEAD/install.ps1` 等），
+  与报告里「安装脚本行为要点」对应；没有安装脚本的注明无。
+- **资产直链**：本次验证的每个架构资产的完整下载 URL
+  （与 manifest 里 url 一致），便于按 hash 复核。
+
+非 GitHub 上游（官网下载等）同理：给该版本的官方下载/发布页 URL
+和官方 Windows 安装文档 URL，没有的注明。
