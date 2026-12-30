@@ -2,6 +2,21 @@
 
 Upstream: https://github.com/yushui2022/Moltskin-Browser
 
+## 2026-12-30 — 启动方式修复（用户实测）
+
+### 证据链接
+
+- 审计版本 release: https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.20
+- Windows 安装说明: https://github.com/yushui2022/Moltskin-Browser#downloads-v1020
+- 安装脚本: 仓库无 install.ps1；便携包内 `Start Moltskin.bat`（用户提供全文核对）
+- 资产直链:
+  - https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.20/Moltskin-1.0.20-Windows-x64.zip
+
+- Version: 1.0.20（未变，hash 未变，据上条记录核对，未重新下载）
+- Conclusion: fixed
+- 问题: 用户实测 scoop 安装后直接运行 Moltskin.exe / 快捷方式打不开，必须先执行包内 `Start Moltskin.bat`。bat 内容：cd 到程序目录；有 `python\pythonw.exe` 时设 `MOLTSKIN_CHROMIUM_BINARY=<目录>\Browser\chrome.exe`、`MOLTSKIN_DATA_DIR=<目录>\data`，`start pythonw chromium\open_panel.py --show-errors`；无内置 python 时先 call Setup.bat 建 .venv 再跑同一脚本。便携包带 python/，走第一条路。
+- Changes: bin 改 `[["Start Moltskin.bat", "Moltskin"]]`，shortcuts 改指向同一 bat；persist data 不变（bat 的 MOLTSKIN_DATA_DIR 正指向 $dir\data，junction 保留数据）；notes 写明 Moltskin.exe 单独运行无效。官方入口即启动 bat（同 Octop/ComfyUI 先例），bin/scan-manifests.py 白名单加 moltskin-browser 并注明原因。
+
 ## 2026-12-30
 
 ### 证据链接
