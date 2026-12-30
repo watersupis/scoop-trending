@@ -1,0 +1,15 @@
+{
+    "version": "0.3.0",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "homepage": "https://github.com/shinyobjectz/raea",
+    "license": "unknown",
+    "url": "https://github.com/shinyobjectz/raea/releases/download/v0.3.0/raea-0.3.0-windows-x86_64.zip",
+    "hash": "sha256:6ea11e4cbf2a7eea6a3630603a72d5c33d6150c65c27538597cda14267623d79",
+    "bin": "raea/bin/raea.exe",
+    "checkver": {
+        "github": "https://github.com/shinyobjectz/raea"
+    },
+    "autoupdate": {
+        "url": "https://github.com/shinyobjectz/raea/releases/download/v$version/raea-$version-windows-x86_64.zip"
+    }
+}
