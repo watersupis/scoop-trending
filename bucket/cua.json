@@ -1,17 +1,17 @@
 {
-    "version": "0.36.9",
+    "version": "0.36.19",
     "description": "Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation.",
     "homepage": "https://github.com/trycua/cua",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-sdk-v0.36.9/cua-cli-0.36.9-windows-x64.zip",
-            "hash": "385b607229ce714471f908cae2e826354f0ca2c1504af59e4d8a7461fd24ef43",
+            "url": "https://github.com/trycua/cua/releases/download/cua-sdk-v0.36.19/cua-cli-0.36.19-windows-x64.zip",
+            "hash": "0a4b7252320f62d5fd4f68e4a522eb7eb3de6d3bd807a960562e60304bf4a9af",
             "bin": "cua.exe"
         },
         "arm64": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-sdk-v0.36.9/cua-cli-0.36.9-windows-arm64.zip",
-            "hash": "ca31e52857411ee8b38f9a24d578f9fe99962ac0ad60003ce766777b3dd6b7ef",
+            "url": "https://github.com/trycua/cua/releases/download/cua-sdk-v0.36.19/cua-cli-0.36.19-windows-arm64.zip",
+            "hash": "5bb27ff0bed6042a0aba747a9c3604d54107468343ca0a5618cb4f8288ee7e9f",
             "bin": "cua.exe"
         }
     },
