@@ -3,12 +3,31 @@
     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
     "homepage": "https://github.com/yushui2022/Moltskin-Browser",
     "license": "MIT",
-    "url": "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.20/Moltskin-1.0.20-Windows-x64.zip",
-    "hash": "sha256:a43405ad9c2eca335e754a7c423ee7e39a6ba75704e6769f6b769b2fb57d358f",
+    "notes": "Portable zip build (upstream also ships an Inno Setup installer). Bundled Chromium and Python; launch Moltskin.exe or the Moltskin shortcut. Profiles and settings live in the persisted data folder. Upstream recommends an ASCII install path without spaces.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.20/Moltskin-1.0.20-Windows-x64.zip",
+            "hash": "a43405ad9c2eca335e754a7c423ee7e39a6ba75704e6769f6b769b2fb57d358f",
+            "extract_dir": "Moltskin-1.0.20-Windows-x64"
+        }
+    },
+    "bin": "Moltskin.exe",
+    "shortcuts": [
+        [
+            "Moltskin.exe",
+            "Moltskin"
+        ]
+    ],
+    "persist": "data",
     "checkver": {
         "github": "https://github.com/yushui2022/Moltskin-Browser"
     },
     "autoupdate": {
-        "url": "https://github.com/yushui2022/Moltskin-Browser/releases/download/v$version/Moltskin-$version-Windows-x64.zip"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/yushui2022/Moltskin-Browser/releases/download/v$version/Moltskin-$version-Windows-x64.zip",
+                "extract_dir": "Moltskin-$version-Windows-x64"
+            }
+        }
     }
 }
