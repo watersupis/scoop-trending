@@ -11,9 +11,11 @@ from pathlib import Path
 # Python/Node/JVM); each verified against upstream docs, see audit/<app>.md.
 # Octop: start.bat (bundled CPython). ComfyUI: run_amd_gpu.bat (embedded
 # Python). codegraph/feynman: .cmd shim + bundled Node. ghidra/keycloak:
-# official .bat launchers for the JVM app.
+# official .bat launchers for the JVM app. Moltskin-Browser: Start
+# Moltskin.bat is the working entry (Moltskin.exe alone fails, user-verified).
 SCRIPT_BIN_WHITELIST = {"octop", "comfyui-amd", "comfyui-nvidia",
-                        "codegraph", "feynman", "ghidra", "keycloak"}
+                        "codegraph", "feynman", "ghidra", "keycloak",
+                        "moltskin-browser"}
 
 SCRIPT_EXTS = (".ps1", ".sh", ".bat", ".cmd")
 BAD_URL_TERMS = ("source", "hooks", "plugin", "darwin", "macos")
