@@ -2,6 +2,21 @@
 
 Upstream: https://github.com/yushui2022/Moltskin-Browser
 
+## 2026-12-30 — pre_uninstall 清常驻 daemon
+
+### 证据链接
+
+- 审计版本 release: https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.20
+- Windows 安装说明: https://github.com/yushui2022/Moltskin-Browser#downloads-v1020
+- 安装/启动脚本: https://github.com/yushui2022/Moltskin-Browser/blob/main/chromium/windows_bundle.py ；面板入口 chromium/open_panel.py
+- 资产直链:
+  - https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.20/Moltskin-1.0.20-Windows-x64.zip
+
+- Version: 1.0.20（未变，据缓存核对未重新下载）
+- Conclusion: fixed
+- 问题: 面板 daemon（pythonw）关窗口后常驻，占着 python/chrome 文件，scoop update --force / uninstall 易因文件锁定失败；用户实测关闭后仍有 python 进程。
+- Changes: manifest 加 `pre_uninstall`，仅结束 ExecutablePath 位于 Moltskin-Browser 应用目录下的进程（不碰其他 python）；notes 在复审版（daemon 常驻 + profile 代理）基础上补 pre_uninstall 说明，未覆盖复审改动。bin/shortcut/persist/架构不变。本地红线扫描 0 命中。manifest commit 8f133a5。
+
 ## 2026-12-30 — Windows 运行说明复审
 
 ### 证据链接
