@@ -1,17 +1,17 @@
 {
-    "version": "0.10.5",
+    "version": "0.10.6",
     "description": "DeepSeek + MiMo coding agent in terminal",
     "homepage": "https://github.com/codewhale-hq/Codewhale",
     "license": "MIT",
     "notes": "Terminal coding agent; run 'codewhale' (alias 'codew') in a git repo and use /connect to choose a model provider (API key required for cloud providers). Config/state lives in ~/.codewhale. Update via Scoop, not 'codewhale update'.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe#/CodeWhale.exe",
-            "hash": "61045c29b3d73ae6be5d847c37bdfef1ab995eb96544016cbb312892563440bc"
+            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.6/codewhale-tui-windows-x64.exe#/CodeWhale.exe",
+            "hash": "4ac36d357a3d1eea2f6aff76c82ebcc131f41332b8775e82dec4ea3f9d5efa1e"
         },
         "arm64": {
-            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-windows-arm64.exe#/CodeWhale.exe",
-            "hash": "dbae33ea7e2fc2573979cf2bfccf8f450b08cf6fd6703b8992e165e6a1cd7521"
+            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.6/codewhale-tui-windows-arm64.exe#/CodeWhale.exe",
+            "hash": "14cc278e9e4583c6ad040cf979ef27e566f21a0d39cae5199ac5451068bb3cdc"
         }
     },
     "bin": [
