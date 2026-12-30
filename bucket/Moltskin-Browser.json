@@ -1,9 +1,9 @@
 {
     "version": "1.0.20",
-    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
     "homepage": "https://github.com/yushui2022/Moltskin-Browser",
     "license": "MIT",
-    "notes": "Portable zip build (upstream also ships an Inno Setup installer). Launch via the Moltskin shim/shortcut, which runs the bundled 'Start Moltskin.bat': Moltskin.exe alone does not start the panel (verified by user 2026-12-30). The bat sets MOLTSKIN_CHROMIUM_BINARY and MOLTSKIN_DATA_DIR (persisted data folder) and starts the bundled Python panel. Upstream recommends an ASCII install path without spaces.",
+    "notes": "Portable zip build (upstream also ships an Inno Setup installer). README says extract to an ASCII path without spaces and run Moltskin.exe, but user-verified 2026-12-30 that Moltskin.exe alone does not start the panel; launch via the Moltskin shim/shortcut, which runs the bundled 'Start Moltskin.bat' (sets MOLTSKIN_CHROMIUM_BINARY and MOLTSKIN_DATA_DIR to the persisted data folder, starts the bundled Python panel; Setup.bat/.venv only if bundled python is missing). The panel is a local daemon on 127.0.0.1 and stays resident after closing the window - quit from the panel or end the pythonw process. Per-profile proxy binding is configured inside the panel, not in this manifest.",
     "architecture": {
         "64bit": {
             "url": "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.20/Moltskin-1.0.20-Windows-x64.zip",
