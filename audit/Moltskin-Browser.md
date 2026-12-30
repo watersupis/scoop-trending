@@ -2,6 +2,22 @@
 
 Upstream: https://github.com/yushui2022/Moltskin-Browser
 
+## 2026-12-30 — Windows 运行说明复审
+
+### 证据链接
+
+- 审计版本 release: https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.20
+- Windows 安装说明: https://github.com/yushui2022/Moltskin-Browser#downloads-v1020 （README Downloads 表：便携 zip 解压至无空格英文路径运行 Moltskin.exe，或 Inno Setup 安装器）；中文版 https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/i18n/README.zh-CN.md ；WINDOWS_AGENT_GUIDE.md 是给编译 agent 的移植/打包指南，非用户安装说明
+- 安装/启动脚本: https://github.com/yushui2022/Moltskin-Browser/blob/main/chromium/windows_bundle.py （setup_bat/start_bat/start_vbs 生成器，与包内 bat 逐字一致）；面板入口 chromium/open_panel.py
+- 资产直链:
+  - https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.20/Moltskin-1.0.20-Windows-x64.zip
+
+- Version: 1.0.20（未变，据缓存核对未重新下载）
+- Conclusion: fixed（notes 补全）
+- 官方说明要点: 便携 zip 自带 Chromium + Python，解压至 ASCII 无空格路径；数据目录 MOLTSKIN_DATA_DIR=<程序目录>\data（manifest persist data 对齐）；代理按 profile 在面板内绑定固定节点，manifest 无需表达；面板是 127.0.0.1 本地 daemon，关窗口后 pythonw 常驻，需面板内退出或结束进程。
+- 不一致点: README 写运行 Moltskin.exe，但用户实测单独运行打不开、必须走 Start Moltskin.bat；打包脚本 start_bat 亦为官方生成入口。manifest bin/shortcut 指向 bat 正确，保留。
+- Changes: notes 补 daemon 常驻与 profile 代理说明；bin/persist/架构不变。红线扫描白名单已有 moltskin-browser。
+
 ## 2026-12-30 — 启动方式修复（用户实测）
 
 ### 证据链接
