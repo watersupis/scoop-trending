@@ -2,6 +2,21 @@
 
 Upstream: https://github.com/yushui2022/Moltskin-Browser
 
+## 2026-12-30 — bin/shortcut 改回官方入口 Moltskin.exe
+
+### 证据链接
+
+- 审计版本 release: https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.20
+- Windows 安装说明: https://github.com/yushui2022/Moltskin-Browser#downloads-v1020 （README Downloads 表：便携 zip 解压至无空格英文路径运行 Moltskin.exe）
+- 安装/启动脚本: https://github.com/yushui2022/Moltskin-Browser/blob/main/chromium/windows_bundle.py ；备用入口包内 Start Moltskin.bat
+- 资产直链:
+  - https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.20/Moltskin-1.0.20-Windows-x64.zip
+
+- Version: 1.0.20（未变，据缓存核对未重新下载）
+- Conclusion: fixed
+- 背景: 用户复测 Moltskin.exe 现可直接运行，此前打不开疑似首次启动慢/需先初始化；决定以官方说明为准。
+- Changes: bin/shortcut 由 Start Moltskin.bat 改回 Moltskin.exe（别名 Moltskin）；notes 写明官方入口、首次启动较慢、bat 为备用入口，daemon 常驻与 pre_uninstall 说明保留；persist data 不变。红线扫描白名单移除 moltskin-browser（bin 已非脚本）。
+
 ## 2026-12-30 — pre_uninstall 清常驻 daemon
 
 ### 证据链接
