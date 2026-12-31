@@ -1,0 +1,25 @@
+{
+    "version": "0.3.0",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "homepage": "https://github.com/shinyobjectz/raea",
+    "license": "FSL-1.1-ALv2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/shinyobjectz/raea/releases/download/v0.3.0/raea-0.3.0-windows-x86_64.zip",
+            "hash": "sha256:6ea11e4cbf2a7eea6a3630603a72d5c33d6150c65c27538597cda14267623d79"
+        }
+    },
+    "extract_dir": "raea",
+    "bin": "bin/raea.exe",
+    "notes": "Official installer (irm https://raea.io/install.ps1 | iex) unpacks the same zip to ~/.raea, adds its bin to the user PATH and copies the agent skill from share/raea/skills to ~/.claude/skills; the Scoop shim replaces the PATH edit, and the skill is not copied automatically. If the Microsoft Visual C++ Redistributable (x64) is missing, raea may not start.",
+    "checkver": {
+        "github": "https://github.com/shinyobjectz/raea"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/shinyobjectz/raea/releases/download/v$version/raea-$version-windows-x86_64.zip"
+            }
+        }
+    }
+}

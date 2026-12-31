@@ -1,0 +1,236 @@
+# raea
+
+Upstream: https://github.com/shinyobjectz/raea
+
+## 2026-12-31 — 审核通过（fixed）
+
+### 证据链接
+
+- 审计版本 release: https://github.com/shinyobjectz/raea/releases/tag/v0.3.0
+- Windows 安装说明: https://github.com/shinyobjectz/raea#get-it （README「Get it」：Windows 10/11 PowerShell `irm https://raea.io/install.ps1 | iex`）
+- 安装脚本: https://raea.io/install.ps1 （上游仓库内无 install.ps1，脚本由官网托管，README 指向它）
+- 资产直链:
+  - https://github.com/shinyobjectz/raea/releases/download/v0.3.0/raea-0.3.0-windows-x86_64.zip
+
+- Version: 0.3.0
+- 资产（据下方生成器草稿实测，version/hash 未变，未重复下载）: `raea-0.3.0-windows-x86_64.zip`，76105310 bytes，sha256 `6ea11e4cbf2a7eea6a3630603a72d5c33d6150c65c27538597cda14267623d79`，与 manifest hash 一致；解包 1139 文件，顶层 `raea/`，主程序 `raea/bin/raea.exe`，`raea/share/raea/` 内含捆绑 bun/ffmpeg/FFmpeg DLL/node_modules。
+- 官方安装方式: 便携 zip，官方 PowerShell 脚本下载同一资产、校验 .sha256 后把 `raea/bin` 与 `raea/share` 解到 `~/.raea`，把 `~/.raea/bin` 加入用户 PATH，并把 `share/raea/skills` 复制到 `~/.claude/skills`；无注册表/服务/提权。脚本在 bin 与 System32 都缺 VC++ CRT DLL 时提示装 Visual C++ Redistributable (x64)。
+- manifest 表达: `extract_dir: raea` + `bin: bin/raea.exe`（share 与 bin 同级布局与官方一致），Scoop shim 替代 PATH 修改；agent skill 不自动复制、VC++ 依赖写进 notes。
+- 结论: **fixed** — license `unknown` 改为上游 LICENSE 的 `FSL-1.1-ALv2`；顶层 url/hash 改为 `architecture.64bit`（资产为 windows-x86_64，无 32bit/arm64 已验证资产）；加 `extract_dir: raea`（固定目录名、不含版本号，autoupdate 无需 extract_dir 模板）与 notes；autoupdate 模板代回 0.3.0 与 url 一致；4 空格缩进，红线扫描 153 个 manifest 0 命中。
+
+## 2026-12-30 — 生成器草稿，待审核补安装说明解读
+
+### 证据链接
+
+- 审计版本 release: https://github.com/shinyobjectz/raea/releases/tag/v0.3.0
+- Windows 安装说明: 待审核补（生成器未解读上游 README/安装脚本）
+- 资产直链:
+  - https://github.com/shinyobjectz/raea/releases/download/v0.3.0/raea-0.3.0-windows-x86_64.zip
+
+- Version: 0.3.0
+- Conclusion: **generator draft** — 下载验证通过，待人工审核（安装脚本/官方安装方式/persist 等未解读）
+- Assets (downloaded, sha256 measured):
+  - `raea-0.3.0-windows-x86_64.zip` (64bit, 76105310 bytes, sha256 `6ea11e4cbf2a7eea6a3630603a72d5c33d6150c65c27538597cda14267623d79`, hash_source: download)
+- File listing (64bit, total_files=1139，截断显示前 200 个):
+  - `raea/bin/raea.exe`
+  - `raea/bin/raea.pdb`
+  - `raea/README.txt`
+  - `raea/share/raea/bin/avcodec-63.dll`
+  - `raea/share/raea/bin/avdevice-63.dll`
+  - `raea/share/raea/bin/avfilter-12.dll`
+  - `raea/share/raea/bin/avformat-63.dll`
+  - `raea/share/raea/bin/avutil-61.dll`
+  - `raea/share/raea/bin/bun.exe`
+  - `raea/share/raea/bin/dav1d-LICENSE.txt`
+  - `raea/share/raea/bin/FFmpeg-LICENSE.txt`
+  - `raea/share/raea/bin/ffmpeg.exe`
+  - `raea/share/raea/bin/ffprobe.exe`
+  - `raea/share/raea/bin/swresample-7.dll`
+  - `raea/share/raea/bin/swscale-10.dll`
+  - `raea/share/raea/bun.lock`
+  - `raea/share/raea/LICENSE`
+  - `raea/share/raea/node_modules/@dimforge/rapier3d-deterministic-compat/dist/rapier.mjs`
+  - `raea/share/raea/node_modules/@dimforge/rapier3d-deterministic-compat/LICENSE`
+  - `raea/share/raea/node_modules/@dimforge/rapier3d-deterministic-compat/package.json`
+  - `raea/share/raea/node_modules/@kmamal/gpu/LICENSE`
+  - `raea/share/raea/node_modules/@kmamal/gpu/package.json`
+  - `raea/share/raea/node_modules/@kmamal/gpu/src/bindings.js`
+  - `raea/share/raea/node_modules/@kmamal/gpu/src/copy-external-image.js`
+  - `raea/share/raea/node_modules/@kmamal/gpu/src/index.js`
+  - `raea/share/raea/node_modules/@kmamal/gpu-win32-x64/dawn.node`
+  - `raea/share/raea/node_modules/@kmamal/gpu-win32-x64/LICENSE.dawn`
+  - `raea/share/raea/node_modules/@kmamal/gpu-win32-x64/package.json`
+  - `raea/share/raea/node_modules/@kmamal/sdl/LICENSE`
+  - `raea/share/raea/node_modules/@kmamal/sdl/package.json`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/audio-playback-stream.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/audio-recording-stream.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/audio-stream.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/conversion.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/devices.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/events.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/format-helpers.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/prevent-exit.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/audio/validate.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/bindings.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/cleanup.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/clipboard/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/device-instance.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/enums.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/events/events-via-poll.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/events/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/events/try.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/gamepad/devices.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/gamepad/events.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/gamepad/gamepad-instance.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/gamepad/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/globals.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/joystick/devices.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/joystick/events.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/joystick/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/joystick/joystick-device-instance.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/joystick/joystick-instance.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/keyboard/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/keyboard/key-mapping.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/mouse/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/power/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/sensor/devices.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/sensor/events.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/sensor/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/sensor/sensor-instance.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/subsystems.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/touch/devices.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/touch/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/validate.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/video/conversion.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/video/display-mode.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/video/events.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/video/format-helpers.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/video/index.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/video/validate.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl/src/javascript/video/window.js`
+  - `raea/share/raea/node_modules/@kmamal/sdl-win32-x64/LICENSE.SDL.txt`
+  - `raea/share/raea/node_modules/@kmamal/sdl-win32-x64/package.json`
+  - `raea/share/raea/node_modules/@kmamal/sdl-win32-x64/sdl.node`
+  - `raea/share/raea/node_modules/@kmamal/sdl-win32-x64/SDL3.dll`
+  - `raea/share/raea/node_modules/@solidjs/compiler/index.js`
+  - `raea/share/raea/node_modules/@solidjs/compiler/LICENSE`
+  - `raea/share/raea/node_modules/@solidjs/compiler/package.json`
+  - `raea/share/raea/node_modules/@solidjs/compiler-win32-x64-msvc/compiler.win32-x64-msvc.node`
+  - `raea/share/raea/node_modules/@solidjs/compiler-win32-x64-msvc/package.json`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/affects-marks.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/affects.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/attribution.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/boundaries.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/action.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/async.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/attribution-hooks.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/constants.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/context.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/copies.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/core.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/dev.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/effect.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/error-hooks.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/error.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/external.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/graph.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/guesses.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/heap.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/identities.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/invariants.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/lanes.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/owner.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/scheduler.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/truth.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/core/verdict.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/deferred.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/flatten.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/from.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/index.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/map.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/reveal.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/signals.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/affects.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/edges.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/hooks.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/index.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/list.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/optimistic.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/parents.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/projection.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/store.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/storePath.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/types.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/dist/prod/store/utils.js`
+  - `raea/share/raea/node_modules/@solidjs/signals/LICENSE`
+  - `raea/share/raea/node_modules/@solidjs/signals/package.json`
+  - `raea/share/raea/node_modules/@solidjs/universal/dist/universal.js`
+  - `raea/share/raea/node_modules/@solidjs/universal/LICENSE`
+  - `raea/share/raea/node_modules/@solidjs/universal/package.json`
+  - `raea/share/raea/node_modules/@solidjs/web/dist/web.js`
+  - `raea/share/raea/node_modules/@solidjs/web/LICENSE`
+  - `raea/share/raea/node_modules/@solidjs/web/package.json`
+  - `raea/share/raea/node_modules/@takumi-rs/core/dist/export.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/core/dist/export.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/core/not-available.js`
+  - `raea/share/raea/node_modules/@takumi-rs/core/package.json`
+  - `raea/share/raea/node_modules/@takumi-rs/core-win32-x64-msvc/core.win32-x64-msvc.node`
+  - `raea/share/raea/node_modules/@takumi-rs/core-win32-x64-msvc/package.json`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/emoji-set-B-hh68EL.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/emoji-set-BziaS9WB.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/emoji.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/emoji.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/entities-CW-jprw6.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/entities-Dw3pFT5M.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/helpers-U0baAdvA.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/helpers-XHVUXE44.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/html.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/html.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/images-D0duhP-w.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/images-UZ6GmeFL.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/index.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/index.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/jsx.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/jsx.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/markup-BB3wdpA5.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/markup-DYVlVHer.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/renderer.cjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/dist/renderer.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/helpers/package.json`
+  - `raea/share/raea/node_modules/@takumi-rs/wasm/dist/export.mjs`
+  - `raea/share/raea/node_modules/@takumi-rs/wasm/package.json`
+  - `raea/share/raea/node_modules/@takumi-rs/wasm/pkg/takumi_wasm_bg.wasm`
+  - `raea/share/raea/node_modules/caller/index.js`
+  - `raea/share/raea/node_modules/caller/LICENSE`
+  - `raea/share/raea/node_modules/caller/package.json`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/shared/aac-misc.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/shared/ac3-misc.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/shared/bitstream.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/shared/dts-misc.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/shared/mp3-misc.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/shared/truehd-misc.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/adts/adts-demuxer.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/adts/adts-muxer.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/adts/adts-reader.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/aes.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/codec-data.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/codec.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/conversion.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/custom-coder.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/decode.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/demuxer.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/encode.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/flac/flac-demuxer.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/flac/flac-misc.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/flac/flac-muxer.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/hls/hls-demuxer.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/hls/hls-misc.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/hls/hls-muxer.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/hls/hls-segmented-input.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/id3.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/index.js`
+  - `raea/share/raea/node_modules/mediabunny/dist/modules/src/input-format.js`
+- bin (64bit): `raea/bin/raea.exe`
+
