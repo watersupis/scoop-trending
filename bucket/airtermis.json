@@ -1,12 +1,12 @@
 {
     "version": "1.0.0",
     "description": "Native Rust + GPUI desktop SSH, SFTP & MCP workbench, with standalone SFTP & MCP binaries.",
-    "homepage": "https://github.com/watersupis/OxTermis",
+    "homepage": "https://github.com/watersupis/AirTermis",
     "license": "MIT",
-    "notes": "Config/data in ~/.oxtermis (shared by all three binaries). Windows x64 only upstream.",
+    "notes": "Renamed from OxTermis to AirTermis (2026-12-31); release assets and binaries still named oxtermis*.exe. Config/data in ~/.oxtermis (shared by all three binaries). Windows x64 only upstream.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/watersupis/OxTermis/releases/download/v1.0.0/oxtermis-1.0.0-win-x64.zip",
+            "url": "https://github.com/watersupis/AirTermis/releases/download/v1.0.0/oxtermis-1.0.0-win-x64.zip",
             "hash": "37f874110c1a790f3f6f795d2b83337f44a5dbf17f7f05280c7b0bbd98271c6b"
         }
     },
@@ -18,20 +18,20 @@
     "shortcuts": [
         [
             "oxtermis.exe",
-            "OxTermis"
+            "AirTermis"
         ],
         [
             "oxtermis-sftp.exe",
-            "OxTermis SFTP"
+            "AirTermis SFTP"
         ]
     ],
     "checkver": {
-        "github": "https://github.com/watersupis/OxTermis"
+        "github": "https://github.com/watersupis/AirTermis"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/watersupis/OxTermis/releases/download/v$version/oxtermis-$version-win-x64.zip"
+                "url": "https://github.com/watersupis/AirTermis/releases/download/v$version/oxtermis-$version-win-x64.zip"
             }
         }
     }
