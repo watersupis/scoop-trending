@@ -1,16 +1,16 @@
 {
-    "version": "0.26.1",
+    "version": "0.27.0",
     "description": "Web UI for the pi coding agent",
     "homepage": "https://github.com/agegr/pi-web",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/agegr/pi-web/releases/download/v0.26.1/Pi-Web-windows-arm64.zip",
-            "hash": "e1ec21d657913a6edd0d4b15dd4a8ddfd382591b45be0673a103773de62bd1ff"
+            "url": "https://github.com/agegr/pi-web/releases/download/v0.27.0/Pi-Web-windows-arm64.zip",
+            "hash": "9f9f756364f008425158171fd5da05ea19296ea2d5da7c1846c280256961c1c2"
         },
         "64bit": {
-            "url": "https://github.com/agegr/pi-web/releases/download/v0.26.1/Pi-Web-windows-x64.zip",
-            "hash": "2ad2e07ca7003629b716fea969d6b6e8c1402e07383153d391fbfe406f6879ec"
+            "url": "https://github.com/agegr/pi-web/releases/download/v0.27.0/Pi-Web-windows-x64.zip",
+            "hash": "e340b4ac96384f6d6b064a267e82587f739551a346f822cd0ad58c934070a627"
         }
     },
     "extract_dir": "Pi Web",
