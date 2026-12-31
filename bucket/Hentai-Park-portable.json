@@ -1,17 +1,17 @@
 {
-    "version": "0.19.1",
+    "version": "0.19.2",
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
     "homepage": "https://github.com/twobirdsfly/Hentai-Park",
     "license": "AGPL-3.0-only",
     "notes": "18+ adult content aggregation client; content comes from third-party sites. Windows builds are unsigned (SmartScreen warning expected) and the Windows port is a prototype - upstream recommends the Android app for daily use.",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-windows-arm64-portable-unsigned.zip",
-            "hash": "a15dad79259f8da293ba2ea3fc042edcb1533bb66ed1e8aaebd93f6257104d05"
+            "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-windows-arm64-portable-unsigned.zip",
+            "hash": "64909ccf1fbf92bd34d37d37cacf48e1d78540ee39a552da3f908227833e8524"
         },
         "64bit": {
-            "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-windows-x64-portable-unsigned.zip",
-            "hash": "51bd302b54f4749354a49ce41810d508d46f2d6831edadc6f6ea37d7370ca518"
+            "url": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-windows-x64-portable-unsigned.zip",
+            "hash": "d786f8fc700570f3d3b68e4350d303b40d26cca398ebaea2410d1b06ca51d584"
         }
     },
     "bin": "HentaiPark.exe",
