@@ -2,6 +2,22 @@
 
 Upstream: https://github.com/shinyobjectz/raea
 
+## 2026-12-31 — 审核通过（fixed）
+
+### 证据链接
+
+- 审计版本 release: https://github.com/shinyobjectz/raea/releases/tag/v0.3.0
+- Windows 安装说明: https://github.com/shinyobjectz/raea#get-it （README「Get it」：Windows 10/11 PowerShell `irm https://raea.io/install.ps1 | iex`）
+- 安装脚本: https://raea.io/install.ps1 （上游仓库内无 install.ps1，脚本由官网托管，README 指向它）
+- 资产直链:
+  - https://github.com/shinyobjectz/raea/releases/download/v0.3.0/raea-0.3.0-windows-x86_64.zip
+
+- Version: 0.3.0
+- 资产（据下方生成器草稿实测，version/hash 未变，未重复下载）: `raea-0.3.0-windows-x86_64.zip`，76105310 bytes，sha256 `6ea11e4cbf2a7eea6a3630603a72d5c33d6150c65c27538597cda14267623d79`，与 manifest hash 一致；解包 1139 文件，顶层 `raea/`，主程序 `raea/bin/raea.exe`，`raea/share/raea/` 内含捆绑 bun/ffmpeg/FFmpeg DLL/node_modules。
+- 官方安装方式: 便携 zip，官方 PowerShell 脚本下载同一资产、校验 .sha256 后把 `raea/bin` 与 `raea/share` 解到 `~/.raea`，把 `~/.raea/bin` 加入用户 PATH，并把 `share/raea/skills` 复制到 `~/.claude/skills`；无注册表/服务/提权。脚本在 bin 与 System32 都缺 VC++ CRT DLL 时提示装 Visual C++ Redistributable (x64)。
+- manifest 表达: `extract_dir: raea` + `bin: bin/raea.exe`（share 与 bin 同级布局与官方一致），Scoop shim 替代 PATH 修改；agent skill 不自动复制、VC++ 依赖写进 notes。
+- 结论: **fixed** — license `unknown` 改为上游 LICENSE 的 `FSL-1.1-ALv2`；顶层 url/hash 改为 `architecture.64bit`（资产为 windows-x86_64，无 32bit/arm64 已验证资产）；加 `extract_dir: raea`（固定目录名、不含版本号，autoupdate 无需 extract_dir 模板）与 notes；autoupdate 模板代回 0.3.0 与 url 一致；4 空格缩进，红线扫描 153 个 manifest 0 命中。
+
 ## 2026-12-30 — 生成器草稿，待审核补安装说明解读
 
 ### 证据链接
