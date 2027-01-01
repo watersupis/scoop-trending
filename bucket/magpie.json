@@ -1,18 +1,18 @@
 {
-    "version": "0.1.8145",
+    "version": "0.1.8182",
     "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
     "homepage": "https://github.com/yetone/magpie",
     "license": "MIT",
     "notes": "Desktop app build; gateway at 127.0.0.1:3425. Terminal build is magpie-cli (do not install both, both shim magpie). Settings live in ~/.config/magpie and survive uninstall unless purged. Upstream builds self-update.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie/releases/download/v0.1.8145/magpie-windows-amd64.exe#/magpie.exe",
-            "hash": "877d76c44d79ad666bf19c0e293624345b1c2cd649ccbb02fc60d8c1e0318cd5",
+            "url": "https://github.com/yetone/magpie/releases/download/v0.1.8182/magpie-windows-amd64.exe#/magpie.exe",
+            "hash": "52a226134ba24f2413a3a811ab4044a1da9b59c77dadfc89554ce38006ed2486",
             "bin": "magpie.exe"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie/releases/download/v0.1.8145/magpie-windows-arm64.exe#/magpie.exe",
-            "hash": "c0134645c27501e4b321963426634f8cf6e3f8c4c1fc907e68ded46f426da3cb",
+            "url": "https://github.com/yetone/magpie/releases/download/v0.1.8182/magpie-windows-arm64.exe#/magpie.exe",
+            "hash": "9046f0459ab33d9b0e817b41bd3093fe10d329ff1e42d4623617a708276bbb8a",
             "bin": "magpie.exe"
         }
     },
