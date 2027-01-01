@@ -1,10 +1,10 @@
 {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "description": "Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ sites, no terminal. Free open-source desktop app for Windows, macOS and Linux, with a built-in course player, PDF/EPUB read",
     "homepage": "https://github.com/tonhowtf/omniget",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.5/omniget_1.0.5_x64-portable.zip",
-    "hash": "bea913b6ed87192f47ba4f40ddae696c1d24304697ce9d35f10654da5e67f95a",
+    "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.6/omniget_1.0.6_x64-portable.zip",
+    "hash": "33694bd28fa402b92aae047407eac66ac7fabd0b672a156904af0e0eeb0573be",
     "bin": "omniget.exe",
     "checkver": {
         "github": "https://github.com/tonhowtf/omniget"
@@ -18,9 +18,7 @@
             "OmniGet"
         ]
     ],
-    "post_install": [
-        "if (!(Test-Path \"$dir\\portable.txt\")) { New-Item -ItemType File -Path \"$dir\\portable.txt\" | Out-Null }"
-    ],
+    "post_install": "if (!(Test-Path \"$dir\\portable.txt\")) { New-Item -ItemType File -Path \"$dir\\portable.txt\" | Out-Null }",
     "persist": "data",
     "notes": "Portable desktop app. portable.txt is created on install so settings, database, cookies and bundled tools live in the persisted data folder. The CLI is the separate omniget package."
 }
