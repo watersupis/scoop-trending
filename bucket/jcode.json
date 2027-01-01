@@ -1,17 +1,17 @@
 {
-    "version": "1.12.0",
+    "version": "1.12.2",
     "description": "Coding Agent Harness",
     "homepage": "https://github.com/1jehuang/jcode",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/1jehuang/jcode/releases/download/v1.12.0/jcode-windows-aarch64.exe#/jcode.exe",
-            "hash": "84ea3d6e64ead656c9a34eeeda603bb91983552e9db90ecbc2db6ccadac287c4",
+            "url": "https://github.com/1jehuang/jcode/releases/download/v1.12.2/jcode-windows-aarch64.exe#/jcode.exe",
+            "hash": "093c3ce6f6d252190526019da5aa5bc494333a5907f27c309ab6ac7d0786179c",
             "bin": "jcode.exe"
         },
         "64bit": {
-            "url": "https://github.com/1jehuang/jcode/releases/download/v1.12.0/jcode-windows-x86_64.exe#/jcode.exe",
-            "hash": "720f537ff0061a99f62a7ffe744adeb71f1dff0ff98c0bf1462b0bc4562780c9",
+            "url": "https://github.com/1jehuang/jcode/releases/download/v1.12.2/jcode-windows-x86_64.exe#/jcode.exe",
+            "hash": "1f361875d90e6af8ee7eb06204789772f09a35ef52bc2cc9725aba51c22d5e19",
             "bin": "jcode.exe"
         }
     },
