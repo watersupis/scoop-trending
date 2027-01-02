@@ -1,0 +1,31 @@
+{
+    "version": "0.5.24",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "homepage": "https://github.com/t8y2/motty",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/t8y2/motty/releases/download/v0.5.24/motty-0.5.24-windows-amd64.zip",
+            "hash": "sha256:f30feee2b1368c6bbb1e01bda3cf3bedd0bdf771e525fbe9defb3ab53965dc8f",
+            "bin": "motty.exe"
+        },
+        "arm64": {
+            "url": "https://github.com/t8y2/motty/releases/download/v0.5.24/motty-0.5.24-windows-arm64.zip",
+            "hash": "sha256:3546ee0b49e2b450753d60df58c088de1766dd25b9d2839d5eb0735f130cd742",
+            "bin": "motty.exe"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/t8y2/motty"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/t8y2/motty/releases/download/v$version/motty-$version-windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/t8y2/motty/releases/download/v$version/motty-$version-windows-arm64.zip"
+            }
+        }
+    }
+}
