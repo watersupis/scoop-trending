@@ -1,0 +1,15 @@
+{
+    "version": "2.4.0",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "homepage": "https://github.com/ccch1mneyyy/dsh-Go",
+    "license": "AGPL-3.0",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0.zip",
+    "hash": "sha256:adbcdd44f7ed335e1b1370446abff7fa7acd2262287c4ec0636f8f4752b1e151",
+    "bin": "dsh_go.exe",
+    "checkver": {
+        "github": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    "autoupdate": {
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v$version/dsh-go-windows-x64-$version.zip"
+    }
+}
